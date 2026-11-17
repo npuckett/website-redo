@@ -1,0 +1,73 @@
+{
+  "slug": "urban-algae-folly",
+  "section": "work",
+  "title": "Urban Algae Folly",
+  "subtitle": null,
+  "year": "2015",
+  "with": "with ecoLogicStudio",
+  "thumb": {
+    "type": "image",
+    "src": "assets/img/0KONEtW20fTeYipxBsxZcc-640x320.webp",
+    "srcset": "assets/img/0KONEtW20fTeYipxBsxZcc-700x350.webp 2x"
+  },
+  "credits": [
+    {
+      "label": "Collaborators",
+      "entries": [
+        [
+          "EcoLogicStudio"
+        ]
+      ]
+    },
+    {
+      "label": "Exhibitions",
+      "entries": [
+        [
+          "<em>EXPO 2015</em>",
+          "Milan, Italy"
+        ]
+      ]
+    }
+  ],
+  "body": [
+    "Urban Algae Folly is an interactive pavilion that links the movement of people to the growth patterns of algae embedded in custom ETFE panels. The system creates a dialogue between the environmental needs of the algae for oxygen production and the needs of the visitors for shade. The oxygen production and CO2 consumption of the Folly are monitored in real-time and fed to a web interface that visualizes the values.",
+    "The project is created as a self regulated bioreactor that allows for human interaction when the algae is in a healthy state. To achieve this a series of 9 circuits of algae + water are created to allow circulation between underground holding tanks and the transparent ETFE structure. When the algae passes through the structure it is exposed to sunlight which triggers the photosynthesis process and produces oxygen. Consequently, while passing through the structure the algae become heated by the sun. The overall health of each algae circuit is monitored via temperature and PH sensors in the tanks. When the algae are at a healthy operating range, users can interact. The interaction is created through 9 proximity sensors and 9 solenoid valves. The activity level and location of visitors is determined by the sensors and the valves open/close to provide shade to the visitors by pumping more/less algae through different parts of the structure. This competition between algae health and the need for shade played out over the course of the exhibition.",
+    "Commissioned by Future Food District, EXPO Milan."
+  ],
+  "media": [
+    [
+      {
+        "type": "image",
+        "aspect": "959/559",
+        "src": "assets/img/aumVAQ2gMEWb55DhMQLRSD-959x559.webp",
+        "zoom": "assets/img/aumVAQ2gMEWb55DhMQLRSD-1200x700.webp",
+        "w": "959",
+        "h": "559"
+      },
+      {
+        "type": "image",
+        "aspect": "961/559",
+        "src": "assets/img/1gr8KieyIHtd4TqYEipNXX-961x559.webp",
+        "zoom": "assets/img/1gr8KieyIHtd4TqYEipNXX-1200x699.webp",
+        "w": "961",
+        "h": "559"
+      }
+    ],
+    [
+      {
+        "type": "image",
+        "aspect": "943/550",
+        "src": "assets/img/kwMaCksFp5RcYFYo4KI7yp-943x550.webp",
+        "zoom": "assets/img/kwMaCksFp5RcYFYo4KI7yp-1200x700.webp",
+        "w": "943",
+        "h": "550"
+      },
+      {
+        "type": "video",
+        "aspect": "1280/720",
+        "src": "assets/video/cohd5dbIeaMbmpCxFuSLh5.mp4",
+        "poster": "assets/img/5j7TLhrVeNJdbJ6P2xTCvA-976x549.webp"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "slug": "robotic-folding",
+  "section": "work",
+  "title": "Robotic Folding",
+  "subtitle": null,
+  "year": "2010",
+  "with": "with RoboFold",
+  "thumb": {
+    "type": "video",
+    "src": "assets/video/780avu83ozadnHVFGiyRCc.mp4"
+  },
+  "credits": [
+    {
+      "label": "Client",
+      "entries": [
+        [
+          "Studio Joris Laarman"
+        ]
+      ]
+    },
+    {
+      "label": "Collaborator",
+      "entries": [
+        [
+          "RoboFold"
+        ]
+      ]
+    },
+    {
+      "label": "Exhibitions",
+      "entries": [
+        [
+          "<em>Hyperlinks: Architecture and Design</em>",
+          "Art Institute of Chicago, Chicago, USA"
+        ],
+        [
+          "<em>Laarman Lab</em>",
+          "Friedman Benda Gallery, New York, USA"
+        ]
+      ]
+    },
+    {
+      "label": "Publications",
+      "entries": [
+        [
+          "<em>Inside Smart Geometry</em>",
+          "Wiley, 2013"
+        ],
+        [
+          "<em>Hyperlinks: Architecture and Design</em>",
+          "AIC/Yale University Press, 2010"
+        ]
+      ]
+    }
+  ],
+  "body": [
+    "The collaboration with RoboFold was based around creating a proof of concept system for the company’s proposed robotic manufacturing system. The concept of the system is that flat sheets can be CNC scored using curved fold lines and then folded into a 3d form using a group of collaborating robot arms. To create this system off the shelf educational robot arms were outfitted with custom end effectors, hardware controllers, and software. The behaviour was created using software developed in Maya that could be used to calculated the trajectory of each of the arms in tandem with the other robots. A test of this system was commissioned by Studio Joris Laarman as a means of prototyping a chair he had designed to be folded out of a single sheet of steel."
+  ],
+  "media": [
+    [
+      {
+        "type": "image",
+        "aspect": "943/550",
+        "src": "assets/img/hTCC18tSIKmbud2ioVnbtf-943x550.webp",
+        "zoom": "assets/img/hTCC18tSIKmbud2ioVnbtf-1200x700.webp",
+        "w": "943",
+        "h": "550"
+      },
+      {
+        "type": "video",
+        "aspect": "1920/1080",
+        "src": "assets/video/lT2jUlOyI2Lfnn4oK5rZsw.mp4",
+        "poster": "assets/img/7lrJz6f38EBgtv3dkymop6-976x549.webp"
+      }
+    ],
+    [
+      {
+        "type": "video",
+        "aspect": "640/480",
+        "src": "assets/video/0QcuRjeRiJ2eTt8yAamZiv.mp4",
+        "poster": "assets/img/04A2pTGcwJXeNnT3GeWfLM-1920x1440.webp"
+      }
+    ]
+  ]
+}

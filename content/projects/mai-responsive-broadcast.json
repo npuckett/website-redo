@@ -1,0 +1,118 @@
+{
+  "slug": "mai-responsive-broadcast",
+  "section": "work",
+  "title": "MAI Responsive Broadcast",
+  "subtitle": null,
+  "year": "2013",
+  "with": "for Marina Abramovic",
+  "thumb": {
+    "type": "image",
+    "src": "assets/img/ayC3XtThDh9cgJZxk2XsEi-640x320.webp",
+    "srcset": "assets/img/ayC3XtThDh9cgJZxk2XsEi-1280x640.webp 2x"
+  },
+  "credits": [
+    {
+      "label": "Client",
+      "entries": [
+        [
+          "Marina Abramovic"
+        ]
+      ]
+    },
+    {
+      "label": "Dev Team",
+      "entries": [
+        [
+          "Maz Ghadiera"
+        ],
+        [
+          "Cris Mora"
+        ],
+        [
+          "Alex Leitch"
+        ]
+      ]
+    },
+    {
+      "label": "Exhibitions",
+      "entries": [
+        [
+          "<em>Metamatic Reloaded</em>",
+          "Museum Tinguely",
+          "Basel, Switzerland"
+        ],
+        [
+          "<em>MAI Extension</em>",
+          "Luminato Festival",
+          "Pearson Airport, Toronto, Canada"
+        ],
+        [
+          "<em>MAI Prototype</em>",
+          "Luminato Festival",
+          "Toronto, Canada"
+        ]
+      ]
+    },
+    {
+      "label": "Publications",
+      "entries": [
+        [
+          "<em>Metamatic Reloaded</em>",
+          "Kehrer, 2013"
+        ]
+      ]
+    }
+  ],
+  "body": [
+    "Marina Abramovic’s MAI prototype represents a first test in the artist’s initiative to develop an institute where visitors can learn the techniques and ideas she has developed in the field of performance art. This mobile prototype consists of 7 connected chambers and an interior courtyard that visitors move through in groups of four. Guided by an audio track created by the artist, the visitors perform a specific set of actions in each of the chambers. Working with Abramovic, we created a system that tracked a specific group of people as they moved through the prototype. The video was streamed to a website and during the Luminato Festival, to an installation at Pearson Airport. The streaming setup used a network of high frequency RFID tags/readers, cameras, and custom controllers linked to a video switcher. As the tagged visitors moved into a specific space, the RFID readers trigger the corresponding camera to activate, creating a continuous stream of the group’s experience. This automated system created a continuous stream of the performance for 12 hours a day."
+  ],
+  "media": [
+    [
+      {
+        "type": "image",
+        "aspect": "192/109",
+        "src": "assets/img/4nSPfwBOHLTbaVd97UqTlK-1920x1090.webp",
+        "srcset": "assets/img/4nSPfwBOHLTbaVd97UqTlK-1920x1090.webp 1x, assets/img/4nSPfwBOHLTbaVd97UqTlK-2878x1635.webp 1.5x",
+        "zoom": "assets/img/4nSPfwBOHLTbaVd97UqTlK-3648x2072.webp",
+        "w": "1920",
+        "h": "1090"
+      }
+    ],
+    [
+      {
+        "type": "image",
+        "aspect": "12/7",
+        "src": "assets/img/0a2MSJK7OwMeCji4QiSdCT-960x560.webp",
+        "zoom": "assets/img/0a2MSJK7OwMeCji4QiSdCT-1200x700.webp",
+        "w": "960",
+        "h": "560"
+      },
+      {
+        "type": "image",
+        "aspect": "12/7",
+        "src": "assets/img/ckvfmuMpKtnfYXZKaLEMxt-960x560.webp",
+        "zoom": "assets/img/ckvfmuMpKtnfYXZKaLEMxt-1200x700.webp",
+        "w": "960",
+        "h": "560"
+      }
+    ],
+    [
+      {
+        "type": "image",
+        "aspect": "12/7",
+        "src": "assets/img/6pVGGsMsU12cq6O8WfZzuy-960x560.webp",
+        "zoom": "assets/img/6pVGGsMsU12cq6O8WfZzuy-1200x700.webp",
+        "w": "960",
+        "h": "560"
+      },
+      {
+        "type": "image",
+        "aspect": "12/7",
+        "src": "assets/img/g0KFgvbHwEDbyjzc7ytMkj-960x560.webp",
+        "zoom": "assets/img/g0KFgvbHwEDbyjzc7ytMkj-1200x700.webp",
+        "w": "960",
+        "h": "560"
+      }
+    ]
+  ]
+}

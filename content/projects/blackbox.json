@@ -1,0 +1,74 @@
+{
+  "slug": "blackbox",
+  "section": "tools",
+  "title": "Project BlackBox",
+  "subtitle": null,
+  "year": "2012",
+  "with": null,
+  "thumb": {
+    "type": "video",
+    "src": "assets/video/2zrEtV559IUbsiyTLkExY4.mp4"
+  },
+  "credits": [
+    {
+      "label": "Collaborator",
+      "entries": [
+        [
+          "Zach Hilt",
+          "BioActive Devices Lab"
+        ]
+      ]
+    },
+    {
+      "label": "Dev Team",
+      "entries": [
+        [
+          "Anton Bakerjian"
+        ],
+        [
+          "Ian McHone"
+        ]
+      ]
+    }
+  ],
+  "body": [
+    "Project BlackBox brings together DIY and open source methodologies of software/hardware development with the field of material science. The goal of this work is to create the software and hardware tools that will allow designers to program and create responsive surfaces using smart materials. The initial phase of this work is focused on the programming and production of Shape-Memory Polymer, by creating a custom curing machine.The first step in this process involved two parallel strands of research into the methods of creating shape memory polymer. One strand was a hands-on, in depth look at how polymer is produced within a material science laboratory, and the second looked more generally at how polymer was created in a variety of scales and contexts. The latter revealed that production within this field occurs at 2 very distinct scales: the material science laboratory and the material factory. The material science lab is focused on developing new materials via small samples and the factories are focused on producing those materials at a very large scale. Typically the labs develop materials without any specific function in mind, and this distinct separation opens up the potential for a third scale in the overall scope: the material prototype. By creating a machine that can create material prototypes it allows designers to create material behaviours in the same way that they can create behaviours in software. This research represents a first step in this direction and creates interesting opportunities at the intersection of fabrication and programming.",
+    "The system created uses high intensity UV lights mounted to a linear actuator to cure larger sheets of material within a lab setting."
+  ],
+  "media": [
+    [
+      {
+        "type": "image",
+        "aspect": "137/80",
+        "src": "assets/img/1kI6c6r05Gvd35d65t8516-959x560.webp",
+        "zoom": "assets/img/1kI6c6r05Gvd35d65t8516-1200x701.webp",
+        "w": "959",
+        "h": "560"
+      },
+      {
+        "type": "image",
+        "aspect": "12/7",
+        "src": "assets/img/cYQJqLJdjD4g4O494eG8oL-720x420.webp",
+        "zoom": "assets/img/cYQJqLJdjD4g4O494eG8oL-720x420.webp",
+        "w": "720",
+        "h": "420"
+      }
+    ],
+    [
+      {
+        "type": "image",
+        "aspect": "943/550",
+        "src": "assets/img/68ua6hYIgGqeHoMOprbohM-943x550.webp",
+        "zoom": "assets/img/68ua6hYIgGqeHoMOprbohM-1200x700.webp",
+        "w": "943",
+        "h": "550"
+      },
+      {
+        "type": "video",
+        "aspect": "1280/720",
+        "src": "assets/video/jZYtIWpPM1peFJPYDy5DUo.mp4",
+        "poster": "assets/img/8FuQtMUKX09fCHC0CwA2gC-976x549.webp"
+      }
+    ]
+  ]
+}

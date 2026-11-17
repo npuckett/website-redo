@@ -1,0 +1,589 @@
+/* Puckett Research and Design
+ * One light theme for every page. Tokens first, then layout top to bottom.
+ */
+
+@import url('fonts/fonts.css');
+
+:root {
+  --bg: #fff;
+  --fg: #111;
+  --muted: #707070;
+  --line: #e4e4e4;
+  --tile: #f3f3f3;
+
+  --sans: 'IBM Plex Sans', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif;
+  --mono: 'IBM Plex Mono', ui-monospace, 'SF Mono', Menlo, monospace;
+
+  --pad: clamp(16px, 2.8vw, 44px);
+  --gap: 12px;
+  --header: 60px;
+  --max: 1760px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  scroll-padding-top: calc(var(--header) + 16px);
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font: 400 16px/1.5 var(--sans);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+img,
+video {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+h1,
+h2,
+h3,
+p,
+dl,
+dd,
+ol,
+figure {
+  margin: 0;
+}
+
+ol {
+  padding: 0;
+  list-style: none;
+}
+
+:focus-visible {
+  outline: 2px solid var(--fg);
+  outline-offset: 3px;
+}
+
+/* Small mono line used for years, labels, stacks, captions. */
+.meta,
+figcaption,
+.credits dt,
+.site-footer,
+.index h2 span,
+.index-year,
+.index-stack,
+.index-used {
+  font: 400 12.5px/1.5 var(--mono);
+  color: var(--muted);
+}
+
+.meta i {
+  font-style: normal;
+  opacity: 0.5;
+  margin: 0 0.25em;
+}
+
+.site-header,
+main,
+.site-footer {
+  max-width: var(--max);
+  margin-inline: auto;
+  padding-inline: var(--pad);
+}
+
+/* ---------------------------------------------------------------- header */
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0 24px;
+  min-height: var(--header);
+  padding-block: 10px;
+  background: color-mix(in srgb, var(--bg) 88%, transparent);
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
+}
+
+.site-title {
+  font-weight: 500;
+  letter-spacing: -0.005em;
+}
+
+.site-nav {
+  display: flex;
+  gap: clamp(16px, 2.2vw, 30px);
+}
+
+.site-nav a {
+  color: var(--muted);
+  transition: color 0.2s;
+}
+
+.site-nav a:hover,
+.site-nav a[aria-current] {
+  color: var(--fg);
+}
+
+/* ------------------------------------------------------------------ lede */
+
+.lede {
+  padding-block: clamp(28px, 5vw, 72px) clamp(32px, 5vw, 76px);
+}
+
+.lede p {
+  max-width: 30em;
+  font-size: clamp(22px, 2.5vw, 38px);
+  line-height: 1.22;
+  letter-spacing: -0.015em;
+  text-wrap: balance;
+}
+
+/* ----------------------------------------------------------------- cards */
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(28px, 3.4vw, 52px) clamp(14px, 1.6vw, 26px);
+}
+
+.card-media {
+  aspect-ratio: 2 / 1;
+  overflow: hidden;
+  background: var(--tile);
+}
+
+.card-media > * {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+.card:hover .card-media > * {
+  transform: scale(1.025);
+}
+
+.card-text {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0 16px;
+  padding-top: 10px;
+}
+
+.card h3 {
+  font-size: 16px;
+  font-weight: 500;
+  background: linear-gradient(currentColor, currentColor) 0 100% / 0 1px no-repeat;
+  transition: background-size 0.3s;
+}
+
+.card:hover h3 {
+  background-size: 100% 1px;
+}
+
+/* --------------------------------------------------------------- gallery */
+
+.gallery {
+  display: grid;
+  gap: var(--gap);
+}
+
+.gallery--loose {
+  --gap: clamp(20px, 3.2vw, 52px);
+  padding-top: clamp(12px, 2vw, 28px);
+}
+
+.row {
+  display: flex;
+  gap: var(--gap);
+}
+
+.row figure {
+  min-width: 0;
+}
+
+.row img,
+.row video,
+.row .video {
+  width: 100%;
+  height: auto;
+  background: var(--tile);
+}
+
+figcaption {
+  max-width: 62ch;
+  padding-top: 8px;
+}
+
+.gallery:not(.gallery--loose) figcaption {
+  padding-bottom: 10px;
+}
+
+img.zoomable {
+  cursor: zoom-in;
+}
+
+.video {
+  position: relative;
+  display: block;
+  padding: 0;
+  border: 0;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.video img {
+  height: 100%;
+  object-fit: cover;
+}
+
+.play {
+  position: absolute;
+  left: 16px;
+  bottom: 16px;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: var(--bg);
+  transition: transform 0.25s;
+}
+
+.play::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  width: 0;
+  height: 0;
+  border-left: 13px solid var(--fg);
+  border-block: 8px solid transparent;
+  translate: 2px 0;
+}
+
+.video:hover .play {
+  transform: scale(1.08);
+}
+
+/* --------------------------------------------------------------- project */
+
+.project-head {
+  padding-block: clamp(20px, 3.4vw, 48px) clamp(20px, 2.6vw, 36px);
+}
+
+.project-head .meta a {
+  color: var(--fg);
+}
+
+.project-head .meta a:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.project-head h1 {
+  margin-top: 10px;
+  font-size: clamp(34px, 5.2vw, 76px);
+  font-weight: 400;
+  line-height: 1.03;
+  letter-spacing: -0.028em;
+  text-wrap: balance;
+}
+
+.project-head h1 span {
+  display: block;
+  color: var(--muted);
+}
+
+.project-info {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+  gap: 40px var(--gap);
+  padding-block: clamp(28px, 4vw, 60px) clamp(40px, 6vw, 96px);
+}
+
+.credits {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+  gap: 22px 20px;
+  padding-right: clamp(0px, 3vw, 48px);
+  font-size: 14.5px;
+  line-height: 1.4;
+}
+
+.credits dt {
+  margin-bottom: 5px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-size: 11.5px;
+}
+
+.credits dd + dd {
+  margin-top: 7px;
+}
+
+.credits dd span {
+  display: block;
+  color: var(--muted);
+}
+
+.credits a,
+.prose a,
+.index a {
+  text-decoration: underline;
+  text-decoration-color: color-mix(in srgb, currentColor 35%, transparent);
+  text-underline-offset: 3px;
+  transition: text-decoration-color 0.2s;
+}
+
+.credits a:hover,
+.prose a:hover,
+.index a:hover {
+  text-decoration-color: currentColor;
+}
+
+.prose {
+  max-width: 64ch;
+  font-size: clamp(17px, 1.25vw, 19px);
+  line-height: 1.55;
+}
+
+.prose p + p {
+  margin-top: 1em;
+}
+
+.prose--large {
+  font-size: clamp(19px, 1.7vw, 25px);
+  line-height: 1.4;
+  letter-spacing: -0.008em;
+}
+
+.pager {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--gap);
+  margin-top: clamp(48px, 7vw, 110px);
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+}
+
+.pager a {
+  display: grid;
+  gap: 2px;
+}
+
+.pager .next {
+  text-align: right;
+}
+
+.pager-title {
+  font-size: clamp(20px, 2.2vw, 32px);
+  letter-spacing: -0.015em;
+}
+
+.pager a:hover .pager-title {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 5px;
+}
+
+/* ----------------------------------------------------------- tools index */
+
+.index {
+  margin-top: clamp(56px, 8vw, 120px);
+}
+
+.index h2 {
+  padding-bottom: 12px;
+  font-size: clamp(22px, 2.5vw, 38px);
+  font-weight: 400;
+  letter-spacing: -0.015em;
+}
+
+.index h2 span {
+  vertical-align: super;
+  margin-left: 4px;
+}
+
+.index li {
+  display: grid;
+  grid-template-columns: 7ch minmax(0, 1.1fr) minmax(0, 2fr) minmax(0, 1fr) minmax(0, 1fr);
+  gap: 2px 20px;
+  align-items: baseline;
+  padding-block: 11px;
+  border-top: 1px solid var(--line);
+}
+
+.index li:target {
+  background: var(--tile);
+  box-shadow: 0 0 0 100vmax var(--tile);
+  clip-path: inset(0 -100vmax);
+}
+
+.index-name {
+  font-weight: 500;
+}
+
+.index-desc {
+  color: #333;
+}
+
+.index-used em {
+  font-style: normal;
+  opacity: 0.6;
+}
+
+.index-used a {
+  color: var(--fg);
+}
+
+/* ----------------------------------------------------------------- about */
+
+.about {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 40px clamp(24px, 4vw, 72px);
+  align-items: start;
+  padding-top: clamp(12px, 2vw, 28px);
+}
+
+.about > img {
+  width: 100%;
+}
+
+.about .credits {
+  margin-top: clamp(32px, 4vw, 56px);
+  padding-right: 0;
+}
+
+/* ---------------------------------------------------------------- footer */
+
+.site-footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px 24px;
+  margin-top: clamp(56px, 8vw, 120px);
+  padding-block: 20px 28px;
+}
+
+.site-footer nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 20px;
+}
+
+.site-footer a:hover {
+  color: var(--fg);
+}
+
+/* -------------------------------------------------------------- lightbox */
+
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) auto;
+  place-items: center;
+  gap: 12px;
+  padding: clamp(12px, 3vw, 40px);
+  background: color-mix(in srgb, var(--bg) 97%, transparent);
+  cursor: zoom-out;
+}
+
+.lightbox[hidden] {
+  display: none;
+}
+
+.lightbox img {
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.lightbox-caption {
+  max-width: 70ch;
+  font: 400 12.5px/1.5 var(--mono);
+  color: var(--muted);
+  text-align: center;
+}
+
+.lightbox-caption:empty {
+  display: none;
+}
+
+/* ------------------------------------------------------------ responsive */
+
+@media (max-width: 1100px) {
+  .index li {
+    grid-template-columns: 7ch minmax(0, 1fr) minmax(0, 1.6fr);
+  }
+  .index-stack,
+  .index-used {
+    grid-column: 3;
+  }
+  .index-used:empty {
+    display: none;
+  }
+}
+
+@media (max-width: 900px) {
+  .cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .project-info,
+  .about {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .project-info .prose {
+    order: -1;
+  }
+}
+
+@media (max-width: 640px) {
+  :root {
+    --gap: 8px;
+  }
+  .cards {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .row {
+    flex-direction: column;
+  }
+  .row--many {
+    flex-flow: row wrap;
+  }
+  .row--many figure {
+    flex: 1 1 calc(50% - var(--gap)) !important;
+  }
+  .index li {
+    grid-template-columns: 7ch minmax(0, 1fr);
+  }
+  .index-desc,
+  .index-stack,
+  .index-used {
+    grid-column: 2;
+  }
+  .pager-title {
+    font-size: 18px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+  }
+}

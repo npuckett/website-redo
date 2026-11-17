@@ -1,0 +1,45 @@
+{
+  "title": "Puckett Research and Design",
+  "description": "Puckett Research & Design is a studio founded by Nick Puckett that creates works that question the product and process of design",
+  "ogTitle": "Puckett Research & Design",
+  "ogImage": "assets/img/kj5kVxyEHrhfb55s0wXlNk-1078x630.jpeg",
+  "googleSiteVerification": "JIbY7WI-lD-LIq9jC-Nnmmd4TNsprpNaiEKinv_fkic",
+  "favicon": "assets/img/igKSVYWlYzAg1WgxxksRmK-32x32.png",
+  "nav": [
+    {
+      "label": "Work",
+      "href": "/"
+    },
+    {
+      "label": "Tools",
+      "href": "/tools"
+    },
+    {
+      "label": "Drawings",
+      "href": "/drawings"
+    },
+    {
+      "label": "About",
+      "href": "/about"
+    }
+  ],
+  "social": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/npuckett"
+    },
+    {
+      "label": "Instagram",
+      "url": "https://www.instagram.com/puckett.nick"
+    },
+    {
+      "label": "Twitter",
+      "url": "https://twitter.com/nrpuckett"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/puckettrand"
+    }
+  ],
+  "lede": "Puckett Research & Design is a studio founded by Nick Puckett that creates works that question the product and process of design."
+}

@@ -1,0 +1,82 @@
+{
+  "slug": "pulse2",
+  "section": "work",
+  "title": "Pulse v2",
+  "subtitle": null,
+  "year": "2020",
+  "with": null,
+  "thumb": {
+    "type": "image",
+    "src": "assets/img/fb8BXtRbINwfSFaEJ09RHv-640x320.webp",
+    "srcset": "assets/img/fb8BXtRbINwfSFaEJ09RHv-1280x640.webp 2x"
+  },
+  "credits": [
+    {
+      "label": "Exhibitions",
+      "entries": [
+        [
+          "<em>CodeX</em>",
+          "OnSite Gallery",
+          "Toronto, Canada"
+        ]
+      ]
+    },
+    {
+      "label": "Conferences",
+      "entries": [
+        [
+          "ACADIA 2020"
+        ]
+      ]
+    },
+    {
+      "label": "Publications",
+      "entries": [
+        [
+          "<em>Distributed Proximities: Proceedings of the 2021 ACADIA Conference</em>"
+        ]
+      ]
+    }
+  ],
+  "body": [
+    "Pulse v2 continues research into how multiple modes of representation can affect our understanding of machine vision systems and the way they “see” us. The second iteration of this work uses a 2d lidar scanner to generate a continuous pointcloud of the gallery space in real time. The scanner is placed 20cm off of the floor under the main screen, but it has been taught to interpret this data into the positions of people in the room. The data is then displayed in two ways: A wall projection which shows what the machine sees and a more abstract system on the screen. The main display filters the data into a system of roughly 20,000 particles running verlet physics and a custom shader that creates a 2d organism that interacts based on the position and number of visitors in the space."
+  ],
+  "media": [
+    [
+      {
+        "type": "image",
+        "aspect": "891/578",
+        "src": "assets/img/b3iC7ZjksSreF76h2QOSRY-891x578.webp",
+        "zoom": "assets/img/b3iC7ZjksSreF76h2QOSRY-1200x779.webp",
+        "w": "891",
+        "h": "578"
+      },
+      {
+        "type": "video",
+        "aspect": "854/480",
+        "src": "assets/video/42RSQjg1wOpflu6Ez4AYzq.mp4",
+        "poster": "assets/img/4ZsrVwMSM1Se5pcMeMosBr-1028x578.webp"
+      }
+    ],
+    [
+      {
+        "type": "image",
+        "aspect": "959/640",
+        "src": "assets/img/7D5xvSYOi5lcwVyxtkCtPp-959x640.webp",
+        "srcset": "assets/img/7D5xvSYOi5lcwVyxtkCtPp-959x640.webp 1x, assets/img/7D5xvSYOi5lcwVyxtkCtPp-1916x1280.webp 2x",
+        "zoom": "assets/img/7D5xvSYOi5lcwVyxtkCtPp-2000x1336.webp",
+        "w": "959",
+        "h": "640"
+      },
+      {
+        "type": "image",
+        "aspect": "961/641",
+        "src": "assets/img/1GLrU3pN4W1c5oYaOKTiiy-961x641.webp",
+        "srcset": "assets/img/1GLrU3pN4W1c5oYaOKTiiy-961x641.webp 1x, assets/img/1GLrU3pN4W1c5oYaOKTiiy-1921x1282.webp 2x",
+        "zoom": "assets/img/1GLrU3pN4W1c5oYaOKTiiy-2001x1335.webp",
+        "w": "961",
+        "h": "641"
+      }
+    ]
+  ]
+}

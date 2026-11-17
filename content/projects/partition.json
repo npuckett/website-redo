@@ -1,0 +1,64 @@
+{
+  "slug": "partition",
+  "section": "work",
+  "title": "Parametric Partition",
+  "subtitle": null,
+  "year": null,
+  "with": null,
+  "thumb": {
+    "type": "image",
+    "src": "assets/img/7214RZJPK75dTskIYgDuvO-640x320.webp",
+    "srcset": "assets/img/7214RZJPK75dTskIYgDuvO-993x496.webp 2x"
+  },
+  "credits": [
+    {
+      "label": "Support",
+      "entries": [
+        [
+          "AACode Research Cluster"
+        ]
+      ]
+    }
+  ],
+  "body": [
+    "Fabrication research into modular “bricks” created from curved folding of sheet metal. The shape and angle of each unit is determined by the alteration of 10 radii on each module. Each module is designed to be CNC cut and scored from sheet metal and robotically folded to the final shape. The corresponding software uses a target surface shape the individual units and generates a cut file for the entire partition."
+  ],
+  "media": [
+    [
+      {
+        "type": "image",
+        "aspect": "312/241",
+        "src": "assets/img/4pEyUu3enc1bsgwMBkdbG9-936x723.webp",
+        "zoom": "assets/img/4pEyUu3enc1bsgwMBkdbG9-993x768.webp",
+        "w": "936",
+        "h": "723"
+      },
+      {
+        "type": "image",
+        "aspect": "328/241",
+        "src": "assets/img/a2br4tBKuW5cMoSGgeR6vj-984x723.webp",
+        "zoom": "assets/img/a2br4tBKuW5cMoSGgeR6vj-1044x768.webp",
+        "w": "984",
+        "h": "723"
+      }
+    ],
+    [
+      {
+        "type": "image",
+        "aspect": "1004/585",
+        "src": "assets/img/gQhOIOtVcKCe3wou8YMYA5-1004x585.webp",
+        "zoom": "assets/img/gQhOIOtVcKCe3wou8YMYA5-1200x700.webp",
+        "w": "1004",
+        "h": "585"
+      },
+      {
+        "type": "image",
+        "aspect": "458/293",
+        "src": "assets/img/8bK4gDfUuHmcMUZemUCtG0-916x586.webp",
+        "zoom": "assets/img/8bK4gDfUuHmcMUZemUCtG0-1094x700.webp",
+        "w": "916",
+        "h": "586"
+      }
+    ]
+  ]
+}

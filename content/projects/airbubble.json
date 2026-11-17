@@ -1,0 +1,81 @@
+{
+  "slug": "airbubble",
+  "section": "work",
+  "title": "Air Bubble",
+  "subtitle": "Sensing + Expression",
+  "year": "2021–22",
+  "with": "with ecoLogicStudio",
+  "thumb": {
+    "type": "video",
+    "src": "assets/video/jcIDs64E121fciUCvZ1eXJ.mp4"
+  },
+  "credits": [
+    {
+      "label": "Client",
+      "entries": [
+        [
+          "ecoLogicStudio"
+        ]
+      ]
+    },
+    {
+      "label": "Exhibitions",
+      "entries": [
+        [
+          "<em>United Nations Climate Change Summit. COP27</em>",
+          "Cairo, Egypt"
+        ],
+        [
+          "<em>Saudi Design Festival</em>",
+          "Riyadh, Saudi Arabia"
+        ],
+        [
+          "<em>United Nations Climate Change Summit. COP26</em>",
+          "Glasgow Science Centre",
+          "Glasgow, Scotland"
+        ]
+      ]
+    }
+  ],
+  "body": [
+    "This collaboration with ecoLogicStudio adds a layer of sensing and expression to their Air Bubble project at COP26. The system seeks to enhance the abilities of this architectural organism to understand and express the relationship between the human play and algae health within it. The position and typology of movement in the inflatable skin is read via a network of eight 9 DOF IMUs that capture the real-time movement and deformation. The inputs are interpreted as a type of Structural Motion Capture whereby the data is synthesized across the network as a range of Material Gestures. The lighting patterns are output to 24 spotlights that express the typology and location of input to the bioreactors to encourage and steer the movements of people playing inside the structure and provide a visualization to those outside of it."
+  ],
+  "media": [
+    [
+      {
+        "type": "video",
+        "aspect": "1920/1080",
+        "src": "assets/video/jBclXnSaRoJdq6mkhrMy6u.mp4",
+        "poster": "assets/img/cGmLgfmhm1QgpFmmt10zf4-1920x1080.webp"
+      }
+    ],
+    [
+      {
+        "type": "image",
+        "aspect": "4/3",
+        "src": "assets/img/bt6CrwXLlFgbB7rBABpqR9-960x720.webp",
+        "srcset": "assets/img/bt6CrwXLlFgbB7rBABpqR9-960x720.webp 1x, assets/img/bt6CrwXLlFgbB7rBABpqR9-1920x1440.webp 2x",
+        "zoom": "assets/img/bt6CrwXLlFgbB7rBABpqR9-2880x2160.webp",
+        "w": "960",
+        "h": "720"
+      },
+      {
+        "type": "image",
+        "aspect": "4/3",
+        "src": "assets/img/d7134dcI18kfDbc8401M7K-960x720.webp",
+        "srcset": "assets/img/d7134dcI18kfDbc8401M7K-960x720.webp 1x, assets/img/d7134dcI18kfDbc8401M7K-1920x1440.webp 2x",
+        "zoom": "assets/img/d7134dcI18kfDbc8401M7K-2000x1500.webp",
+        "w": "960",
+        "h": "720"
+      }
+    ],
+    [
+      {
+        "type": "video",
+        "aspect": "1920/1080",
+        "src": "assets/video/4VOZBH3JQdNgqQPClHpKil.mp4",
+        "poster": "assets/img/6wf18UBKLcYg15jj8p2npR-1920x1080.webp"
+      }
+    ]
+  ]
+}

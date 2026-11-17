@@ -1,1 +1,96 @@
-# website-redo
+# puckettrand.com
+
+Static rebuild of the Puckett Research and Design portfolio, migrated off
+Carbonmade. Content lives in editable JSON, a dependency-free Node script
+renders it to static HTML, and GitHub Actions publishes the result.
+
+## Quick start
+
+```bash
+npm run build        # content/ -> dist/
+npm run serve        # build, then serve dist/ at http://localhost:8000
+```
+
+There are no dependencies to install. The build needs Node 18+; the asset and
+font scripts need Python 3.
+
+## Layout
+
+```
+content/            the site's source of truth — edit these
+  site.json           title, lede, nav, social links
+  work.json           order of the Work grid
+  tools.json          Tools cards + software/hardware index
+  projects/*.json     one file per project page
+  about.json
+  drawings.json
+  assets.json         url -> local path manifest (generated)
+assets/             images, video, fonts, CSS, JS — copied to dist/ verbatim
+tools/
+  build.js            renders content/ -> dist/
+  extract.py          one-time scraper (see "Provenance")
+  fetch-assets.py     downloads everything in assets.json
+  fetch-fonts.py      fetched the original Carbonmade fonts (no longer used)
+  raw/                the original Carbonmade HTML, kept for reference
+dist/                build output — gitignored, rebuilt by CI
+```
+
+## URLs
+
+Project pages build to `dist/<slug>/index.html`, so they serve at
+`/<slug>` exactly as they did on Carbonmade. Every existing project URL is
+preserved:
+
+`/airbubble` `/rur` `/pulse2` `/responsive-polymers`
+`/mai-responsive-broadcast` `/interactive-lidar` `/urban-algae-folly`
+`/xiamen-energy-masterplan` `/pulse1` `/metafolly` `/blackbox`
+`/expiry-dates` `/stemcloud-1` `/robotic-folding` `/field-condition`
+`/cybergardening` `/flip-dot-research` `/fab-nodes` `/partition`
+
+plus `/`, `/about`, and `/drawings`. `/tools` is new.
+
+## Editing content
+
+**Project files.** Each `content/projects/<slug>.json` has:
+
+- `section` — `"work"` or `"tools"`; sets the nav highlight and breadcrumb.
+- `title`, optional `subtitle` — one name everywhere (grid, page, prev/next).
+- `year`, `with` — the small line under the thumbnail and above the title.
+- `thumb` — the looping video or image used on the grids.
+- `credits` — groups of `{ label, entries }`. Each entry is a list of lines;
+  the first is the main line, the rest render muted beneath it.
+- `body` — a list of paragraphs (inline `<em>`, `<strong>`, `<a>` allowed).
+- `media` — a list of rows, each a list of items. Items in a row share a
+  height automatically from their `aspect`; the first row is the page's lead.
+
+**Work grid.** `work.json` is the ordered list of slugs on the home page.
+Prev/next links follow that order.
+
+**Tools.** `tools.json` has `featured` (slugs shown as cards, in order) and
+`index`, the full software/hardware list. An index entry can set `page` (slug
+of its project page) and `usedIn` (slugs of works it ran in). `usedIn` also
+adds a "Tools" credit to those project pages.
+
+**Adding a project.** Add `content/projects/<slug>.json`, then add the slug
+to `work.json` or to `featured` in `tools.json`. The build creates `/<slug>`.
+
+## Deploying
+
+Pushing to `main` builds and publishes to GitHub Pages. To point
+puckettrand.com at it:
+
+1. Add a `CNAME` file at the repo root containing `puckettrand.com` — the
+   build copies it into `dist/`.
+2. In the domain's DNS, point the apex at GitHub Pages
+   (`185.199.108–111.153`) and `www` at `<user>.github.io`.
+3. Set the custom domain under the repo's Pages settings and enable HTTPS.
+
+Do this only once you are ready to cut over from Carbonmade.
+
+## Provenance
+
+`tools/extract.py` scraped the live Carbonmade site into `content/`, and
+`tools/fetch-assets.py` pulled all 306 media files local — nothing is served
+from Carbonmade's CDN any more. Both are kept for reference; neither needs to
+run again. `tools/raw/` holds the original HTML if a detail ever needs
+checking.

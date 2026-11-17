@@ -1,0 +1,119 @@
+{
+  "slug": "responsive-polymers",
+  "section": "work",
+  "title": "Responsive Polymer Facade",
+  "subtitle": null,
+  "year": "2012–14",
+  "with": null,
+  "thumb": {
+    "type": "video",
+    "src": "assets/video/lFNdf9MzLY3dqNRDOKH7bb.mp4"
+  },
+  "credits": [
+    {
+      "label": "Dev Team",
+      "entries": [
+        [
+          "Anton Bakerjian"
+        ],
+        [
+          "Ian Mchone"
+        ]
+      ]
+    },
+    {
+      "label": "Exhibitions",
+      "entries": [
+        [
+          "<em>Magic Materials</em>",
+          "The Science Gallery",
+          "Dublin, Ireland"
+        ],
+        [
+          "<em>Responsive Patterns</em>",
+          "Kasian Gallery",
+          "Calgary, Canada"
+        ]
+      ]
+    },
+    {
+      "label": "Workshops",
+      "entries": [
+        [
+          "<em>Beyond Mechanics</em>",
+          "Smart Geometry 2012",
+          "Troy, USA"
+        ]
+      ]
+    },
+    {
+      "label": "Conferences",
+      "entries": [
+        [
+          "Technarte 2014",
+          "Bilbao, Spain"
+        ],
+        [
+          "Smart Geometry 2012",
+          "Troy, USA"
+        ]
+      ]
+    },
+    {
+      "label": "Publications",
+      "entries": [
+        [
+          "<em>Paradigms in Computing</em>",
+          "Evolo, 2014"
+        ],
+        [
+          "<em>Inside Smart Geometry</em>",
+          "Wiley, 2013"
+        ],
+        [
+          "<em>Building Dynamics: Exploring Architecture of Change</em>",
+          "Routledge, 2015"
+        ]
+      ]
+    }
+  ],
+  "body": [
+    "This research investigated the potential of shape memory polymer as a responsive architectural material. Material can be programmed to respond to a specific temperature by altering its chemical makeup at the time of fabrication. The goal is to examine large-scale sensing and response that can function without the use of electricity."
+  ],
+  "media": [
+    [
+      {
+        "type": "image",
+        "aspect": "823/617",
+        "src": "assets/img/3bVy1XwS9sNdzYgBG4Y5s6-823x617.webp",
+        "srcset": "assets/img/3bVy1XwS9sNdzYgBG4Y5s6-823x617.webp 1x, assets/img/3bVy1XwS9sNdzYgBG4Y5s6-1645x1234.webp 2x",
+        "zoom": "assets/img/3bVy1XwS9sNdzYgBG4Y5s6-2880x2160.webp",
+        "w": "823",
+        "h": "617"
+      },
+      {
+        "type": "video",
+        "aspect": "1280/720",
+        "src": "assets/video/1VK5shsqMtLbhmw6BEwP1N.mp4",
+        "poster": "assets/img/eSrPm6ExmSEbENHQ00mhDT-1096x617.webp"
+      }
+    ],
+    [
+      {
+        "type": "image",
+        "aspect": "831/613",
+        "src": "assets/img/hERIxeqfR7sdiG1l85WRDY-831x613.webp",
+        "srcset": "assets/img/hERIxeqfR7sdiG1l85WRDY-831x613.webp 1x, assets/img/hERIxeqfR7sdiG1l85WRDY-1245x919.webp 1.5x",
+        "zoom": "assets/img/hERIxeqfR7sdiG1l85WRDY-1525x1125.webp",
+        "w": "831",
+        "h": "613"
+      },
+      {
+        "type": "video",
+        "aspect": "1280/720",
+        "src": "assets/video/0NlTMMk6PAOcl5DotZvtUU.mp4",
+        "poster": "assets/img/jy6tqwkejltbX9LImiMWTj-1088x612.webp"
+      }
+    ]
+  ]
+}

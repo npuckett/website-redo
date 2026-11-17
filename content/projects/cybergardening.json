@@ -1,0 +1,82 @@
+{
+  "slug": "cybergardening",
+  "section": "work",
+  "title": "CyberGarden",
+  "subtitle": null,
+  "year": "2011",
+  "with": "with ecoLogicStudio",
+  "thumb": {
+    "type": "image",
+    "src": "assets/img/7HdhydavLPMbPnA5uZRaWl-640x320.webp",
+    "srcset": "assets/img/7HdhydavLPMbPnA5uZRaWl-1000x500.webp 2x"
+  },
+  "credits": [
+    {
+      "label": "Collaborators",
+      "entries": [
+        [
+          "EcoLogicStudio"
+        ]
+      ]
+    },
+    {
+      "label": "Exhibitions",
+      "entries": [
+        [
+          "<em>Smart Geometry 2011</em>",
+          "Copenhagen, Denmark"
+        ],
+        [
+          "<em>2011 ACADIA Conference</em>",
+          "Banff, Canada"
+        ]
+      ]
+    },
+    {
+      "label": "Publications",
+      "entries": [
+        [
+          "<em>Inside Smart Geometry</em>",
+          "Wiley, 2013"
+        ],
+        [
+          "<em>Proceedings of 2011 ACADIA Conference</em>"
+        ]
+      ]
+    }
+  ],
+  "body": [
+    "CyberGarden v4 is a multilayered, intelligent system that passes electronic and biological information between layers of manufactured and biological materials. It utilizes a network of radiation sensors and custom robotic arms to create a self-regulated bacteria farming system. The system is shown as a scale model whereby bacteria could be cultivated at various rates to create different levels of shading within a transparent canopy structure through the density/opacity of the bacteria growth. The physical prototype and digital model engage in a generative dialogue and co-evolve over the course of each exhibition. The petri dish components are made of translucent perspex and when added to the physical model cause a change in the lighting field. This affects the digital plan and triggers the emergence of other gardening components to be designed, cut and added on.",
+    "Created for the 2011 Smart Geometry Conference Workshop Series."
+  ],
+  "media": [
+    [
+      {
+        "type": "image",
+        "aspect": "12/7",
+        "src": "assets/img/0wWj1BGtXLwboMMgqTEVYa-960x560.webp",
+        "zoom": "assets/img/0wWj1BGtXLwboMMgqTEVYa-1200x700.webp",
+        "w": "960",
+        "h": "560"
+      },
+      {
+        "type": "image",
+        "aspect": "12/7",
+        "src": "assets/img/baEKBtdehcmcmRqCc0oj5w-960x560.webp",
+        "zoom": "assets/img/baEKBtdehcmcmRqCc0oj5w-1200x700.webp",
+        "w": "960",
+        "h": "560"
+      }
+    ],
+    [
+      {
+        "type": "image",
+        "aspect": "12/7",
+        "src": "assets/img/kRtbKnK1PHmed0v6I67uQf-1200x700.webp",
+        "zoom": "assets/img/kRtbKnK1PHmed0v6I67uQf-1200x700.webp",
+        "w": "1200",
+        "h": "700"
+      }
+    ]
+  ]
+}

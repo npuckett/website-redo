@@ -1,0 +1,86 @@
+{
+  "slug": "stemcloud-1",
+  "section": "work",
+  "title": "STEMcloud",
+  "subtitle": null,
+  "year": "2006–08",
+  "with": "with ecoLogicStudio",
+  "thumb": {
+    "type": "image",
+    "src": "assets/img/bXubv3MylxIfBVuT7HqOfp-640x320.webp",
+    "srcset": "assets/img/bXubv3MylxIfBVuT7HqOfp-1280x640.webp 2x"
+  },
+  "credits": [
+    {
+      "label": "Collaborator",
+      "entries": [
+        [
+          "EcoLogicStudio"
+        ]
+      ]
+    },
+    {
+      "label": "Exhibitions",
+      "entries": [
+        [
+          "<em>2008 International Biennial of Contemporary Art</em>",
+          "Seville, Spain"
+        ]
+      ]
+    },
+    {
+      "label": "Publications",
+      "entries": [
+        [
+          "<em>Systemic Architecture</em>",
+          "Routledge, 2012"
+        ]
+      ]
+    }
+  ],
+  "body": [
+    "STEMcloud v2 was developed in collaboration with Ecologic Studio as an interactive installation that invited visitors to participate in the growth of algae that were collected in the water from a local river. A secondary digital monitoring system was created to monitor the health of the overall system and provide visitors with a visualization of their influence on the bioreactor.",
+    "The basic variables in the system were Water + Nutrients + CO2. The CO2 was to be provided by the visitors by blowing into the tubes. The goal for the monitoring system was to track the amount of interaction (and thus CO2) units were receiving, save this to a database to compare to the other variables over time, and reflect this through the intensity of the LEDs. Units which received less CO2 glow brighter to attract attention from visitors to gain theri CO2. The LEDs also provided realtime feedback to users as to which units they were affecting."
+  ],
+  "media": [
+    [
+      {
+        "type": "image",
+        "aspect": "4/3",
+        "src": "assets/img/bJjCnjyMGeRcAOjIn2nbgD-960x720.webp",
+        "srcset": "assets/img/bJjCnjyMGeRcAOjIn2nbgD-960x720.webp 1x, assets/img/bJjCnjyMGeRcAOjIn2nbgD-1440x1080.webp 1.5x",
+        "zoom": "assets/img/bJjCnjyMGeRcAOjIn2nbgD-1632x1224.webp",
+        "w": "960",
+        "h": "720"
+      },
+      {
+        "type": "image",
+        "aspect": "4/3",
+        "src": "assets/img/2Aozf3wL0J1eUF0GvfngLt-960x720.webp",
+        "srcset": "assets/img/2Aozf3wL0J1eUF0GvfngLt-960x720.webp 1x, assets/img/2Aozf3wL0J1eUF0GvfngLt-1920x1440.webp 2x",
+        "zoom": "assets/img/2Aozf3wL0J1eUF0GvfngLt-2880x2160.webp",
+        "w": "960",
+        "h": "720"
+      }
+    ],
+    [
+      {
+        "type": "image",
+        "aspect": "4/3",
+        "src": "assets/img/bQdU4LCh0dygkQNESKgshg-960x720.webp",
+        "srcset": "assets/img/bQdU4LCh0dygkQNESKgshg-960x720.webp 1x, assets/img/bQdU4LCh0dygkQNESKgshg-1920x1440.webp 2x",
+        "zoom": "assets/img/bQdU4LCh0dygkQNESKgshg-2880x2160.webp",
+        "w": "960",
+        "h": "720"
+      },
+      {
+        "type": "image",
+        "aspect": "4/3",
+        "src": "assets/img/8i42hWqn7ybfRUFbdcqZKI-500x375.webp",
+        "zoom": "assets/img/8i42hWqn7ybfRUFbdcqZKI-500x375.webp",
+        "w": "500",
+        "h": "375"
+      }
+    ]
+  ]
+}

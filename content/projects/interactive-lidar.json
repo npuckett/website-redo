@@ -1,0 +1,42 @@
+{
+  "slug": "interactive-lidar",
+  "section": "tools",
+  "title": "Lidar Research",
+  "subtitle": null,
+  "year": "2018–20",
+  "with": null,
+  "thumb": {
+    "type": "video",
+    "src": "assets/video/fWRtGajJbLGd9V71affzMY.mp4"
+  },
+  "credits": [
+    {
+      "label": "Conferences",
+      "entries": [
+        [
+          "<em>Smart Geometry 2018</em>",
+          "Toronto, Canada"
+        ]
+      ]
+    }
+  ],
+  "body": [
+    "This research investigates methods for using lidar as a means of real time interaction. The framework developed, takes the raw point cloud data and converts it into trackable coordinates for visitors in the room. Early versions of this research used machine learning as way to interpret the point cloud into trackable objects. This was achieved by using Unity to generate a simulated custom dataset. Once the method was confirmed in the simulation environment, the model was fed live lidar data and successfully tracked target objects."
+  ],
+  "media": [
+    [
+      {
+        "type": "video",
+        "aspect": "2560/1440",
+        "src": "assets/video/9ZVzAcPaHA6bFPY6FdhvEN.mp4",
+        "poster": "assets/img/gUFdcPqH3o6dNU8IdsrT5a-960x540.webp"
+      },
+      {
+        "type": "video",
+        "aspect": "1920/1080",
+        "src": "assets/video/jq3YkGEkn5igqBDOmuJvf7.mp4",
+        "poster": "assets/img/lONJsJPFs4vb69oMylRLgQ-960x540.webp"
+      }
+    ]
+  ]
+}

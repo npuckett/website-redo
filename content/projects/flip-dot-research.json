@@ -1,0 +1,44 @@
+{
+  "slug": "flip-dot-research",
+  "section": "tools",
+  "title": "FlipDot Research",
+  "subtitle": null,
+  "year": "2019",
+  "with": null,
+  "thumb": {
+    "type": "video",
+    "src": "assets/video/dnPCmuJ6fjfdDt0ILLCHJ0.mp4"
+  },
+  "credits": [
+    {
+      "label": "Dev Team",
+      "entries": [
+        [
+          "Boris Kourtoukov"
+        ],
+        [
+          "Lee Jones"
+        ]
+      ]
+    }
+  ],
+  "body": [
+    "This research investigated methods for controlling flipdot displays created by <a href=\"https://flipdots.com/en/home/\">AlfaZeta</a>. The result was a data protocol and design framework written in Processing that can be used to control displays of multiple sizes. The base code can be found <a href=\"https://github.com/npuckett/flipDots_mouseFollow\">here</a>."
+  ],
+  "media": [
+    [
+      {
+        "type": "video",
+        "aspect": "1920/1080",
+        "src": "assets/video/5TDTFEWSjpYeWtZPzvVgII.mp4",
+        "poster": "assets/img/329cKAGmAEsckgAgCh0FGG-960x540.webp"
+      },
+      {
+        "type": "video",
+        "aspect": "1280/720",
+        "src": "assets/video/a9oed83Zc6ueqpgC8xvPpg.mp4",
+        "poster": "assets/img/gX2SFhH8S7QbtmTJp5Cg4G-960x540.webp"
+      }
+    ]
+  ]
+}

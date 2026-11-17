@@ -1,0 +1,103 @@
+{
+  "slug": "expiry-dates",
+  "section": "work",
+  "title": "Expiry Dates",
+  "subtitle": null,
+  "year": "2017–19",
+  "with": "with Dennis Kavelman",
+  "thumb": {
+    "type": "video",
+    "src": "assets/video/1qehVie3nvqcIWSLZOuBtW.mp4"
+  },
+  "credits": [
+    {
+      "label": "Client",
+      "entries": [
+        [
+          "Dennis Kavelman"
+        ]
+      ]
+    },
+    {
+      "label": "Collaborator",
+      "entries": [
+        [
+          "Six Trends Inc."
+        ]
+      ]
+    },
+    {
+      "label": "Dev Team",
+      "entries": [
+        [
+          "Boris Kourtoukov"
+        ],
+        [
+          "Lee Jones"
+        ]
+      ]
+    },
+    {
+      "label": "Exhibitions",
+      "entries": [
+        [
+          "<em>The Age of You</em>",
+          "Museum of Contemporary Art",
+          "Toronto, Canada"
+        ],
+        [
+          "<em>EDIT: Expo for Design,Innovation, &amp; Technology</em>",
+          "Unilever Factory",
+          "Toronto, Canada"
+        ],
+        [
+          "<em>Expiry Dates</em>",
+          "Facebook Canada",
+          "Toronto, Canada"
+        ]
+      ]
+    }
+  ],
+  "body": [
+    "Expiry Dates is an interactive installation that calculates and visualizes the number of months a person has left to live. Visitors interact with the work through an app that collects data and calculates lifespan. Once the data is submitted, it is visualized on the custom flipdot displays and added to a database. The system continuously cycles through all users in the database over the course of the day."
+  ],
+  "media": [
+    [
+      {
+        "type": "image",
+        "aspect": "823/617",
+        "src": "assets/img/jFUr7HJFmDpb9FnaTc0aYB-823x617.webp",
+        "srcset": "assets/img/jFUr7HJFmDpb9FnaTc0aYB-823x617.webp 1x, assets/img/jFUr7HJFmDpb9FnaTc0aYB-1645x1234.webp 2x",
+        "zoom": "assets/img/jFUr7HJFmDpb9FnaTc0aYB-2880x2160.webp",
+        "w": "823",
+        "h": "617"
+      },
+      {
+        "type": "video",
+        "aspect": "1920/1080",
+        "src": "assets/video/fJqQeqoHZNkbkuBPWGmuKd.mp4",
+        "poster": "assets/img/7niKofV5IkTdjbleyzM8Lj-1096x617.webp"
+      }
+    ],
+    [
+      {
+        "type": "image",
+        "aspect": "4/3",
+        "src": "assets/img/9jNyRxsdPNBdrtuS4m1VuL-960x720.webp",
+        "srcset": "assets/img/9jNyRxsdPNBdrtuS4m1VuL-960x720.webp 1x, assets/img/9jNyRxsdPNBdrtuS4m1VuL-1920x1440.webp 2x",
+        "zoom": "assets/img/9jNyRxsdPNBdrtuS4m1VuL-2880x2160.webp",
+        "w": "960",
+        "h": "720"
+      },
+      {
+        "type": "image",
+        "aspect": "4/3",
+        "src": "assets/img/b6Zw3GgJL1Lbn0P1IpZPjb-960x720.webp",
+        "srcset": "assets/img/b6Zw3GgJL1Lbn0P1IpZPjb-960x720.webp 1x, assets/img/b6Zw3GgJL1Lbn0P1IpZPjb-1920x1440.webp 2x",
+        "zoom": "assets/img/b6Zw3GgJL1Lbn0P1IpZPjb-2880x2160.webp",
+        "w": "960",
+        "h": "720"
+      }
+    ]
+  ]
+}

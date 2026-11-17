@@ -1,0 +1,82 @@
+{
+  "slug": "metafolly",
+  "section": "work",
+  "title": "METAfolly",
+  "subtitle": null,
+  "year": "2013–16",
+  "with": "with ecoLogicStudio",
+  "thumb": {
+    "type": "image",
+    "src": "assets/img/jseElizny9xcU8zgPEQtig-640x320.webp",
+    "srcset": "assets/img/jseElizny9xcU8zgPEQtig-1280x640.webp 2x"
+  },
+  "credits": [
+    {
+      "label": "Collaborators",
+      "entries": [
+        [
+          "EcoLogicStudio"
+        ]
+      ]
+    },
+    {
+      "label": "Exhibitions",
+      "entries": [
+        [
+          "<em>ArchiLab 2013: Naturalizing Architecture</em>",
+          "FRAC Centre",
+          "Orleans, France"
+        ],
+        [
+          "<em>Globale: Exo-Evolution Exhibition</em>",
+          "ZKM Museum",
+          "Karlsruhe, Germany"
+        ],
+        [
+          "<em>1000m2 of Desire</em>",
+          "Centre de Cultura Contemporània",
+          "Barcelona, Spain"
+        ]
+      ]
+    }
+  ],
+  "body": [
+    "METAfolly is an interactive installation developed with EcoLogicStudio that creates an artificial swarm organism of material and sound that is linked to the movement of visitors around it. The project seeks to create a new type of “natural” system from manufactured materials, electronic components, and custom software. Embedded into the structure are 300 piezo buzzers that produce 1 of 4 distinct tones. These individual tones are created by a custom software control and a material buffer that combine to form the sound of an individual “cricket”. The METAfolly works to keep each of the buzzers in a given tone in sync, while the movement of the visitors introduces a delay. The audio effect of the movement is that of a swarm of invisible entities scattering and then moving back into unison. This interaction creates a dynamic interaction between the visitors and the structure even though it is completely motionless. To develop this behaviour, a wireless control interface was developed to allow all variables to be tuned in real-time. The overall effect is an interplay of an invisible swarm of digital lifeforms in constant tension with the visitors."
+  ],
+  "media": [
+    [
+      {
+        "type": "image",
+        "aspect": "16/9",
+        "src": "assets/img/j6MunTTdrkyeVpxR2sPFhT-1920x1080.webp",
+        "zoom": "assets/img/j6MunTTdrkyeVpxR2sPFhT-2000x1125.webp",
+        "w": "1920",
+        "h": "1080"
+      }
+    ],
+    [
+      {
+        "type": "video",
+        "aspect": "1280/720",
+        "src": "assets/video/dfW5RmO8a17b6YqNGGAEFO.mp4",
+        "poster": "assets/img/bz8GGdAYv2mfgjHb6cFdyD-1920x1080.webp"
+      }
+    ],
+    [
+      {
+        "type": "video",
+        "aspect": "850/540",
+        "src": "assets/video/29wwhMRiKiXcFMeK7qs1ZD.mp4",
+        "poster": "assets/img/gHz35ft6wpXdLBB95h9EDX-917x583.webp"
+      },
+      {
+        "type": "image",
+        "aspect": "91/53",
+        "src": "assets/img/aGoE3uUrp9ld9N1BSmG4rL-1001x583.webp",
+        "zoom": "assets/img/aGoE3uUrp9ld9N1BSmG4rL-1200x700.webp",
+        "w": "1001",
+        "h": "583"
+      }
+    ]
+  ]
+}

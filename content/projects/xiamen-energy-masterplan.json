@@ -1,0 +1,101 @@
+{
+  "slug": "xiamen-energy-masterplan",
+  "section": "work",
+  "title": "Xiamen Energy Masterplan",
+  "subtitle": null,
+  "year": "2009–10",
+  "with": "with CHORA",
+  "thumb": {
+    "type": "image",
+    "src": "assets/img/jSX8t76DPgdbcOmch4ey4r-640x320.webp",
+    "srcset": "assets/img/jSX8t76DPgdbcOmch4ey4r-1200x600.webp 2x"
+  },
+  "credits": [
+    {
+      "label": "Collaborators",
+      "entries": [
+        [
+          "CHORA Architecture"
+        ]
+      ]
+    },
+    {
+      "label": "Exhibitions",
+      "entries": [
+        [
+          "<em>Post-Fact: Visualizing Information</em>",
+          "Monterrey, Mexico"
+        ],
+        [
+          "<em>Post-Oil Cities</em>",
+          "IFA Gallery",
+          "Stuttgart, Germany"
+        ],
+        [
+          "<em>Climate Incubator</em>",
+          "PBSA",
+          "Dusseldorf, Germany"
+        ],
+        [
+          "<em>International Energy Expo</em>",
+          "Xiamen, China"
+        ]
+      ]
+    },
+    {
+      "label": "Publications",
+      "entries": [
+        [
+          "<em>Inside Smart Geometry</em>",
+          "Wiley, 2013"
+        ],
+        [
+          "<em>Taiwan Strait Incubator</em>",
+          "Arch+ 196/197"
+        ]
+      ]
+    }
+  ],
+  "body": [
+    "The Xiamen Energy Masterplan Model was developed with CHORA as part of the Taiwan Strait Incubator project. This portion of the scheme looks to establish Xiamen as the first “green” or energy efficient city in China. To achieve this the city commissioned an overall “Energy Masterplan” from CHORA which addresses this goal at a large scale through infrastructure and building projects, as well as local interventions by residents. The model looked to address the need to visualize individual projects in the context of the overall scheme to both educate the public and act as a planning tool for developers, designers, and city officials. This is achieved by combining unique animations in conjunction with detailed screen-based information.",
+    "Commissioned by the City of Xiamen, China"
+  ],
+  "media": [
+    [
+      {
+        "type": "image",
+        "aspect": "12/7",
+        "src": "assets/img/9hmbw55vwHBeOjG0nyY8cR-960x560.webp",
+        "zoom": "assets/img/9hmbw55vwHBeOjG0nyY8cR-1200x700.webp",
+        "w": "960",
+        "h": "560"
+      },
+      {
+        "type": "image",
+        "aspect": "12/7",
+        "src": "assets/img/dSAKw38Q0AdfAtIRj2edP6-960x560.webp",
+        "zoom": "assets/img/dSAKw38Q0AdfAtIRj2edP6-1200x700.webp",
+        "w": "960",
+        "h": "560"
+      }
+    ],
+    [
+      {
+        "type": "image",
+        "aspect": "12/7",
+        "src": "assets/img/5ZeNQbqtYmNbLYoGVOF4QY-960x560.webp",
+        "zoom": "assets/img/5ZeNQbqtYmNbLYoGVOF4QY-1200x700.webp",
+        "w": "960",
+        "h": "560"
+      },
+      {
+        "type": "image",
+        "aspect": "12/7",
+        "src": "assets/img/6RsrCEkRa25fhPBiYC1hTv-960x560.webp",
+        "zoom": "assets/img/6RsrCEkRa25fhPBiYC1hTv-1200x700.webp",
+        "w": "960",
+        "h": "560"
+      }
+    ]
+  ]
+}

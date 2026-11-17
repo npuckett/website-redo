@@ -1,0 +1,230 @@
+{
+  "slug": "rur",
+  "section": "work",
+  "title": "Robot Wearables",
+  "subtitle": "R.U.R: A Torrent of Light",
+  "year": "2022",
+  "with": "with Tapestry Opera",
+  "thumb": {
+    "type": "image",
+    "src": "assets/img/fAK0EDBpcXvfzX6rVfqNvX-640x320.webp",
+    "srcset": "assets/img/fAK0EDBpcXvfzX6rVfqNvX-1280x640.webp 2x"
+  },
+  "credits": [
+    {
+      "label": "Collaborators",
+      "entries": [
+        [
+          "Tapestry Opera Company"
+        ]
+      ]
+    },
+    {
+      "label": "Awards",
+      "entries": [
+        [
+          "2022 Dora Mavor Moore Awards",
+          "<em>Outstanding Production</em>",
+          "<em>Outstanding Achievement in Design</em>",
+          "<em>Outstanding Performance by an Ensemble</em>",
+          "<em>Outstanding New Opera</em>",
+          "<em>Outstanding Musical Direction</em>",
+          "<em>Outstanding Direction</em>"
+        ]
+      ]
+    },
+    {
+      "label": "Wearable Technology Design",
+      "entries": [
+        [
+          "Kate Hartman"
+        ],
+        [
+          "Nick Puckett"
+        ],
+        [
+          "Adam Tindale"
+        ]
+      ]
+    },
+    {
+      "label": "Wearables Design Team",
+      "entries": [
+        [
+          "Prayag Ichangimath"
+        ],
+        [
+          "Sam Kingston"
+        ]
+      ]
+    },
+    {
+      "label": "Composer",
+      "entries": [
+        [
+          "Nicole Lizee"
+        ]
+      ]
+    },
+    {
+      "label": "Libretto",
+      "entries": [
+        [
+          "Nicolas Billon"
+        ]
+      ]
+    },
+    {
+      "label": "Director",
+      "entries": [
+        [
+          "Michael Mori"
+        ]
+      ]
+    },
+    {
+      "label": "Music Design",
+      "entries": [
+        [
+          "Gregory Oh"
+        ]
+      ]
+    },
+    {
+      "label": "Lighting Design",
+      "entries": [
+        [
+          "Michelle Ramsay"
+        ]
+      ]
+    },
+    {
+      "label": "Set Design",
+      "entries": [
+        [
+          "Cameron Anderson"
+        ]
+      ]
+    },
+    {
+      "label": "Costume Design",
+      "entries": [
+        [
+          "Joanna Yu"
+        ]
+      ]
+    },
+    {
+      "label": "Projection Design",
+      "entries": [
+        [
+          "Cameron Davis"
+        ]
+      ]
+    },
+    {
+      "label": "Sound Design",
+      "entries": [
+        [
+          "Debashis Sinha"
+        ]
+      ]
+    },
+    {
+      "label": "Photography",
+      "entries": [
+        [
+          "Elana Emer"
+        ],
+        [
+          "Dahlia Katz"
+        ]
+      ]
+    }
+  ],
+  "body": [
+    "For the world premiere of <em>R.U.R A Torrent of Light</em>, we collaborated with Tapestry Opera to create a series of wearable devices that were embedded into the costumes of performers and worn by musicians. The opera was created for the 100th anniversary of the original play <em>Rossum's Universal Robots</em> by Karel Capek. The goal of these devices was to provide new forms of visual and audio information within the narrative of the opera. Two main types of devices were created: Primus, an LED badge and collar, and Radius, a set of wearable speakers. Each of thedevices utilized a networked microcontroller that received either color data or sound cues throughout the performance. The animated lighting sequences were created as video animations that were sampled within Isadora and sent to the wearables as OSC messages. Each device used a unique IP address which allowed different animations to be streamed to multiple characters simultaneously. The Radius devices had a series of sound files stored locally on an SD card that were triggered using OSC messages. In both cases, the custom firmware written for the devices allowed the sound, light, and projection designers to use their standard software interfaces to control this new type of output. The enclosures for each of the devices were created as custom 3d prints using a combination of FDM and resin printing using a Form3."
+  ],
+  "media": [
+    [
+      {
+        "type": "image",
+        "aspect": "3/2",
+        "src": "assets/img/3acnJNDRFWEgcho0rTehFK-1920x1280.webp",
+        "srcset": "assets/img/3acnJNDRFWEgcho0rTehFK-1920x1280.webp 1x, assets/img/3acnJNDRFWEgcho0rTehFK-2880x1920.webp 1.5x",
+        "zoom": "assets/img/3acnJNDRFWEgcho0rTehFK-3240x2160.webp",
+        "w": "1920",
+        "h": "1280",
+        "caption": "Photo by Dahlia Katz"
+      }
+    ],
+    [
+      {
+        "type": "image",
+        "aspect": "3/2",
+        "src": "assets/img/54Gchu81zjyeyVkm7CIZpG-960x640.webp",
+        "srcset": "assets/img/54Gchu81zjyeyVkm7CIZpG-960x640.webp 1x, assets/img/54Gchu81zjyeyVkm7CIZpG-1920x1280.webp 2x",
+        "zoom": "assets/img/54Gchu81zjyeyVkm7CIZpG-3240x2160.webp",
+        "w": "960",
+        "h": "640",
+        "caption": "Photo by Dahlia Katz"
+      },
+      {
+        "type": "image",
+        "aspect": "3/2",
+        "src": "assets/img/eRybs6sKk3He6BCWge2FVJ-960x640.webp",
+        "srcset": "assets/img/eRybs6sKk3He6BCWge2FVJ-960x640.webp 1x, assets/img/eRybs6sKk3He6BCWge2FVJ-1919x1280.webp 2x",
+        "zoom": "assets/img/eRybs6sKk3He6BCWge2FVJ-3239x2160.webp",
+        "w": "960",
+        "h": "640",
+        "caption": "Photo by Elana Emer"
+      }
+    ],
+    [
+      {
+        "type": "video",
+        "aspect": "1920/1080",
+        "src": "assets/video/1nlgFdisS2iepoT132TK4p.mp4",
+        "poster": "assets/img/fU9I1i9muoueHfGdu4zpht-1920x1080.webp"
+      }
+    ],
+    [
+      {
+        "type": "video",
+        "aspect": "1920/1080",
+        "src": "assets/video/9HjSG34ko8Wesp5CfHDDiC.mp4",
+        "poster": "assets/img/k18t0kFCQByeVDTgx2kbk8-1920x1080.webp"
+      }
+    ],
+    [
+      {
+        "type": "video",
+        "aspect": "1920/1080",
+        "src": "assets/video/koMcOc6ru1gb161QuCAo0G.mp4",
+        "poster": "assets/img/hQ2D1PXYjjVeXkxI1jOA8w-1920x1080.webp"
+      }
+    ],
+    [
+      {
+        "type": "image",
+        "aspect": "1016/677",
+        "src": "assets/img/fMhETWgRrVOfQJiU3we5LA-1016x677.webp",
+        "srcset": "assets/img/fMhETWgRrVOfQJiU3we5LA-1016x677.webp 1x, assets/img/fMhETWgRrVOfQJiU3we5LA-2030x1354.webp 2x",
+        "zoom": "assets/img/fMhETWgRrVOfQJiU3we5LA-3239x2160.webp",
+        "w": "1016",
+        "h": "677",
+        "caption": "Photo by Elana Emer"
+      },
+      {
+        "type": "image",
+        "aspect": "4/3",
+        "src": "assets/img/cZjq6lRxYhabmwlSGuwVzW-904x678.webp",
+        "srcset": "assets/img/cZjq6lRxYhabmwlSGuwVzW-904x678.webp 1x, assets/img/cZjq6lRxYhabmwlSGuwVzW-1808x1356.webp 2x",
+        "zoom": "assets/img/cZjq6lRxYhabmwlSGuwVzW-2880x2160.webp",
+        "w": "904",
+        "h": "678",
+        "caption": "Primus wearable devices"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "slug": "field-condition",
+  "section": "work",
+  "title": "Field Condition",
+  "subtitle": null,
+  "year": "2010–11",
+  "with": null,
+  "thumb": {
+    "type": "image",
+    "src": "assets/img/jIF3TlVyHHbfwNB7TFuVof-640x320.webp",
+    "srcset": "assets/img/jIF3TlVyHHbfwNB7TFuVof-1200x600.webp 2x"
+  },
+  "credits": [
+    {
+      "label": "Dev Team",
+      "entries": [
+        [
+          "Anton Bakerjian"
+        ],
+        [
+          "Ian Mchone"
+        ]
+      ]
+    },
+    {
+      "label": "Exhibitions",
+      "entries": [
+        [
+          "<em>New Faculty Show</em>",
+          "Land of Tomorrow",
+          "Lexington, USA"
+        ]
+      ]
+    },
+    {
+      "label": "Conferences",
+      "entries": [
+        [
+          "<em>Technarte 2011</em>",
+          "Bilbao, Spain"
+        ]
+      ]
+    },
+    {
+      "label": "Publications",
+      "entries": [
+        [
+          "<em>Fabricate: Making Digital Architecture</em>",
+          "Riverside, 2011"
+        ]
+      ]
+    }
+  ],
+  "body": [
+    "Field condition seeks to push the boundaries of fabrication methods by shaping a rapidly regenerating material: grass. By adjusting its height and angle over the course of the cut, the mower can cut 3d patterns over an infinitely scalable surface. This is possible because the cutting mechanism is pushed by a human operator who must read the onboard speed and heading data to coordinate the speed of the actuators. To achieve this a prototype was created that allowed digital patterns to be created and then “printed” into the grass. Unlike typical CNC cutting the material being shaped responds over time by re-growing and setting up an interactive and ongoing relationship with the person and machine trying to shape it."
+  ],
+  "media": [
+    [
+      {
+        "type": "image",
+        "aspect": "12/7",
+        "src": "assets/img/fb5m0FcdWBIcZaaf7tCB0U-960x560.webp",
+        "zoom": "assets/img/fb5m0FcdWBIcZaaf7tCB0U-1200x700.webp",
+        "w": "960",
+        "h": "560"
+      },
+      {
+        "type": "image",
+        "aspect": "12/7",
+        "src": "assets/img/32lIyshol6SdJN6wxGeIPw-960x560.webp",
+        "zoom": "assets/img/32lIyshol6SdJN6wxGeIPw-1200x700.webp",
+        "w": "960",
+        "h": "560"
+      }
+    ],
+    [
+      {
+        "type": "image",
+        "aspect": "12/7",
+        "src": "assets/img/3YI45FvcMfLb5UvJsNTdb1-960x560.webp",
+        "zoom": "assets/img/3YI45FvcMfLb5UvJsNTdb1-1200x700.webp",
+        "w": "960",
+        "h": "560"
+      },
+      {
+        "type": "image",
+        "aspect": "12/7",
+        "src": "assets/img/aOtzrtwa3NjfFQlHc3yTrH-960x560.webp",
+        "srcset": "assets/img/aOtzrtwa3NjfFQlHc3yTrH-960x560.webp 1x, assets/img/aOtzrtwa3NjfFQlHc3yTrH-1920x1120.webp 2x",
+        "zoom": "assets/img/aOtzrtwa3NjfFQlHc3yTrH-2316x1351.webp",
+        "w": "960",
+        "h": "560"
+      }
+    ]
+  ]
+}

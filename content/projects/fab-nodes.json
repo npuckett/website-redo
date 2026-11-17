@@ -1,0 +1,113 @@
+{
+  "slug": "fab-nodes",
+  "section": "tools",
+  "title": "Fab Nodes",
+  "subtitle": null,
+  "year": "2014",
+  "with": null,
+  "thumb": {
+    "type": "image",
+    "src": "assets/img/0AIxUwOgx6Lc231IoFz5of-640x320.webp",
+    "srcset": "assets/img/0AIxUwOgx6Lc231IoFz5of-1280x640.webp 2x"
+  },
+  "credits": [
+    {
+      "label": "Conferences",
+      "entries": [
+        [
+          "<em>TechNarte 2014</em>",
+          "BilBao, Spain"
+        ]
+      ]
+    }
+  ],
+  "body": [
+    "FabNodes was a research project to use 3d printing as a way to create modular, custom fabrication systems using simple electric motors and servos. The goal was to create a method whereby users could download print files and combine them with motors to create precise, small scale actuators. The research began by creating a system of printable linear actuators from servos. The final phase of the research built on this to create a custom fabrication system for a specific use. In this phase a system was developed for CNC folded sticky notes that were controlled by a digital drawing. A grayscale pattern or image can be created in the software interface and the machine folds each sticky note in relation to the gray scale value of the corresponding pixel. All 3d models are freely downloadable and open source."
+  ],
+  "media": [
+    [
+      {
+        "type": "image",
+        "aspect": "4/3",
+        "src": "assets/img/ePm5qyvQpExeTFZFjPvZPl-480x360.webp",
+        "srcset": "assets/img/ePm5qyvQpExeTFZFjPvZPl-480x360.webp 1x, assets/img/ePm5qyvQpExeTFZFjPvZPl-960x720.webp 2x",
+        "zoom": "assets/img/ePm5qyvQpExeTFZFjPvZPl-2880x2160.webp",
+        "w": "480",
+        "h": "360"
+      },
+      {
+        "type": "image",
+        "aspect": "4/3",
+        "src": "assets/img/j1zIs2N7EW5cuGUAJnOSs2-480x360.webp",
+        "srcset": "assets/img/j1zIs2N7EW5cuGUAJnOSs2-480x360.webp 1x, assets/img/j1zIs2N7EW5cuGUAJnOSs2-960x720.webp 2x",
+        "zoom": "assets/img/j1zIs2N7EW5cuGUAJnOSs2-2880x2160.webp",
+        "w": "480",
+        "h": "360"
+      },
+      {
+        "type": "image",
+        "aspect": "4/3",
+        "src": "assets/img/iXBWTnfIX3JbhX98GrM58I-480x360.webp",
+        "srcset": "assets/img/iXBWTnfIX3JbhX98GrM58I-480x360.webp 1x, assets/img/iXBWTnfIX3JbhX98GrM58I-960x720.webp 2x",
+        "zoom": "assets/img/iXBWTnfIX3JbhX98GrM58I-2880x2160.webp",
+        "w": "480",
+        "h": "360"
+      },
+      {
+        "type": "image",
+        "aspect": "4/3",
+        "src": "assets/img/6BIVd8KpDEwdPDEGWf99dV-480x360.webp",
+        "srcset": "assets/img/6BIVd8KpDEwdPDEGWf99dV-480x360.webp 1x, assets/img/6BIVd8KpDEwdPDEGWf99dV-960x720.webp 2x",
+        "zoom": "assets/img/6BIVd8KpDEwdPDEGWf99dV-2880x2160.webp",
+        "w": "480",
+        "h": "360"
+      }
+    ],
+    [
+      {
+        "type": "image",
+        "aspect": "611/356",
+        "src": "assets/img/e9cTjtqXS49e30TNwKbsbK-611x356.webp",
+        "srcset": "assets/img/e9cTjtqXS49e30TNwKbsbK-611x356.webp 1x, assets/img/e9cTjtqXS49e30TNwKbsbK-915x534.webp 1.5x",
+        "zoom": "assets/img/e9cTjtqXS49e30TNwKbsbK-1200x700.webp",
+        "w": "611",
+        "h": "356"
+      },
+      {
+        "type": "image",
+        "aspect": "1/1",
+        "src": "assets/img/fYIbdMS9xRqdFzG7vsaAUf-357x357.webp",
+        "srcset": "assets/img/fYIbdMS9xRqdFzG7vsaAUf-357x357.webp 1x, assets/img/fYIbdMS9xRqdFzG7vsaAUf-714x714.webp 2x",
+        "zoom": "assets/img/fYIbdMS9xRqdFzG7vsaAUf-1024x1024.webp",
+        "w": "357",
+        "h": "357"
+      },
+      {
+        "type": "video",
+        "aspect": "640/480",
+        "src": "assets/video/iX9h0bZPwXGg3HGbZ5J28k.mp4",
+        "poster": "assets/img/iPu6nlsR008diznuNI2q81-476x357.webp"
+      },
+      {
+        "type": "image",
+        "aspect": "4/3",
+        "src": "assets/img/i3s6cIu4EmhcysPNJt0GMk-476x357.webp",
+        "srcset": "assets/img/i3s6cIu4EmhcysPNJt0GMk-476x357.webp 1x, assets/img/i3s6cIu4EmhcysPNJt0GMk-952x714.webp 2x",
+        "zoom": "assets/img/i3s6cIu4EmhcysPNJt0GMk-1600x1200.webp",
+        "w": "476",
+        "h": "357"
+      }
+    ],
+    [
+      {
+        "type": "image",
+        "aspect": "640/221",
+        "src": "assets/img/ldUSAKNyxmKgnCyOXSRqgJ-1920x663.webp",
+        "srcset": "assets/img/ldUSAKNyxmKgnCyOXSRqgJ-1920x663.webp 1x, assets/img/ldUSAKNyxmKgnCyOXSRqgJ-2877x994.webp 1.5x",
+        "zoom": "assets/img/ldUSAKNyxmKgnCyOXSRqgJ-3648x1260.webp",
+        "w": "1920",
+        "h": "663"
+      }
+    ]
+  ]
+}

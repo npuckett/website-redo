@@ -1,0 +1,233 @@
+{
+  "title": "Tools",
+  "lede": "Software and hardware developed alongside the work: control systems, tracking, libraries, and custom devices.",
+  "featured": [
+    "interactive-lidar",
+    "flip-dot-research",
+    "blackbox",
+    "fab-nodes"
+  ],
+  "index": [
+    {
+      "name": "PrimusCentral",
+      "kind": "software",
+      "stack": "Python / HTML / ArtNet",
+      "year": "2026–",
+      "description": "Lighting effects controls for multi-devices over Wi-Fi"
+    },
+    {
+      "name": "Multi-Camera Homography System",
+      "kind": "software",
+      "stack": "Python / OpenCV / CUDA",
+      "year": "2026",
+      "description": "Real-time 3D human tracking from standard security feeds"
+    },
+    {
+      "name": "DropCeiling Lighting Control",
+      "kind": "software",
+      "stack": "Python / SQL",
+      "year": "2026–",
+      "description": "Interactive control of standard LED lights via multi-level evolution"
+    },
+    {
+      "name": "P5-Phone",
+      "kind": "software",
+      "stack": "JavaScript",
+      "year": "2025–",
+      "description": "P5.js library to enable sensor-based interactions on smartphones"
+    },
+    {
+      "name": "The Arduino Library",
+      "kind": "software",
+      "stack": "JavaScript / HTML",
+      "year": "2025",
+      "description": "Explorable interface of all current Arduino libraries based on physical library methods"
+    },
+    {
+      "name": "P5-UWB",
+      "kind": "software",
+      "stack": "JavaScript",
+      "year": "2025",
+      "description": "P5.js library for Ultra Wide Band (UWB), real-time spatial tracking"
+    },
+    {
+      "name": "Preposition Programming",
+      "kind": "software",
+      "stack": "JavaScript / HTML",
+      "year": "2025",
+      "description": "Instructional website that explains core programming concepts via prepositions"
+    },
+    {
+      "name": "Pixel Mapper",
+      "kind": "software",
+      "stack": "Processing / Arduino",
+      "year": "2022",
+      "description": "Video-driven light controller for multiple devices via OSC",
+      "usedIn": [
+        "rur"
+      ]
+    },
+    {
+      "name": "DMX Plan",
+      "kind": "software",
+      "stack": "Processing / Arduino",
+      "year": "2022",
+      "description": "Control system for 24 DMX lights as an animated architectural plan",
+      "usedIn": [
+        "airbubble"
+      ]
+    },
+    {
+      "name": "Multi-Person LIDAR",
+      "kind": "software",
+      "stack": "Processing / GLSL",
+      "year": "2020",
+      "description": "Room-scale tracking of people using standard 2D LIDAR",
+      "page": "interactive-lidar",
+      "usedIn": [
+        "pulse2"
+      ]
+    },
+    {
+      "name": "FlipDot Controller",
+      "kind": "software",
+      "stack": "Processing",
+      "year": "2019",
+      "description": "Custom control system for AlfaZeta flipdot hardware",
+      "page": "flip-dot-research",
+      "usedIn": [
+        "expiry-dates"
+      ]
+    },
+    {
+      "name": "Algae Health Control",
+      "kind": "software",
+      "stack": "Arduino",
+      "year": "2015",
+      "description": "Control system linking position data, temperature, and pH to control solenoid valves",
+      "usedIn": [
+        "urban-algae-folly"
+      ]
+    },
+    {
+      "name": "Algae Flow Simulator",
+      "kind": "software",
+      "stack": "JavaScript / Box2D",
+      "year": "2015",
+      "description": "Two-dimensional simulation of algae flow through custom ETFE panels",
+      "usedIn": [
+        "urban-algae-folly"
+      ],
+      "minor": true
+    },
+    {
+      "name": "LIDAR to multiServo",
+      "kind": "software",
+      "stack": "Arduino",
+      "year": "2015",
+      "description": "Control system linking the input of a single point LIDAR to 180 servo motors",
+      "usedIn": [
+        "pulse1"
+      ]
+    },
+    {
+      "name": "RFID Studio",
+      "kind": "software",
+      "stack": "Processing / Arduino",
+      "year": "2013",
+      "description": "Control system for 8 camera streaming system via RFID readers",
+      "usedIn": [
+        "mai-responsive-broadcast"
+      ],
+      "minor": true
+    },
+    {
+      "name": "BlackBox Curing Controller",
+      "kind": "software",
+      "stack": "Processing / Arduino",
+      "year": "2012",
+      "description": "Control software for the BlackBox UV curing system",
+      "page": "blackbox",
+      "minor": true
+    },
+    {
+      "name": "Multi-Robot Control",
+      "kind": "software",
+      "stack": "Maya / Arduino",
+      "year": "2010",
+      "description": "Animation-based control for multi-robot coordination",
+      "usedIn": [
+        "robotic-folding"
+      ],
+      "minor": true
+    },
+    {
+      "name": "LED Animation System",
+      "kind": "software",
+      "stack": "Arduino / Flash",
+      "year": "2009",
+      "description": "Control system for 400 individual LEDs as informational patterns",
+      "usedIn": [
+        "xiamen-energy-masterplan"
+      ],
+      "minor": true
+    },
+    {
+      "name": "Breath to Light",
+      "kind": "software",
+      "stack": "Arduino / Flash",
+      "year": "2008",
+      "description": "Control for measuring interaction via a network of piezoelectric sensors",
+      "usedIn": [
+        "stemcloud-1"
+      ],
+      "minor": true
+    },
+    {
+      "name": "MayaComponents",
+      "kind": "software",
+      "stack": "Maya / HTML / Flash",
+      "year": "2005",
+      "description": "Design system for creating and deploying smart components across 3D surfaces",
+      "minor": true
+    },
+    {
+      "name": "Auxetic Controller",
+      "kind": "software",
+      "stack": "Max/MSP",
+      "year": "2004",
+      "description": "Interactive control of a 3D auxetic mesh",
+      "minor": true
+    },
+    {
+      "name": "FlightControl",
+      "kind": "software",
+      "stack": "Maya / HTML / Flash",
+      "year": "2004",
+      "description": "Real-time link for Heathrow Airport flight data to a digital model",
+      "minor": true
+    },
+    {
+      "name": "PrimusNode",
+      "kind": "hardware",
+      "stack": "",
+      "year": "2026",
+      "description": "Wireless, modular RGB LED controller via ArtNet"
+    },
+    {
+      "name": "DropCeiling Controller",
+      "kind": "hardware",
+      "stack": "",
+      "year": "2026",
+      "description": "Eight 0–10 V outputs via ArtNet, Bluetooth, or WebSerial"
+    },
+    {
+      "name": "Fab Nodes",
+      "kind": "hardware",
+      "stack": "",
+      "year": "2014",
+      "description": "3D-printable linear actuators and modular, custom fabrication systems",
+      "page": "fab-nodes"
+    }
+  ]
+}
