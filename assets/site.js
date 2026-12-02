@@ -52,7 +52,7 @@
   function show(i) {
     at = (i + items.length) % items.length;
     var el = items[at];
-    var fc = el.parentNode.querySelector('figcaption');
+    var fc = el.closest('figure').querySelector('figcaption');
     img.src = el.dataset.zoom || el.currentSrc || el.src;
     img.alt = el.alt || '';
     cap.textContent = fc ? fc.textContent : '';

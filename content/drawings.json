@@ -1,351 +1,343 @@
 {
   "title": "Drawings",
-  "media": [
-    [
-      {
-        "type": "image",
-        "aspect": "314/405",
-        "src": "assets/img/cGNCZSfXWIpcFNllmKUjW0-628x810.webp",
-        "srcset": "assets/img/cGNCZSfXWIpcFNllmKUjW0-628x810.webp 1x, assets/img/cGNCZSfXWIpcFNllmKUjW0-1255x1620.webp 2x",
-        "zoom": "assets/img/cGNCZSfXWIpcFNllmKUjW0-1279x1650.webp",
-        "w": "628",
-        "h": "810",
-        "caption": "Detail of Pulse V1 Antennae unit"
-      },
-      {
-        "type": "image",
-        "aspect": "646/405",
-        "src": "assets/img/lyWEneFSHftesFcGOaHPOL-1292x810.webp",
-        "srcset": "assets/img/lyWEneFSHftesFcGOaHPOL-1292x810.webp 1x, assets/img/lyWEneFSHftesFcGOaHPOL-2583x1620.webp 2x",
-        "zoom": "assets/img/lyWEneFSHftesFcGOaHPOL-2631x1650.webp",
-        "w": "1292",
-        "h": "810",
-        "caption": "Pulse V1 Sensing System. Each antenna is mapped in space to an interaction zone. If the LIDAR detects anyone in any of the 12 sub-zone while passing through, that antennae is NOT pulsed."
-      }
-    ],
-    [
-      {
-        "type": "video",
-        "aspect": "960/720",
-        "src": "assets/video/6rstRTu06eaflRCCdAQptm.mp4",
-        "poster": "assets/img/i7sewfbWKeJd5tpUIxLmFk-960x720.webp"
-      },
-      {
-        "type": "image",
-        "aspect": "4/3",
-        "src": "assets/img/gLudhuP8P6lbM7ktLpQOli-960x720.webp",
-        "zoom": "assets/img/gLudhuP8P6lbM7ktLpQOli-1024x768.webp",
-        "w": "960",
-        "h": "720",
-        "caption": "System Logic for STEMcloud"
-      }
-    ],
-    [
-      {
-        "type": "image",
-        "aspect": "1097/639",
-        "src": "assets/img/huCm87cXOH6eqOIQuZeoZL-1097x639.webp",
-        "srcset": "assets/img/huCm87cXOH6eqOIQuZeoZL-1097x639.webp 1x, assets/img/huCm87cXOH6eqOIQuZeoZL-2190x1278.webp 2x",
-        "zoom": "assets/img/huCm87cXOH6eqOIQuZeoZL-2316x1351.webp",
-        "w": "1097",
-        "h": "639",
-        "caption": "FieldCondition V3 design with multiple cutting heads"
-      },
-      {
-        "type": "image",
-        "aspect": "823/640",
-        "src": "assets/img/hCWs4yCyakQeDIVE4gAMBi-823x640.webp",
-        "srcset": "assets/img/hCWs4yCyakQeDIVE4gAMBi-823x640.webp 1x, assets/img/hCWs4yCyakQeDIVE4gAMBi-1644x1280.webp 2x",
-        "zoom": "assets/img/hCWs4yCyakQeDIVE4gAMBi-2775x2160.webp",
-        "w": "823",
-        "h": "640",
-        "caption": "METAfolly software logic. Movement around the installation increased the delay between the individual buzzers. The system continuously tries to get all tones in sync."
-      }
-    ],
-    [
-      {
-        "type": "video",
-        "aspect": "454/360",
-        "src": "assets/video/lSzxMk20pQAcDSs4ri5jE2.mp4",
-        "poster": "assets/img/lfzPnZyRwQrejhy8ywosRz-826x655.webp"
-      },
-      {
-        "type": "image",
-        "aspect": "797/478",
-        "src": "assets/img/36htTlXZYc1eKI2SYQlLdi-797x478.webp",
-        "zoom": "assets/img/36htTlXZYc1eKI2SYQlLdi-797x478.webp",
-        "w": "797",
-        "h": "478",
-        "caption": "Weaving testes using simple agents programmed in Massive 3D."
-      }
-    ],
-    [
-      {
-        "type": "image",
-        "aspect": "292/179",
-        "src": "assets/img/jMsvljjmNj7dVQ9qbbqU60-876x537.webp",
-        "zoom": "assets/img/jMsvljjmNj7dVQ9qbbqU60-876x537.webp",
-        "w": "876",
-        "h": "537",
-        "caption": "Control logic and components of the MAI Responsive Broadcast system."
-      },
-      {
-        "type": "video",
-        "aspect": "1280/720",
-        "src": "assets/video/9SGJCivVWHgb2Xx3WQN7O7.mp4",
-        "poster": "assets/img/1ZKliZl2uK5eyym6YnkoJf-1000x563.webp"
-      }
-    ],
-    [
-      {
-        "type": "video",
-        "aspect": "1920/1080",
-        "src": "assets/video/2F2IVjuGy9EdQgloZzeZBC.mp4",
-        "poster": "assets/img/2NZ20Fu7EFMd2TDQa8DvBc-1920x1080.webp"
-      }
-    ],
-    [
-      {
-        "type": "image",
-        "aspect": "603/853",
-        "src": "assets/img/6PbZaT8UhK5bvK9a29K3CH-603x853.webp",
-        "zoom": "assets/img/6PbZaT8UhK5bvK9a29K3CH-795x1125.webp",
-        "w": "603",
-        "h": "853",
-        "caption": "Interactive Components used in Urban Algae Folly. Position of visitors is balance with overall algae health by controlling the flow of algae via solenoid valves."
-      },
-      {
-        "type": "image",
-        "aspect": "439/284",
-        "src": "assets/img/gwUpwhMu5MCfmjj7wjen4A-1317x852.webp",
-        "srcset": "assets/img/gwUpwhMu5MCfmjj7wjen4A-1317x852.webp 1x, assets/img/gwUpwhMu5MCfmjj7wjen4A-2633x1704.webp 2x",
-        "zoom": "assets/img/gwUpwhMu5MCfmjj7wjen4A-2898x1875.webp",
-        "w": "1317",
-        "h": "852",
-        "caption": "CV as a GAN Chart. Created for Pathways to Practice keynote to try and explain my pathway."
-      }
-    ],
-    [
-      {
-        "type": "video",
-        "aspect": "1920/1080",
-        "src": "assets/video/ky3X0Bx5WvqdX2iFrhQoIe.mp4",
-        "poster": "assets/img/3U0p9LNtrwpcqtt4Hx8OJx-1920x1080.webp"
-      }
-    ],
-    [
-      {
-        "type": "video",
-        "aspect": "1920/1080",
-        "src": "assets/video/f8hyavI1SBvcEwpafNsEAQ.mp4",
-        "poster": "assets/img/1dgf2GRQbMidmJvFZHI8rt-1920x1080.webp"
-      }
-    ],
-    [
-      {
-        "type": "image",
-        "aspect": "955/737",
-        "src": "assets/img/cUW7QpDtpoMbC6u7pUsc9Y-955x737.webp",
-        "srcset": "assets/img/cUW7QpDtpoMbC6u7pUsc9Y-955x737.webp 1x, assets/img/cUW7QpDtpoMbC6u7pUsc9Y-1907x1474.webp 2x",
-        "zoom": "assets/img/cUW7QpDtpoMbC6u7pUsc9Y-2200x1700.webp",
-        "w": "955",
-        "h": "737",
-        "caption": "Control logic of Fieldcondition V1 mower. Angle of the cutting is changed over the course of a pass to match the pre-designed pattern."
-      },
-      {
-        "type": "image",
-        "aspect": "965/738",
-        "src": "assets/img/5Re1LZ2y9eeehjT8u6MATo-965x738.webp",
-        "srcset": "assets/img/5Re1LZ2y9eeehjT8u6MATo-965x738.webp 1x, assets/img/5Re1LZ2y9eeehjT8u6MATo-1929x1476.webp 2x",
-        "zoom": "assets/img/5Re1LZ2y9eeehjT8u6MATo-2823x2160.webp",
-        "w": "965",
-        "h": "738",
-        "caption": "All components of the RUR wireless control system."
-      }
-    ],
-    [
-      {
-        "type": "video",
-        "aspect": "960/720",
-        "src": "assets/video/fDc3yvCck3vf4vxbUyrYZx.mp4",
-        "poster": "assets/img/hIWn5gMmqQMbJbLcsQlkL6-972x729.webp"
-      },
-      {
-        "type": "image",
-        "aspect": "947/729",
-        "src": "assets/img/jFRiMKGYMv1fiMmGrpOlVt-947x729.webp",
-        "srcset": "assets/img/jFRiMKGYMv1fiMmGrpOlVt-947x729.webp 1x, assets/img/jFRiMKGYMv1fiMmGrpOlVt-1893x1458.webp 2x",
-        "zoom": "assets/img/jFRiMKGYMv1fiMmGrpOlVt-2804x2160.webp",
-        "w": "947",
-        "h": "729",
-        "caption": "Detail of METAfolly logic. The specific amount of delay for each buzzer is determined by it’s distance from the ‘key’ buzzer. All 3d coordinates are embedded in the Arduino code."
-      }
-    ],
-    [
-      {
-        "type": "image",
-        "aspect": "168/125",
-        "src": "assets/img/h71M8wau32efjCpmoRhLJJ-672x500.webp",
-        "zoom": "assets/img/h71M8wau32efjCpmoRhLJJ-700x521.webp",
-        "w": "672",
-        "h": "500",
-        "caption": "Scoring and attachment plan for folding of Asimov Chair"
-      },
-      {
-        "type": "image",
-        "aspect": "744/299",
-        "src": "assets/img/1Ts7ypT5UtRg9iV17uFkoN-744x299.webp",
-        "zoom": "assets/img/1Ts7ypT5UtRg9iV17uFkoN-744x299.webp",
-        "w": "744",
-        "h": "299",
-        "caption": "Simulated folding of Asimov Chair"
-      }
-    ],
-    [
-      {
-        "type": "image",
-        "aspect": "1920/883",
-        "src": "assets/img/jYungWaYWKTg8tcKgT69Ni-1920x883.webp",
-        "zoom": "assets/img/jYungWaYWKTg8tcKgT69Ni-2435x1120.webp",
-        "w": "1920",
-        "h": "883",
-        "caption": "Standard design process of Puckett RanD"
-      }
-    ],
-    [
-      {
-        "type": "video",
-        "aspect": "640/480",
-        "src": "assets/video/a1C2VBm4vRqeAnb1RjKxkr.mp4",
-        "poster": "assets/img/h6F4ZxBumPgeJViwUTU8yr-880x660.webp"
-      },
-      {
-        "type": "video",
-        "aspect": "850/540",
-        "src": "assets/video/9xJoJMm2QZxelGENNhGmX4.mp4",
-        "poster": "assets/img/91ozCZwoLARfbkDWgGEH9h-1038x660.webp"
-      }
-    ],
-    [
-      {
-        "type": "video",
-        "aspect": "892/898",
-        "src": "assets/video/1Zo1tURpr6odApnEsiKQ7M.mp4",
-        "poster": "assets/img/1YdoD7U19ZbcCd7aw20Ay0-818x824.webp"
-      },
-      {
-        "type": "video",
-        "aspect": "480/360",
-        "src": "assets/video/1dC5mgrkEDBcpAZ7ZHQ31B.mp4",
-        "poster": "assets/img/9f4ZTisocpgdZhMptEodMa-1100x825.webp"
-      }
-    ],
-    [
-      {
-        "type": "image",
-        "aspect": "189/146",
-        "src": "assets/img/k2bn5EykAeqfuE59jlGdYB-945x730.webp",
-        "srcset": "assets/img/k2bn5EykAeqfuE59jlGdYB-945x730.webp 1x, assets/img/k2bn5EykAeqfuE59jlGdYB-1417x1094.webp 1.5x",
-        "zoom": "assets/img/k2bn5EykAeqfuE59jlGdYB-1650x1275.webp",
-        "w": "945",
-        "h": "730",
-        "caption": "The “Art of Probably”"
-      },
-      {
-        "type": "image",
-        "aspect": "975/731",
-        "src": "assets/img/18zkWGx8nsmeH2jKkYkZ8Y-975x731.webp",
-        "zoom": "assets/img/18zkWGx8nsmeH2jKkYkZ8Y-1024x768.webp",
-        "w": "975",
-        "h": "731",
-        "caption": "Cut and score pattern for individual units in the Parametric Partition"
-      }
-    ],
-    [
-      {
-        "type": "video",
-        "aspect": "1280/720",
-        "src": "assets/video/gBOGzDt4UZnfKzOOLLnKCJ.mp4",
-        "poster": "assets/img/2fa0RMITH9GglLgg3Sz5Ww-1920x1080.webp"
-      }
-    ],
-    [
-      {
-        "type": "image",
-        "aspect": "16/9",
-        "src": "assets/img/dYdJUA4t6bKfJAqtdl6tFu-1920x1080.webp",
-        "zoom": "assets/img/dYdJUA4t6bKfJAqtdl6tFu-2000x1125.webp",
-        "w": "1920",
-        "h": "1080",
-        "caption": "Structure, Mechanical, and Interactive systems of Urban Algae Folly"
-      }
-    ],
-    [
-      {
-        "type": "image",
-        "aspect": "1171/749",
-        "src": "assets/img/8ROTWi4kpPygrni22LsGk0-1171x749.webp",
-        "zoom": "assets/img/8ROTWi4kpPygrni22LsGk0-1440x922.webp",
-        "w": "1171",
-        "h": "749",
-        "caption": "Software Interface of MAI Responsive Livestream. GUI is modelled after carnival rides."
-      },
-      {
-        "type": "image",
-        "aspect": "1/1",
-        "src": "assets/img/eizxZMANHlic4vgGv2Cg79-749x749.webp",
-        "srcset": "assets/img/eizxZMANHlic4vgGv2Cg79-749x749.webp 1x, assets/img/eizxZMANHlic4vgGv2Cg79-1498x1498.webp 2x",
-        "zoom": "assets/img/eizxZMANHlic4vgGv2Cg79-1500x1500.webp",
-        "w": "749",
-        "h": "749",
-        "caption": "Camera and RFID network used to control MAI Responsive Broadcast."
-      }
-    ],
-    [
-      {
-        "type": "video",
-        "aspect": "408/304",
-        "src": "assets/video/kwBSaFGxODmfADsDzNINDY.mp4",
-        "poster": "assets/img/49unOU178dCg86ZbJKHx4N-1099x819.webp"
-      },
-      {
-        "type": "video",
-        "aspect": "720/720",
-        "src": "assets/video/eVQLn8SFXcleDYh1d2E1sS.mp4",
-        "poster": "assets/img/hTXI3P916X4eVeFquMMeMN-820x820.webp"
-      }
-    ],
-    [
-      {
-        "type": "video",
-        "aspect": "676/540",
-        "src": "assets/video/dHNDuzzPtzCfEM0hATbBq4.mp4",
-        "poster": "assets/img/7EFLHnLSGsUcYGwE1b8XbC-928x742.webp"
-      },
-      {
-        "type": "video",
-        "aspect": "960/720",
-        "src": "assets/video/kHYX2ZJvgEwdxwchlbQl6Y.mp4",
-        "poster": "assets/img/6KTNtyOmCIjcYPKh557oWW-989x742.webp"
-      }
-    ],
-    [
-      {
-        "type": "image",
-        "aspect": "256/181",
-        "src": "assets/img/jmyDnj4a0yXfDdaKNOmIrA-768x543.webp",
-        "srcset": "assets/img/jmyDnj4a0yXfDdaKNOmIrA-768x543.webp 1x, assets/img/jmyDnj4a0yXfDdaKNOmIrA-1535x1086.webp 2x",
-        "zoom": "assets/img/jmyDnj4a0yXfDdaKNOmIrA-3054x2160.webp",
-        "w": "768",
-        "h": "543",
-        "caption": "Realtime status of Urban Algae Folly displayed on its website."
-      },
-      {
-        "type": "video",
-        "aspect": "1366/644",
-        "src": "assets/video/eHFyqEDlQxOcZAZzAbE2as.mp4",
-        "poster": "assets/img/lHUg987Pm7DdgfBZGv3MEu-1151x543.webp"
-      }
-    ]
+  "generalLabel": "Studio",
+  "items": [
+    {
+      "project": "pulse1",
+      "type": "image",
+      "aspect": "314/405",
+      "src": "assets/img/cGNCZSfXWIpcFNllmKUjW0-628x810.webp",
+      "srcset": "assets/img/cGNCZSfXWIpcFNllmKUjW0-628x810.webp 1x, assets/img/cGNCZSfXWIpcFNllmKUjW0-1255x1620.webp 2x",
+      "zoom": "assets/img/cGNCZSfXWIpcFNllmKUjW0-1279x1650.webp",
+      "w": "628",
+      "h": "810",
+      "caption": "Detail of Pulse V1 Antennae unit"
+    },
+    {
+      "project": "pulse1",
+      "type": "image",
+      "aspect": "646/405",
+      "src": "assets/img/lyWEneFSHftesFcGOaHPOL-1292x810.webp",
+      "srcset": "assets/img/lyWEneFSHftesFcGOaHPOL-1292x810.webp 1x, assets/img/lyWEneFSHftesFcGOaHPOL-2583x1620.webp 2x",
+      "zoom": "assets/img/lyWEneFSHftesFcGOaHPOL-2631x1650.webp",
+      "w": "1292",
+      "h": "810",
+      "caption": "Pulse V1 Sensing System. Each antenna is mapped in space to an interaction zone. If the LIDAR detects anyone in any of the 12 sub-zone while passing through, that antennae is NOT pulsed."
+    },
+    {
+      "project": "interactive-lidar",
+      "type": "video",
+      "aspect": "960/720",
+      "src": "assets/video/6rstRTu06eaflRCCdAQptm.mp4",
+      "poster": "assets/img/i7sewfbWKeJd5tpUIxLmFk-960x720.webp"
+    },
+    {
+      "project": "stemcloud-1",
+      "type": "image",
+      "aspect": "4/3",
+      "src": "assets/img/gLudhuP8P6lbM7ktLpQOli-960x720.webp",
+      "zoom": "assets/img/gLudhuP8P6lbM7ktLpQOli-1024x768.webp",
+      "w": "960",
+      "h": "720",
+      "caption": "System Logic for STEMcloud"
+    },
+    {
+      "project": "field-condition",
+      "type": "image",
+      "aspect": "1097/639",
+      "src": "assets/img/huCm87cXOH6eqOIQuZeoZL-1097x639.webp",
+      "srcset": "assets/img/huCm87cXOH6eqOIQuZeoZL-1097x639.webp 1x, assets/img/huCm87cXOH6eqOIQuZeoZL-2190x1278.webp 2x",
+      "zoom": "assets/img/huCm87cXOH6eqOIQuZeoZL-2316x1351.webp",
+      "w": "1097",
+      "h": "639",
+      "caption": "FieldCondition V3 design with multiple cutting heads"
+    },
+    {
+      "project": "metafolly",
+      "type": "image",
+      "aspect": "823/640",
+      "src": "assets/img/hCWs4yCyakQeDIVE4gAMBi-823x640.webp",
+      "srcset": "assets/img/hCWs4yCyakQeDIVE4gAMBi-823x640.webp 1x, assets/img/hCWs4yCyakQeDIVE4gAMBi-1644x1280.webp 2x",
+      "zoom": "assets/img/hCWs4yCyakQeDIVE4gAMBi-2775x2160.webp",
+      "w": "823",
+      "h": "640",
+      "caption": "METAfolly software logic. Movement around the installation increased the delay between the individual buzzers. The system continuously tries to get all tones in sync."
+    },
+    {
+      "project": "partition",
+      "type": "video",
+      "aspect": "454/360",
+      "src": "assets/video/lSzxMk20pQAcDSs4ri5jE2.mp4",
+      "poster": "assets/img/lfzPnZyRwQrejhy8ywosRz-826x655.webp"
+    },
+    {
+      "project": "partition",
+      "type": "image",
+      "aspect": "797/478",
+      "src": "assets/img/36htTlXZYc1eKI2SYQlLdi-797x478.webp",
+      "zoom": "assets/img/36htTlXZYc1eKI2SYQlLdi-797x478.webp",
+      "w": "797",
+      "h": "478",
+      "caption": "Weaving testes using simple agents programmed in Massive 3D."
+    },
+    {
+      "project": "mai-responsive-broadcast",
+      "type": "image",
+      "aspect": "292/179",
+      "src": "assets/img/jMsvljjmNj7dVQ9qbbqU60-876x537.webp",
+      "zoom": "assets/img/jMsvljjmNj7dVQ9qbbqU60-876x537.webp",
+      "w": "876",
+      "h": "537",
+      "caption": "Control logic and components of the MAI Responsive Broadcast system."
+    },
+    {
+      "project": "kinect-research-framework",
+      "type": "video",
+      "aspect": "1280/720",
+      "src": "assets/video/9SGJCivVWHgb2Xx3WQN7O7.mp4",
+      "poster": "assets/img/1ZKliZl2uK5eyym6YnkoJf-1000x563.webp"
+    },
+    {
+      "project": "rur",
+      "type": "video",
+      "aspect": "1920/1080",
+      "src": "assets/video/2F2IVjuGy9EdQgloZzeZBC.mp4",
+      "poster": "assets/img/2NZ20Fu7EFMd2TDQa8DvBc-1920x1080.webp"
+    },
+    {
+      "project": "urban-algae-folly",
+      "type": "image",
+      "aspect": "603/853",
+      "src": "assets/img/6PbZaT8UhK5bvK9a29K3CH-603x853.webp",
+      "zoom": "assets/img/6PbZaT8UhK5bvK9a29K3CH-795x1125.webp",
+      "w": "603",
+      "h": "853",
+      "caption": "Interactive Components used in Urban Algae Folly. Position of visitors is balance with overall algae health by controlling the flow of algae via solenoid valves."
+    },
+    {
+      "type": "image",
+      "aspect": "439/284",
+      "src": "assets/img/gwUpwhMu5MCfmjj7wjen4A-1317x852.webp",
+      "srcset": "assets/img/gwUpwhMu5MCfmjj7wjen4A-1317x852.webp 1x, assets/img/gwUpwhMu5MCfmjj7wjen4A-2633x1704.webp 2x",
+      "zoom": "assets/img/gwUpwhMu5MCfmjj7wjen4A-2898x1875.webp",
+      "w": "1317",
+      "h": "852",
+      "caption": "CV as a GAN Chart. Created for Pathways to Practice keynote to try and explain my pathway."
+    },
+    {
+      "project": "airbubble",
+      "type": "video",
+      "aspect": "1920/1080",
+      "src": "assets/video/ky3X0Bx5WvqdX2iFrhQoIe.mp4",
+      "poster": "assets/img/3U0p9LNtrwpcqtt4Hx8OJx-1920x1080.webp"
+    },
+    {
+      "project": "interactive-lidar",
+      "type": "video",
+      "aspect": "1920/1080",
+      "src": "assets/video/f8hyavI1SBvcEwpafNsEAQ.mp4",
+      "poster": "assets/img/1dgf2GRQbMidmJvFZHI8rt-1920x1080.webp"
+    },
+    {
+      "project": "field-condition",
+      "type": "image",
+      "aspect": "955/737",
+      "src": "assets/img/cUW7QpDtpoMbC6u7pUsc9Y-955x737.webp",
+      "srcset": "assets/img/cUW7QpDtpoMbC6u7pUsc9Y-955x737.webp 1x, assets/img/cUW7QpDtpoMbC6u7pUsc9Y-1907x1474.webp 2x",
+      "zoom": "assets/img/cUW7QpDtpoMbC6u7pUsc9Y-2200x1700.webp",
+      "w": "955",
+      "h": "737",
+      "caption": "Control logic of Fieldcondition V1 mower. Angle of the cutting is changed over the course of a pass to match the pre-designed pattern."
+    },
+    {
+      "project": "rur",
+      "type": "image",
+      "aspect": "965/738",
+      "src": "assets/img/5Re1LZ2y9eeehjT8u6MATo-965x738.webp",
+      "srcset": "assets/img/5Re1LZ2y9eeehjT8u6MATo-965x738.webp 1x, assets/img/5Re1LZ2y9eeehjT8u6MATo-1929x1476.webp 2x",
+      "zoom": "assets/img/5Re1LZ2y9eeehjT8u6MATo-2823x2160.webp",
+      "w": "965",
+      "h": "738",
+      "caption": "All components of the RUR wireless control system."
+    },
+    {
+      "project": "kinect-research-framework",
+      "type": "video",
+      "aspect": "960/720",
+      "src": "assets/video/fDc3yvCck3vf4vxbUyrYZx.mp4",
+      "poster": "assets/img/hIWn5gMmqQMbJbLcsQlkL6-972x729.webp"
+    },
+    {
+      "project": "metafolly",
+      "type": "image",
+      "aspect": "947/729",
+      "src": "assets/img/jFRiMKGYMv1fiMmGrpOlVt-947x729.webp",
+      "srcset": "assets/img/jFRiMKGYMv1fiMmGrpOlVt-947x729.webp 1x, assets/img/jFRiMKGYMv1fiMmGrpOlVt-1893x1458.webp 2x",
+      "zoom": "assets/img/jFRiMKGYMv1fiMmGrpOlVt-2804x2160.webp",
+      "w": "947",
+      "h": "729",
+      "caption": "Detail of METAfolly logic. The specific amount of delay for each buzzer is determined by it’s distance from the ‘key’ buzzer. All 3d coordinates are embedded in the Arduino code."
+    },
+    {
+      "project": "robotic-folding",
+      "type": "image",
+      "aspect": "168/125",
+      "src": "assets/img/h71M8wau32efjCpmoRhLJJ-672x500.webp",
+      "zoom": "assets/img/h71M8wau32efjCpmoRhLJJ-700x521.webp",
+      "w": "672",
+      "h": "500",
+      "caption": "Scoring and attachment plan for folding of Asimov Chair"
+    },
+    {
+      "project": "robotic-folding",
+      "type": "image",
+      "aspect": "744/299",
+      "src": "assets/img/1Ts7ypT5UtRg9iV17uFkoN-744x299.webp",
+      "zoom": "assets/img/1Ts7ypT5UtRg9iV17uFkoN-744x299.webp",
+      "w": "744",
+      "h": "299",
+      "caption": "Simulated folding of Asimov Chair"
+    },
+    {
+      "type": "image",
+      "aspect": "1920/883",
+      "src": "assets/img/jYungWaYWKTg8tcKgT69Ni-1920x883.webp",
+      "zoom": "assets/img/jYungWaYWKTg8tcKgT69Ni-2435x1120.webp",
+      "w": "1920",
+      "h": "883",
+      "caption": "Standard design process of Puckett RanD"
+    },
+    {
+      "project": "pulse1",
+      "type": "video",
+      "aspect": "640/480",
+      "src": "assets/video/a1C2VBm4vRqeAnb1RjKxkr.mp4",
+      "poster": "assets/img/h6F4ZxBumPgeJViwUTU8yr-880x660.webp"
+    },
+    {
+      "project": "metafolly",
+      "type": "video",
+      "aspect": "850/540",
+      "src": "assets/video/9xJoJMm2QZxelGENNhGmX4.mp4",
+      "poster": "assets/img/91ozCZwoLARfbkDWgGEH9h-1038x660.webp"
+    },
+    {
+      "project": "interactive-lidar",
+      "type": "video",
+      "aspect": "892/898",
+      "src": "assets/video/1Zo1tURpr6odApnEsiKQ7M.mp4",
+      "poster": "assets/img/1YdoD7U19ZbcCd7aw20Ay0-818x824.webp"
+    },
+    {
+      "project": "robotic-folding",
+      "type": "video",
+      "aspect": "480/360",
+      "src": "assets/video/1dC5mgrkEDBcpAZ7ZHQ31B.mp4",
+      "poster": "assets/img/9f4ZTisocpgdZhMptEodMa-1100x825.webp"
+    },
+    {
+      "type": "image",
+      "aspect": "189/146",
+      "src": "assets/img/k2bn5EykAeqfuE59jlGdYB-945x730.webp",
+      "srcset": "assets/img/k2bn5EykAeqfuE59jlGdYB-945x730.webp 1x, assets/img/k2bn5EykAeqfuE59jlGdYB-1417x1094.webp 1.5x",
+      "zoom": "assets/img/k2bn5EykAeqfuE59jlGdYB-1650x1275.webp",
+      "w": "945",
+      "h": "730",
+      "caption": "The “Art of Probably”"
+    },
+    {
+      "project": "partition",
+      "type": "image",
+      "aspect": "975/731",
+      "src": "assets/img/18zkWGx8nsmeH2jKkYkZ8Y-975x731.webp",
+      "zoom": "assets/img/18zkWGx8nsmeH2jKkYkZ8Y-1024x768.webp",
+      "w": "975",
+      "h": "731",
+      "caption": "Cut and score pattern for individual units in the Parametric Partition"
+    },
+    {
+      "project": "interactive-lidar",
+      "type": "video",
+      "aspect": "1280/720",
+      "src": "assets/video/gBOGzDt4UZnfKzOOLLnKCJ.mp4",
+      "poster": "assets/img/2fa0RMITH9GglLgg3Sz5Ww-1920x1080.webp"
+    },
+    {
+      "project": "urban-algae-folly",
+      "type": "image",
+      "aspect": "16/9",
+      "src": "assets/img/dYdJUA4t6bKfJAqtdl6tFu-1920x1080.webp",
+      "zoom": "assets/img/dYdJUA4t6bKfJAqtdl6tFu-2000x1125.webp",
+      "w": "1920",
+      "h": "1080",
+      "caption": "Structure, Mechanical, and Interactive systems of Urban Algae Folly"
+    },
+    {
+      "project": "mai-responsive-broadcast",
+      "type": "image",
+      "aspect": "1171/749",
+      "src": "assets/img/8ROTWi4kpPygrni22LsGk0-1171x749.webp",
+      "zoom": "assets/img/8ROTWi4kpPygrni22LsGk0-1440x922.webp",
+      "w": "1171",
+      "h": "749",
+      "caption": "Software Interface of MAI Responsive Livestream. GUI is modelled after carnival rides."
+    },
+    {
+      "project": "mai-responsive-broadcast",
+      "type": "image",
+      "aspect": "1/1",
+      "src": "assets/img/eizxZMANHlic4vgGv2Cg79-749x749.webp",
+      "srcset": "assets/img/eizxZMANHlic4vgGv2Cg79-749x749.webp 1x, assets/img/eizxZMANHlic4vgGv2Cg79-1498x1498.webp 2x",
+      "zoom": "assets/img/eizxZMANHlic4vgGv2Cg79-1500x1500.webp",
+      "w": "749",
+      "h": "749",
+      "caption": "Camera and RFID network used to control MAI Responsive Broadcast."
+    },
+    {
+      "project": "cybergardening",
+      "type": "video",
+      "aspect": "408/304",
+      "src": "assets/video/kwBSaFGxODmfADsDzNINDY.mp4",
+      "poster": "assets/img/49unOU178dCg86ZbJKHx4N-1099x819.webp"
+    },
+    {
+      "project": "pulse2",
+      "type": "video",
+      "aspect": "720/720",
+      "src": "assets/video/eVQLn8SFXcleDYh1d2E1sS.mp4",
+      "poster": "assets/img/hTXI3P916X4eVeFquMMeMN-820x820.webp"
+    },
+    {
+      "project": "partition",
+      "type": "video",
+      "aspect": "676/540",
+      "src": "assets/video/dHNDuzzPtzCfEM0hATbBq4.mp4",
+      "poster": "assets/img/7EFLHnLSGsUcYGwE1b8XbC-928x742.webp"
+    },
+    {
+      "project": "interactive-lidar",
+      "type": "video",
+      "aspect": "960/720",
+      "src": "assets/video/kHYX2ZJvgEwdxwchlbQl6Y.mp4",
+      "poster": "assets/img/6KTNtyOmCIjcYPKh557oWW-989x742.webp"
+    },
+    {
+      "project": "urban-algae-folly",
+      "type": "image",
+      "aspect": "256/181",
+      "src": "assets/img/jmyDnj4a0yXfDdaKNOmIrA-768x543.webp",
+      "srcset": "assets/img/jmyDnj4a0yXfDdaKNOmIrA-768x543.webp 1x, assets/img/jmyDnj4a0yXfDdaKNOmIrA-1535x1086.webp 2x",
+      "zoom": "assets/img/jmyDnj4a0yXfDdaKNOmIrA-3054x2160.webp",
+      "w": "768",
+      "h": "543",
+      "caption": "Realtime status of Urban Algae Folly displayed on its website."
+    },
+    {
+      "project": "urban-algae-folly",
+      "type": "video",
+      "aspect": "1366/644",
+      "src": "assets/video/eHFyqEDlQxOcZAZzAbE2as.mp4",
+      "poster": "assets/img/lHUg987Pm7DdgfBZGv3MEu-1151x543.webp"
+    }
   ]
 }

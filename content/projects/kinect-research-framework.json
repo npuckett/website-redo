@@ -1,0 +1,30 @@
+{
+  "slug": "kinect-research-framework",
+  "section": "tools",
+  "title": "Kinect Research Framework",
+  "subtitle": null,
+  "year": null,
+  "with": null,
+  "thumb": {
+    "type": "image",
+    "src": "assets/img/hIWn5gMmqQMbJbLcsQlkL6-972x729.webp"
+  },
+  "credits": [],
+  "body": [],
+  "media": [
+    [
+      {
+        "type": "video",
+        "aspect": "960/720",
+        "src": "assets/video/fDc3yvCck3vf4vxbUyrYZx.mp4",
+        "poster": "assets/img/hIWn5gMmqQMbJbLcsQlkL6-972x729.webp"
+      },
+      {
+        "type": "video",
+        "aspect": "1280/720",
+        "src": "assets/video/9SGJCivVWHgb2Xx3WQN7O7.mp4",
+        "poster": "assets/img/1ZKliZl2uK5eyym6YnkoJf-1000x563.webp"
+      }
+    ]
+  ]
+}

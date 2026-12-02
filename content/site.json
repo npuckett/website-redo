@@ -7,7 +7,7 @@
   "favicon": "assets/img/igKSVYWlYzAg1WgxxksRmK-32x32.png",
   "nav": [
     {
-      "label": "Work",
+      "label": "Projects",
       "href": "/"
     },
     {
@@ -40,6 +40,5 @@
       "label": "LinkedIn",
       "url": "https://www.linkedin.com/in/puckettrand"
     }
-  ],
-  "lede": "Puckett Research & Design is a studio founded by Nick Puckett that creates works that question the product and process of design."
+  ]
 }

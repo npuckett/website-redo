@@ -18,8 +18,8 @@ font scripts need Python 3.
 
 ```
 content/            the site's source of truth — edit these
-  site.json           title, lede, nav, social links
-  work.json           order of the Work grid
+  site.json           title, nav, social links
+  work.json           order of the Projects (home) grid
   tools.json          Tools cards + software/hardware index
   projects/*.json     one file per project page
   about.json
@@ -47,7 +47,8 @@ preserved:
 `/expiry-dates` `/stemcloud-1` `/robotic-folding` `/field-condition`
 `/cybergardening` `/flip-dot-research` `/fab-nodes` `/partition`
 
-plus `/`, `/about`, and `/drawings`. `/tools` is new.
+plus `/`, `/about`, and `/drawings`. `/tools` and
+`/kinect-research-framework` are new.
 
 ## Editing content
 
@@ -63,13 +64,18 @@ plus `/`, `/about`, and `/drawings`. `/tools` is new.
 - `media` — a list of rows, each a list of items. Items in a row share a
   height automatically from their `aspect`; the first row is the page's lead.
 
-**Work grid.** `work.json` is the ordered list of slugs on the home page.
+**Projects grid.** `work.json` is the ordered list of slugs on the home page.
 Prev/next links follow that order.
 
 **Tools.** `tools.json` has `featured` (slugs shown as cards, in order) and
 `index`, the full software/hardware list. An index entry can set `page` (slug
 of its project page) and `usedIn` (slugs of works it ran in). `usedIn` also
 adds a "Tools" credit to those project pages.
+
+**Drawings.** `drawings.json` is a flat `items` list. Give an item a
+`project` slug and it is grouped under that project on `/drawings` and shown
+in a Drawings section on the project's own page; items without one fall under
+`generalLabel`.
 
 **Adding a project.** Add `content/projects/<slug>.json`, then add the slug
 to `work.json` or to `featured` in `tools.json`. The build creates `/<slug>`.

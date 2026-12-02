@@ -7,10 +7,10 @@
  *
  * Content model
  *   site.json            title, nav, social, lede
- *   work.json            ordered slugs shown on the Work page
+ *   work.json            ordered slugs shown on the Projects (home) page
  *   tools.json           featured slugs + the software/hardware index
  *   projects/<slug>.json one page each (section: "work" | "tools")
- *   drawings.json        one gallery
+ *   drawings.json        flat list of items, each optionally tagged with a project slug
  *   about.json           bio
  */
 'use strict';
@@ -39,7 +39,7 @@ const projects = new Map(
 );
 
 const SECTIONS = {
-  work: { label: 'Work', href: '/', order: work.projects },
+  work: { label: 'Projects', href: '/', order: work.projects },
   tools: { label: 'Tools', href: '/tools', order: tools.featured },
 };
 
@@ -106,7 +106,6 @@ function footer() {
     .map((s) => `<a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.label)}</a>`)
     .join('\n          ');
   return `    <footer class="site-footer">
-      <span>© ${new Date().getFullYear()} ${esc(site.title)}</span>
       <nav aria-label="Elsewhere">
           <a href="mailto:${esc(about.email)}">${esc(about.email)}</a>
           ${links}
@@ -114,13 +113,13 @@ function footer() {
     </footer>`;
 }
 
-/** Thumbnail + always-visible caption. Used on Work and Tools. */
-function card(p, depth) {
+/** Thumbnail + always-visible caption. Used on Projects and Tools. */
+function card(p, depth, showYear = true) {
   const media =
     p.thumb.type === 'video'
       ? `<video src="${esc(asset(p.thumb.src, depth))}" autoplay loop muted playsinline preload="metadata"></video>`
       : `<img src="${esc(asset(p.thumb.src, depth))}"${attr('srcset', srcset(p.thumb.srcset, depth))} alt="" loading="lazy" decoding="async" />`;
-  const meta = [p.year, p.with].filter(Boolean).map(esc).join(' <i>·</i> ');
+  const meta = [showYear && p.year, p.with].filter(Boolean).map(esc).join(' <i>·</i> ');
   return `        <a class="card" href="${esc(link('/' + p.slug, depth))}">
           <div class="card-media">${media}</div>
           <div class="card-text">
@@ -172,6 +171,51 @@ function gallery(rows, depth, cls) {
   return `    <div class="gallery${cls ? ' ' + cls : ''}">\n${html}\n    </div>`;
 }
 
+/* ---------------------------------------------------------------- drawings */
+
+/** Same-size bordered cell; the drawing sits inside it uncropped. */
+function tile(item, depth) {
+  const caption = item.caption ? `\n          <figcaption>${item.caption}</figcaption>` : '';
+  let inner;
+  if (item.type === 'video') {
+    const poster = asset(item.poster, depth);
+    inner = `<button class="video" type="button" data-src="${esc(asset(item.src, depth))}" aria-label="Play video">
+              ${poster ? `<img src="${esc(poster)}" alt="" loading="lazy" decoding="async" />` : ''}
+              <span class="play" aria-hidden="true"></span>
+            </button>`;
+  } else {
+    inner = `<img class="zoomable"${attr('data-zoom', asset(item.zoom, depth))} src="${esc(asset(item.src, depth))}"${attr('srcset', srcset(item.srcset, depth))} alt="${esc(item.caption ? stripTags(item.caption) : '')}" loading="lazy" decoding="async" />`;
+  }
+  return `        <figure class="tile">
+          <div class="tile-media">
+            ${inner}
+          </div>${caption}
+        </figure>`;
+}
+
+const drawingsFor = (slug) => drawings.items.filter((d) => (d.project || null) === slug);
+
+for (const d of drawings.items) {
+  if (d.project && !projects.has(d.project)) throw new Error(`drawings: unknown project "${d.project}"`);
+}
+
+/** Drawings section on a project page, linking to its group on /drawings. */
+function projectDrawings(p, depth) {
+  // Skip anything the page already shows in its main gallery.
+  const shown = new Set(p.media.flat().map((m) => m.src));
+  const items = drawingsFor(p.slug).filter((d) => !shown.has(d.src));
+  if (!items.length) return '';
+  return `    <section class="drawings-block" id="drawings">
+      <header>
+        <h2>Drawings</h2>
+        <a class="meta" href="${esc(link('/drawings', depth))}#${esc(p.slug)}">All drawings →</a>
+      </header>
+      <div class="tiles">
+${items.map((it) => tile(it, depth)).join('\n')}
+      </div>
+    </section>`;
+}
+
 /* ------------------------------------------------------------------ shell */
 
 function page({ title, description, bodyClass, depth, current, main }) {
@@ -217,9 +261,8 @@ function renderWork() {
     bodyClass: 'page-work',
     depth: 0,
     current: '/',
-    main: () => `    <section class="lede"><p>${esc(site.lede)}</p></section>
-    <section class="cards">
-${work.projects.map((s) => card(projects.get(s), 0)).join('\n')}
+    main: () => `    <section class="cards cards--top">
+${work.projects.map((s) => card(projects.get(s), 0, false)).join('\n')}
     </section>`,
   });
 }
@@ -281,7 +324,7 @@ function renderProject(p) {
   const groups = [...p.credits];
   const tc = toolsCredit(p.slug, depth);
   if (tc) groups.push(tc);
-  const meta = [p.year, p.with].filter(Boolean).map(esc).join(' <i>·</i> ');
+  const meta = p.year ? esc(p.year) : '';
 
   return page({
     title: p.title,
@@ -303,6 +346,7 @@ ${p.body.map((b) => `        <p>${b}</p>`).join('\n')}
       </div>
     </section>
 ${gallery(p.media.slice(1), depth)}
+${projectDrawings(p, depth)}
 ${pager(p, depth)}`,
   });
 }
@@ -355,12 +399,40 @@ ${items.map(row).join('\n')}
 
 function renderDrawings() {
   const depth = 1;
+  // One group per project, in site order, then everything untagged.
+  const order = [...work.projects, ...tools.featured];
+  const rest = [...projects.keys()].filter((s) => !order.includes(s));
+  const groups = [...order, ...rest]
+    .map((slug) => ({ p: projects.get(slug), items: drawingsFor(slug) }))
+    .filter((g) => g.items.length);
+  const general = drawingsFor(null);
+
+  const group = (id, head, items) => `    <section class="drawings-group" id="${esc(id)}">
+      <header>
+        ${head}
+      </header>
+      <div class="tiles">
+${items.map((it) => tile(it, depth)).join('\n')}
+      </div>
+    </section>`;
+
   return page({
     title: drawings.title,
     bodyClass: 'page-drawings',
     depth,
     current: '/drawings',
-    main: () => gallery(drawings.media, depth, 'gallery--loose'),
+    main: () =>
+      [
+        ...groups.map((g) =>
+          group(
+            g.p.slug,
+            `<h2><a href="${esc(link('/' + g.p.slug, depth))}">${esc(g.p.title)}</a></h2>
+        <a class="meta" href="${esc(link('/' + g.p.slug, depth))}">View project →</a>`,
+            g.items
+          )
+        ),
+        general.length ? group('studio', `<h2>${esc(drawings.generalLabel || 'Studio')}</h2>`, general) : '',
+      ].join('\n'),
   });
 }
 
