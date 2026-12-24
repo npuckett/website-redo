@@ -21,7 +21,7 @@ const PAGES = {
       b: ['One large, two small', 'Each run of three projects gets one large still and two thumbnails. The large side alternates.'],
       c: ['List beside images', 'Every project title stays on screen at the left while large images scroll at the right.'],
     },
-    pick: 'a',
+    pick: ['c', 'Your pick'],
   },
   drawings: {
     label: 'Drawings',
@@ -31,19 +31,23 @@ const PAGES = {
       b: ['Contact sheet with filter', 'All drawings in one ruled sheet, with a project list that filters it.'],
       c: ['One frame per project', 'Two large frames per row, one per project. Small thumbnails under a frame switch the drawing in it.'],
     },
-    pick: 'c',
+    pick: ['b', 'Your pick'],
   },
   tools: {
     label: 'Tools',
     current: '/tools',
     options: {
+      d: ['List beside a ruled sheet', 'Built to go with Projects C and Drawings B: tool types at the left filter one ruled sheet, with pictures where the site has them.'],
       a: ['Key cards, lists by type', 'Up to six key tools as cards, then every tool in lists grouped by type.'],
       b: ['Filterable table', 'One table, newest first, with key tools larger at the top and a filter for each type.'],
       c: ['Directory', 'Types set in columns, with links beside every name. Key tools show their details, the rest open on click.'],
     },
-    pick: 'c',
+    pick: ['d', 'New'],
   },
 };
+
+// The three pages that go together. Their menus lead to each other.
+const SET = { home: 'c', drawings: 'b', tools: 'd' };
 
 module.exports = function buildOptions(api) {
   const { work, tools, drawings, projects, drawingsFor } = api;
@@ -81,13 +85,21 @@ module.exports = function buildOptions(api) {
 
   function option(kind, key, cls, main, extra) {
     const p = PAGES[kind];
-    const html = page({
+    const inSet = SET[kind] === key;
+    let html = page({
       title: `${p.label} ${key.toUpperCase()}`,
-      bodyClass: `opt opt-${kind}-${key} ${cls || ''}`.trim(),
+      bodyClass: `opt opt-${kind}-${key}${inSet ? ' opt-set' : ''} ${cls || ''}`.trim(),
       depth: D,
       current: p.current,
       main,
     });
+    if (inSet) {
+      for (const [k, v] of Object.entries(SET)) {
+        const from = `href="${esc(link(PAGES[k].current, D))}"`;
+        const [head, ...rest] = html.split('</header>');
+        html = [head.split(from).join(`href="../${k}-${v}/"`), ...rest].join('</header>');
+      }
+    }
     write(`options/${kind}-${key}/index.html`, wrap(html, bar(kind, key, extra), D));
   }
 
@@ -370,6 +382,57 @@ ${items
   .join('\n')}
     </div>`);
 
+  const pictures = JSON.parse(fs.readFileSync(path.join(__dirname, 'tool-pictures.json'), 'utf8'));
+
+  function picture(t) {
+    const own = pictures[t.name];
+    if (own) {
+      const src = own.src.startsWith('tool-img/') ? `../${own.src}` : asset(own.src, D);
+      const media = src.endsWith('.mp4')
+        ? `<video src="${esc(src)}" autoplay loop muted playsinline preload="metadata"></video>`
+        : `<img src="${esc(src)}" alt="" loading="lazy" decoding="async" />`;
+      return `<div class="card-media${own.fit === 'cover' ? '' : ' is-drawing'}">${media}</div>`;
+    }
+    const p = t.page && projects.get(t.page);
+    return p ? /<div class="card-media">.*?<\/div>/s.exec(card(p, D))[0] : '';
+  }
+
+  option('tools', 'd', '', () => {
+    // Key tools first, then by date; within each, those with a picture lead.
+    const rows = [...all].sort(
+      (x, y) => isKey(y) - isKey(x) || Boolean(picture(y)) - Boolean(picture(x)) || newest(x, y)
+    );
+    return `    <div class="sheet-page">
+      <nav class="sheet-nav" aria-label="Filter by type">
+        <button type="button" data-filter="" aria-pressed="true">All <span>${all.length}</span></button>
+${types.map((type) => `        <button type="button" data-filter="${slugify(type)}" aria-pressed="false">${esc(type)} <span>${all.filter((t) => typeOf(t) === type).length}</span></button>`).join('\n')}
+      </nav>
+      <ol class="sheet tool-sheet">
+${rows
+  .map((t) => {
+    const pic = picture(t);
+    const credit = (pictures[t.name] || {}).credit;
+    const href = target(t);
+    const out = href && !t.page ? ' target="_blank" rel="noopener noreferrer"' : '';
+    const go = (inner, rest) => (href ? `<a href="${esc(href)}"${out}${rest || ''}>${inner}</a>` : inner);
+    const facts = [t.stack || (t.kind === 'hardware' && 'Hardware'), t.year].filter(Boolean).map(esc).join(', ');
+    return `        <li id="${slugify(t.name)}" class="card${isKey(t) ? ' is-key' : ''}${pic ? ' has-pic' : ''}" data-group="${slugify(typeOf(t))}">
+          ${pic ? go(pic, ' tabindex="-1" aria-hidden="true"') : ''}
+          <h3>${go(esc(t.name))}</h3>
+          ${t.description ? `<p>${esc(t.description)}</p>` : ''}
+          <div class="tool-foot">
+            ${facts ? `<span class="t-stack">${facts}</span>` : ''}
+            ${usedLine(t)}
+            ${credit ? `<span class="t-stack">${esc(credit)}</span>` : ''}
+            <span class="t-links">${links(t)}</span>
+          </div>
+        </li>`;
+  })
+  .join('\n')}
+      </ol>
+    </div>`;
+  });
+
   /* ----------------------------------------------------------------- index */
 
   const shot = (name) => {
@@ -378,7 +441,7 @@ ${items
   };
   const entry = (href, name, label, text, pick) => `        <a class="opt-entry" href="${esc(href)}">
           <div class="opt-shot">${shot(name)}</div>
-          <h3>${label}${pick ? ' <span class="meta">Recommended</span>' : ''}</h3>
+          <h3>${label}${pick ? ` <span class="meta">${pick}</span>` : ''}</h3>
           <p>${esc(text)}</p>
         </a>`;
   const index = page({
@@ -394,7 +457,7 @@ ${items
       <div>
 ${entry(link(p.current, 1), `${kind}-current`, 'Current', 'The page as it is now, for comparison.')}
 ${Object.entries(p.options)
-  .map(([k, [name, text]]) => entry(`${kind}-${k}/`, `${kind}-${k}`, `${k.toUpperCase()}. ${esc(name)}`, text, k === p.pick))
+  .map(([k, [name, text]]) => entry(`${kind}-${k}/`, `${kind}-${k}`, `${k.toUpperCase()}. ${esc(name)}`, text, k === p.pick[0] && p.pick[1]))
   .join('\n')}
       </div>
     </section>`
@@ -405,7 +468,8 @@ ${Object.entries(p.options)
 
   write('assets/options.css', fs.readFileSync(path.join(__dirname, 'options.css'), 'utf8'));
   write('assets/options.js', fs.readFileSync(path.join(__dirname, 'options.js'), 'utf8'));
-  const shots = path.join(__dirname, 'shots');
-  if (fs.existsSync(shots)) api.copyDir(shots, path.join(__dirname, '..', 'dist', 'options', 'shots'));
+  for (const dir of ['shots', 'tool-img']) {
+    api.copyDir(path.join(__dirname, dir), path.join(__dirname, '..', 'dist', 'options', dir));
+  }
   console.log('built layout options -> dist/options/');
 };

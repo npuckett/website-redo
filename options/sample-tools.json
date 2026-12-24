@@ -1,5 +1,5 @@
 {
-  "_note": "Snapshot for the /options/ previews only: content/tools.json merged with the claude/tools-links-a2c157 branch, plus the types that branch suggested for the DropCeiling tools. Ignored as soon as content/tools.json has a type on any entry.",
+  "_note": "Snapshot of content/tools.json on the claude/tools-links-a2c157 branch, for the /options/ previews only. Ignored as soon as content/tools.json has a type on any entry.",
   "types": [
     "Lighting & Show Control",
     "Tracking & Sensing",
@@ -129,11 +129,13 @@
       "page": "dropceiling-lighting-control",
       "usedIn": [
         "drop-ceiling-v1"
-      ]
+      ],
+      "repo": "https://github.com/npuckett/Drop-Ceiling"
     },
     {
       "name": "DropCeiling Lighting Control",
       "kind": "software",
+      "type": "Lighting & Show Control",
       "stack": "Python / SQL",
       "year": "2026–",
       "description": "Interactive control of standard LED lights via multi-level evolution",
@@ -141,10 +143,7 @@
       "usedIn": [
         "drop-ceiling-v1"
       ],
-      "repo": "https://github.com/npuckett/Drop-Ceiling",
-      "type": "Lighting & Show Control",
-      "key": true,
-      "link": "https://thedropceiling.com"
+      "repo": "https://github.com/npuckett/Drop-Ceiling"
     },
     {
       "name": "P5-Phone",
@@ -277,7 +276,8 @@
       "description": "Video-driven light controller for multiple devices via OSC",
       "usedIn": [
         "rur"
-      ]
+      ],
+      "repo": "https://github.com/npuckett/tapestry/tree/main/Processing/colorRelay_7"
     },
     {
       "name": "DMX Plan",
@@ -454,30 +454,35 @@
       "stack": "",
       "year": "2026",
       "description": "Wireless, modular RGB LED controller via ArtNet",
-      "repo": "https://github.com/socialbodylab/PrimusV3"
+      "repo": "https://github.com/socialbodylab/PrimusV3",
+      "credits": [
+        {
+          "role": "Designer",
+          "name": "Juan Sulca"
+        }
+      ]
     },
     {
       "name": "DropCeiling Controller",
       "kind": "hardware",
+      "type": "Lighting & Show Control",
       "stack": "",
       "year": "2026",
       "description": "Eight 0–10 V outputs via ArtNet, Bluetooth, or WebSerial",
       "page": "dropceiling-controller",
-      "repo": "https://github.com/npuckett/Drop-Ceiling-Controller",
-      "type": "Lighting & Show Control",
-      "key": true
+      "repo": "https://github.com/npuckett/Drop-Ceiling-Controller"
     },
     {
       "name": "DropCeiling Panel Connector",
       "kind": "hardware",
+      "type": "Fabrication",
       "stack": "3D print",
       "year": "2026",
       "description": "3D-printable joint that turns standard 2 ft × 2 ft ceiling panels into free-standing forms",
       "usedIn": [
         "drop-ceiling-v1"
       ],
-      "repo": "https://github.com/npuckett/Drop-Ceiling",
-      "type": "Fabrication"
+      "repo": "https://github.com/npuckett/Drop-Ceiling"
     },
     {
       "name": "Fab Nodes",
