@@ -41,14 +41,15 @@ Project pages build to `dist/<slug>/index.html`, so they serve at
 `/<slug>` exactly as they did on Carbonmade. Every existing project URL is
 preserved:
 
-`/airbubble` `/rur` `/pulse2` `/responsive-polymers`
+`/drop-ceiling-v1` `/airbubble` `/rur` `/pulse2` `/responsive-polymers`
 `/mai-responsive-broadcast` `/interactive-lidar` `/urban-algae-folly`
 `/xiamen-energy-masterplan` `/pulse1` `/metafolly` `/blackbox`
 `/expiry-dates` `/stemcloud-1` `/robotic-folding` `/field-condition`
 `/cybergardening` `/flip-dot-research` `/fab-nodes` `/partition`
 
 plus `/`, `/about`, and `/drawings`. `/tools` and
-`/kinect-research-framework` are new.
+`/kinect-research-framework` are new, as are `/dropceiling-controller` and
+`/dropceiling-lighting-control`.
 
 ## Editing content
 
@@ -63,6 +64,8 @@ plus `/`, `/about`, and `/drawings`. `/tools` and
 - `body` — a list of paragraphs (inline `<em>`, `<strong>`, `<a>` allowed).
 - `media` — a list of rows, each a list of items. Items in a row share a
   height automatically from their `aspect`; the first row is the page's lead.
+  Item types are `image`, `video` (self-hosted) and `vimeo` (`id`, `title`,
+  `poster`; the player loads only on click).
 
 **Projects grid.** `work.json` is the ordered list of slugs on the home page.
 Prev/next links follow that order.

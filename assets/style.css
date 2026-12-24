@@ -224,6 +224,13 @@ main,
   min-width: 0;
 }
 
+.row iframe {
+  display: block;
+  width: 100%;
+  border: 0;
+  background: var(--tile);
+}
+
 .row img,
 .row video,
 .row .video {

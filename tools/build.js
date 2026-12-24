@@ -141,7 +141,14 @@ function figure(item, depth) {
   const box = ` style="aspect-ratio:${esc(item.aspect)}"`;
 
   let inner;
-  if (item.type === 'video') {
+  if (item.type === 'vimeo') {
+    // Nothing loads from Vimeo until the visitor presses play.
+    const src = `https://player.vimeo.com/video/${item.id}?autoplay=1&dnt=1&title=0&byline=0&portrait=0`;
+    inner = `<button class="video" type="button" data-embed="${esc(src)}" data-title="${esc(item.title)}"${box} aria-label="Play ${esc(item.title || 'video')}">
+            <img src="${esc(asset(item.poster, depth))}" alt=""${loadAttrs} decoding="async" />
+            <span class="play" aria-hidden="true"></span>
+          </button>`;
+  } else if (item.type === 'video') {
     // Poster + play button; site.js swaps in the <video> on click so pages
     // with several films don't preload them all.
     const poster = asset(item.poster, depth);

@@ -1,0 +1,52 @@
+{
+  "slug": "dropceiling-controller",
+  "section": "tools",
+  "title": "DropCeiling Controller",
+  "subtitle": null,
+  "year": "2026",
+  "with": null,
+  "thumb": {
+    "type": "image",
+    "src": "assets/img/dc-controller-thumb-640x320.webp",
+    "srcset": "assets/img/dc-controller-thumb-1280x640.webp 2x"
+  },
+  "credits": [
+    {
+      "label": "PCB Design",
+      "entries": [
+        [
+          "Juan Sulca"
+        ]
+      ]
+    },
+    {
+      "label": "Source",
+      "entries": [
+        [
+          "<a href=\"https://github.com/npuckett/Drop-Ceiling-Controller\">Hardware and firmware</a>"
+        ],
+        [
+          "<a href=\"https://github.com/npuckett/DropCeiling\">Arduino library</a>"
+        ]
+      ]
+    }
+  ],
+  "body": [
+    "An eight-channel controller for dimming standard commercial lighting. It takes in network or local control data and outputs a 0–10V signal per channel, the open protocol many LED ceiling panels already support. The board pairs an ESP32-S3 Feather with wired Ethernet and shows its address, signal status and all eight levels on a built-in display.",
+    "The accompanying Arduino library runs the same board from Art-Net over Ethernet or Wi-Fi, Bluetooth, USB serial, or as a standalone device, so it can be driven by lighting software, TouchDesigner, Python or a p5.js sketch in the browser.",
+    "The controller was developed out of <a href=\"../drop-ceiling-v1/\">Drop Ceiling V1</a>."
+  ],
+  "media": [
+    [
+      {
+        "type": "image",
+        "aspect": "960/720",
+        "src": "assets/img/dc-controller-960x720.webp",
+        "srcset": "assets/img/dc-controller-960x720.webp 1x, assets/img/dc-controller-1440x1080.webp 2x",
+        "zoom": "assets/img/dc-controller-1440x1080.webp",
+        "w": "960",
+        "h": "720"
+      }
+    ]
+  ]
+}
