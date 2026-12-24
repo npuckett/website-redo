@@ -158,13 +158,6 @@
       "caption": "CV as a GAN Chart. Created for Pathways to Practice keynote to try and explain my pathway."
     },
     {
-      "project": "airbubble",
-      "type": "video",
-      "aspect": "1920/1080",
-      "src": "assets/video/ky3X0Bx5WvqdX2iFrhQoIe.mp4",
-      "poster": "assets/img/3U0p9LNtrwpcqtt4Hx8OJx-1920x1080.webp"
-    },
-    {
       "project": "interactive-lidar",
       "type": "video",
       "aspect": "1920/1080",
