@@ -2,6 +2,8 @@
   "title": "Tools",
   "lede": "Software and hardware developed alongside the work: control systems, tracking, libraries, and custom devices.",
   "featured": [
+    "dropceiling-controller",
+    "dropceiling-lighting-control",
     "interactive-lidar",
     "flip-dot-research",
     "blackbox",
@@ -123,14 +125,23 @@
       "type": "Tracking & Sensing",
       "stack": "Python / OpenCV / CUDA",
       "year": "2026",
-      "description": "Real-time 3D human tracking from standard security feeds"
+      "description": "Real-time 3D human tracking from standard security feeds",
+      "page": "dropceiling-lighting-control",
+      "usedIn": [
+        "drop-ceiling-v1"
+      ]
     },
     {
       "name": "DropCeiling Lighting Control",
       "kind": "software",
       "stack": "Python / SQL",
       "year": "2026–",
-      "description": "Interactive control of standard LED lights via multi-level evolution"
+      "description": "Interactive control of standard LED lights via multi-level evolution",
+      "page": "dropceiling-lighting-control",
+      "usedIn": [
+        "drop-ceiling-v1"
+      ],
+      "repo": "https://github.com/npuckett/Drop-Ceiling"
     },
     {
       "name": "P5-Phone",
@@ -447,7 +458,20 @@
       "kind": "hardware",
       "stack": "",
       "year": "2026",
-      "description": "Eight 0–10 V outputs via ArtNet, Bluetooth, or WebSerial"
+      "description": "Eight 0–10 V outputs via ArtNet, Bluetooth, or WebSerial",
+      "page": "dropceiling-controller",
+      "repo": "https://github.com/npuckett/Drop-Ceiling-Controller"
+    },
+    {
+      "name": "DropCeiling Panel Connector",
+      "kind": "hardware",
+      "stack": "3D print",
+      "year": "2026",
+      "description": "3D-printable joint that turns standard 2 ft × 2 ft ceiling panels into free-standing forms",
+      "usedIn": [
+        "drop-ceiling-v1"
+      ],
+      "repo": "https://github.com/npuckett/Drop-Ceiling"
     },
     {
       "name": "Fab Nodes",

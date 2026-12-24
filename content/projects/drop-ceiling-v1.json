@@ -1,0 +1,127 @@
+{
+  "slug": "drop-ceiling-v1",
+  "section": "work",
+  "title": "Drop Ceiling V1",
+  "subtitle": null,
+  "year": "2026",
+  "with": null,
+  "thumb": {
+    "type": "video",
+    "src": "assets/video/dropceiling-v1-thumb.mp4"
+  },
+  "credits": [
+    {
+      "label": "Exhibitions",
+      "entries": [
+        [
+          "<em>DesignTO Festival</em>",
+          "Haworth Toronto Studio",
+          "Toronto, Canada"
+        ]
+      ]
+    },
+    {
+      "label": "Panel Connector Design and Fabrication",
+      "entries": [
+        [
+          "Joshua Pothen"
+        ]
+      ]
+    },
+    {
+      "label": "PCB Design",
+      "entries": [
+        [
+          "Juan Sulca"
+        ]
+      ]
+    },
+    {
+      "label": "Source",
+      "entries": [
+        [
+          "<a href=\"https://github.com/npuckett/Drop-Ceiling\">GitHub</a>"
+        ]
+      ]
+    }
+  ],
+  "body": [
+    "Drop Ceiling is an open-source hardware and software system that turns standard office ceiling lights into an interactive installation. Ordinary 2 ft × 2 ft LED panels can be dimmed through the open 0–10V protocol, which means they can be controlled by almost anything. 3D-printed connectors arrange the panels into new forms, and the brightness of each one is set individually.",
+    "The lights respond to the movement of people on the sidewalk, tracked by standard security cameras. The vision system keeps only anonymous positions and never stores images.",
+    "The light is designed as a character: a virtual point light that moves among the panels, brightening the ones it is closest to. It has goals and a personality, which it tunes over time in response to what it sees, within a budget that preserves the design intent while leaving room to find new ways to respond.",
+    "The project explores how open hardware and software protocols enable new forms of playful re-use. All of the software and design files are freely available on <a href=\"https://github.com/npuckett/Drop-Ceiling\">GitHub</a>. It has since led to a custom <a href=\"../dropceiling-controller/\">eight-channel controller</a>."
+  ],
+  "media": [
+    [
+      {
+        "type": "vimeo",
+        "aspect": "16/9",
+        "id": "1252142203",
+        "title": "Drop Ceiling V1",
+        "poster": "assets/img/dc-street-night-1920x1080.webp"
+      }
+    ],
+    [
+      {
+        "type": "image",
+        "aspect": "960/640",
+        "src": "assets/img/dc-visitors-night-960x640.webp",
+        "srcset": "assets/img/dc-visitors-night-960x640.webp 1x, assets/img/dc-visitors-night-1920x1280.webp 2x",
+        "zoom": "assets/img/dc-visitors-night-2400x1600.webp",
+        "w": "960",
+        "h": "640"
+      },
+      {
+        "type": "image",
+        "aspect": "960/640",
+        "src": "assets/img/dc-passerby-snow-960x640.webp",
+        "srcset": "assets/img/dc-passerby-snow-960x640.webp 1x, assets/img/dc-passerby-snow-1920x1280.webp 2x",
+        "zoom": "assets/img/dc-passerby-snow-2400x1600.webp",
+        "w": "960",
+        "h": "640"
+      }
+    ],
+    [
+      {
+        "type": "image",
+        "aspect": "960/640",
+        "src": "assets/img/dc-sidewalk-day-960x640.webp",
+        "srcset": "assets/img/dc-sidewalk-day-960x640.webp 1x, assets/img/dc-sidewalk-day-1920x1280.webp 2x",
+        "zoom": "assets/img/dc-sidewalk-day-2400x1600.webp",
+        "w": "960",
+        "h": "640"
+      },
+      {
+        "type": "image",
+        "aspect": "960/640",
+        "src": "assets/img/dc-panels-window-960x640.webp",
+        "srcset": "assets/img/dc-panels-window-960x640.webp 1x, assets/img/dc-panels-window-1920x1280.webp 2x",
+        "zoom": "assets/img/dc-panels-window-2400x1600.webp",
+        "w": "960",
+        "h": "640"
+      }
+    ],
+    [
+      {
+        "type": "image",
+        "aspect": "960/721",
+        "src": "assets/img/dc-panels-interior-960x721.webp",
+        "srcset": "assets/img/dc-panels-interior-960x721.webp 1x, assets/img/dc-panels-interior-1920x1442.webp 2x",
+        "zoom": "assets/img/dc-panels-interior-2400x1802.webp",
+        "w": "960",
+        "h": "721",
+        "caption": "Three panels per unit, joined by 3D-printed connectors"
+      },
+      {
+        "type": "image",
+        "aspect": "960/720",
+        "src": "assets/img/dc-connector-960x720.webp",
+        "srcset": "assets/img/dc-connector-960x720.webp 1x, assets/img/dc-connector-1920x1440.webp 2x",
+        "zoom": "assets/img/dc-connector-2400x1800.webp",
+        "w": "960",
+        "h": "720",
+        "caption": "Panel connectors seen from behind"
+      }
+    ]
+  ]
+}

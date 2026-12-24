@@ -30,6 +30,16 @@
   /* -------------------------------------------------------------- films */
   document.querySelectorAll('.video').forEach(function (btn) {
     btn.addEventListener('click', function () {
+      if (btn.dataset.embed) {
+        var frame = document.createElement('iframe');
+        frame.src = btn.dataset.embed;
+        frame.title = btn.dataset.title || 'Video';
+        frame.allow = 'autoplay; fullscreen; picture-in-picture';
+        frame.allowFullscreen = true;
+        frame.style.cssText = btn.getAttribute('style') || '';
+        btn.replaceWith(frame);
+        return;
+      }
       var video = document.createElement('video');
       video.src = btn.dataset.src;
       video.controls = true;

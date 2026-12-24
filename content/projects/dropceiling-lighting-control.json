@@ -1,0 +1,64 @@
+{
+  "slug": "dropceiling-lighting-control",
+  "section": "tools",
+  "title": "DropCeiling Lighting Control",
+  "subtitle": null,
+  "year": "2026",
+  "with": null,
+  "thumb": {
+    "type": "image",
+    "src": "assets/img/dc-control-software-thumb-640x320.webp",
+    "srcset": "assets/img/dc-control-software-thumb-1280x640.webp 2x"
+  },
+  "credits": [
+    {
+      "label": "Source",
+      "entries": [
+        [
+          "<a href=\"https://github.com/npuckett/Drop-Ceiling\">GitHub</a>"
+        ]
+      ]
+    }
+  ],
+  "body": [
+    "The tracking and behaviour software behind <a href=\"../drop-ceiling-v1/\">Drop Ceiling V1</a>. It turns live security camera feeds into the movement of a virtual light, and that light into brightness values for twelve ceiling panels.",
+    "The tracker detects people in two overlapping street-facing cameras and merges them into one set of positions on the ground, using printed markers placed on the sidewalk to calibrate pixels to real distances. Only those anonymous positions are passed on.",
+    "The controller places the people, the panels and a virtual point light in a shared 3D model. The light shifts between modes as people pass, stop or gather, and an auto-tuning system adjusts its personality over hours and days. Panel levels are sent out over Art-Net, and a browser-based viewer shows the same model live."
+  ],
+  "media": [
+    [
+      {
+        "type": "image",
+        "aspect": "960/540",
+        "src": "assets/img/dc-control-software-960x540.webp",
+        "srcset": "assets/img/dc-control-software-960x540.webp 1x, assets/img/dc-control-software-1920x1080.webp 2x",
+        "zoom": "assets/img/dc-control-software-1920x1080.webp",
+        "w": "960",
+        "h": "540",
+        "caption": "Light controller: tracked people, the virtual light and the auto-tuned parameters"
+      }
+    ],
+    [
+      {
+        "type": "image",
+        "aspect": "960/843",
+        "src": "assets/img/dc-web-viewer-960x843.webp",
+        "srcset": "assets/img/dc-web-viewer-960x843.webp 1x, assets/img/dc-web-viewer-1372x1205.webp 2x",
+        "zoom": "assets/img/dc-web-viewer-1372x1205.webp",
+        "w": "960",
+        "h": "843",
+        "caption": "Public web viewer"
+      },
+      {
+        "type": "image",
+        "aspect": "960/360",
+        "src": "assets/img/dc-camera-calibration-960x360.webp",
+        "srcset": "assets/img/dc-camera-calibration-960x360.webp 1x, assets/img/dc-camera-calibration-1280x480.webp 2x",
+        "zoom": "assets/img/dc-camera-calibration-1280x480.webp",
+        "w": "960",
+        "h": "360",
+        "caption": "Calibrating the two cameras with markers on the sidewalk"
+      }
+    ]
+  ]
+}
