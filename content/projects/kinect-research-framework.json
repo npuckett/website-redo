@@ -3,27 +3,62 @@
   "section": "tools",
   "title": "Kinect Research Framework",
   "subtitle": null,
-  "year": null,
+  "year": "2011–12",
   "with": null,
   "thumb": {
     "type": "image",
     "src": "assets/img/hIWn5gMmqQMbJbLcsQlkL6-972x729.webp"
   },
-  "credits": [],
-  "body": [],
+  "credits": [
+    {
+      "label": "Source",
+      "entries": [
+        [
+          "<a href=\"https://github.com/npuckett/kinect-research-framework\">GitHub</a>"
+        ]
+      ]
+    }
+  ],
+  "body": [
+    "A simple tool for taking Kinect data and passing it into other programs. It tracks the points of the body and sends their positions on, with receivers for Processing, Unity and Flash.",
+    "It also defines reference points in space. Holding a hand somewhere in the room and pressing a key saves that position, and the system then measures the distance and angle between the hand and the saved point.",
+    "With several people in view, it follows the position of each one and tracks the full body of one active person. Pointing at someone else makes them the active person.",
+    "This early work influenced the virtual sensors in the later <a href=\"../interactive-lidar/\">lidar research</a>."
+  ],
   "media": [
     [
       {
         "type": "video",
         "aspect": "960/720",
         "src": "assets/video/fDc3yvCck3vf4vxbUyrYZx.mp4",
-        "poster": "assets/img/hIWn5gMmqQMbJbLcsQlkL6-972x729.webp"
+        "poster": "assets/img/hIWn5gMmqQMbJbLcsQlkL6-972x729.webp",
+        "caption": "Pointing at someone makes them the active person"
       },
       {
         "type": "video",
         "aspect": "1280/720",
         "src": "assets/video/9SGJCivVWHgb2Xx3WQN7O7.mp4",
         "poster": "assets/img/1ZKliZl2uK5eyym6YnkoJf-1000x563.webp"
+      }
+    ],
+    [
+      {
+        "type": "image",
+        "aspect": "514/480",
+        "src": "assets/img/krf-skeleton-server-514x480.webp",
+        "zoom": "assets/img/krf-skeleton-server-514x480.webp",
+        "w": "514",
+        "h": "480",
+        "caption": "Body points in yellow, with orange lines to two reference points saved in the room"
+      },
+      {
+        "type": "image",
+        "aspect": "835/494",
+        "src": "assets/img/krf-system-diagram-835x494.webp",
+        "zoom": "assets/img/krf-system-diagram-835x494.webp",
+        "w": "835",
+        "h": "494",
+        "caption": "The programs the system was planned to connect"
       }
     ]
   ]

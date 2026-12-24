@@ -587,7 +587,11 @@
       "name": "Kinect Research Framework",
       "kind": "software",
       "type": "Tracking & Sensing",
-      "page": "kinect-research-framework"
+      "stack": "Processing / OSC",
+      "year": "2011–12",
+      "description": "Passes Kinect body points and reference points in space to other programs",
+      "page": "kinect-research-framework",
+      "repo": "https://github.com/npuckett/kinect-research-framework"
     }
   ]
 }

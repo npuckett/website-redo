@@ -198,7 +198,8 @@
       "type": "video",
       "aspect": "960/720",
       "src": "assets/video/fDc3yvCck3vf4vxbUyrYZx.mp4",
-      "poster": "assets/img/hIWn5gMmqQMbJbLcsQlkL6-972x729.webp"
+      "poster": "assets/img/hIWn5gMmqQMbJbLcsQlkL6-972x729.webp",
+      "caption": "Pointing at someone makes them the active person"
     },
     {
       "project": "metafolly",
