@@ -325,8 +325,7 @@
       ],
       "repo": "https://github.com/npuckett/tapestry/tree/main/Processing/colorRelay_7",
       "image": {
-        "src": "assets/img/2NZ20Fu7EFMd2TDQa8DvBc-1920x1080.webp",
-        "fit": "contain"
+        "src": "assets/video/tool-pixel-mapper.mp4"
       }
     },
     {
@@ -513,7 +512,17 @@
       "stack": "Max/MSP",
       "year": "2004",
       "description": "Interactive control of a 3D auxetic mesh",
-      "minor": true
+      "minor": true,
+      "image": {
+        "src": "assets/img/tool-auxetic-controller-1280x960.webp",
+        "vimeo": "40807208"
+      },
+      "credits": [
+        {
+          "role": "With",
+          "name": "Cynthia Morales, Viviana Muscettola, Michele Pasca"
+        }
+      ]
     },
     {
       "name": "FlightControl",
@@ -522,7 +531,17 @@
       "stack": "Maya / HTML / Flash",
       "year": "2004",
       "description": "Real-time link for Heathrow Airport flight data to a digital model",
-      "minor": true
+      "minor": true,
+      "image": {
+        "src": "assets/img/tool-flightcontrol-1280x960.webp",
+        "vimeo": "40807207"
+      },
+      "credits": [
+        {
+          "role": "With",
+          "name": "Cynthia Morales, Viviana Muscettola, Michele Pasca"
+        }
+      ]
     },
     {
       "name": "PrimusNode",
@@ -570,7 +589,7 @@
       "credits": [
         {
           "role": "Designer",
-          "name": "Josh Pothen"
+          "name": "Joshua Pothen"
         }
       ]
     },

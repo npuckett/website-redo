@@ -228,7 +228,8 @@ main,
 
 .feed {
   display: grid;
-  gap: clamp(28px, 3.4vw, 52px);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(24px, 2.6vw, 40px) clamp(14px, 1.6vw, 26px);
 }
 
 .card-media {
@@ -602,6 +603,33 @@ img.zoomable {
   margin-bottom: 12px;
 }
 
+/* A film opens to its full height once it plays. */
+.tool .card-media:has(iframe) {
+  aspect-ratio: 4 / 3;
+}
+
+.tool .card-media iframe {
+  display: block;
+  border: 0;
+  transform: none;
+}
+
+.tool .video img {
+  width: 100%;
+}
+
+.tool .play {
+  left: 12px;
+  bottom: 12px;
+  width: 40px;
+  height: 40px;
+}
+
+.tool .play::after {
+  border-left-width: 10px;
+  border-block-width: 6px;
+}
+
 .tool .is-drawing {
   background: none;
 }
@@ -798,6 +826,10 @@ img.zoomable {
   :root {
     --gap: 8px;
   }
+  .feed {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 28px;
+  }
   .sheet:not(.is-filtered) {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
@@ -821,6 +853,17 @@ img.zoomable {
   .tool .card-media {
     aspect-ratio: 1;
     margin-bottom: 0;
+  }
+  .tool.has-media > .card-media:has(iframe) {
+    grid-column: 1 / -1;
+    grid-row: auto;
+    margin-bottom: 10px;
+  }
+  .tool .play {
+    left: 8px;
+    bottom: 8px;
+    width: 32px;
+    height: 32px;
   }
   .tool.is-key h3,
   .tool.is-key:not(.has-media) p {

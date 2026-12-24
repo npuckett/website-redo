@@ -78,6 +78,7 @@ Prev/next links follow that order.
 - `image` — `{ src, fit, credit }`, an image or `.mp4`. `fit: "contain"` shows
   a drawing whole instead of cropping it. Without `image`, an entry uses its
   project page's thumbnail
+  Add `vimeo`, a film's id, to play the film in place with `src` as poster
 - `page` — slug of its project page
 - `usedIn` — slugs of works it ran in; also adds a "Tools" credit to those
   project pages

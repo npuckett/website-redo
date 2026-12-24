@@ -135,7 +135,7 @@ function thumb(p, depth, sizes) {
 /** Large thumbnail + always-visible caption, on the Projects page. */
 function card(p, depth) {
   return `        <a class="card" href="${esc(link('/' + p.slug, depth))}" data-slug="${esc(p.slug)}">
-          <div class="card-media">${thumb(p, depth, '(max-width: 900px) 100vw, 1120px')}</div>
+          <div class="card-media">${thumb(p, depth, '(max-width: 640px) 100vw, (max-width: 900px) 50vw, 600px')}</div>
           <div class="card-text">
             <h3>${esc(p.title)}</h3>
             ${p.with ? `<p class="meta">${esc(p.with)}</p>` : ''}
@@ -162,6 +162,9 @@ ${entries
 
 /* ---------------------------------------------------------------- gallery */
 
+/** Nothing loads from Vimeo until the visitor presses play. */
+const vimeo = (id) => `https://player.vimeo.com/video/${id}?autoplay=1&dnt=1&title=0&byline=0&portrait=0`;
+
 let mediaSeen = 0;
 
 function figure(item, depth) {
@@ -173,9 +176,7 @@ function figure(item, depth) {
 
   let inner;
   if (item.type === 'vimeo') {
-    // Nothing loads from Vimeo until the visitor presses play.
-    const src = `https://player.vimeo.com/video/${item.id}?autoplay=1&dnt=1&title=0&byline=0&portrait=0`;
-    inner = `<button class="video" type="button" data-embed="${esc(src)}" data-title="${esc(item.title)}"${box} aria-label="Play ${esc(item.title || 'video')}">
+    inner = `<button class="video" type="button" data-embed="${esc(vimeo(item.id))}" data-title="${esc(item.title)}"${box} aria-label="Play ${esc(item.title || 'video')}">
             <img src="${esc(asset(item.poster, depth))}" alt=""${loadAttrs} decoding="async" />
             <span class="play" aria-hidden="true"></span>
           </button>`;
@@ -404,6 +405,9 @@ function toolMedia(t, depth) {
     return t.page ? `<div class="card-media">${thumb(projects.get(t.page), depth, sizes)}</div>` : '';
   }
   const src = esc(asset(t.image.src, depth));
+  if (t.image.vimeo) {
+    return `<div class="card-media tool-media"><button class="video" type="button" data-embed="${esc(vimeo(t.image.vimeo))}" data-title="${esc(t.name)}" aria-label="Play ${esc(t.name)} film"><img src="${src}" alt="" loading="lazy" decoding="async" /><span class="play" aria-hidden="true"></span></button></div>`;
+  }
   const media = /\.mp4$/.test(t.image.src)
     ? `<video src="${src}" autoplay loop muted playsinline preload="metadata"></video>`
     : `<img src="${src}" alt="" loading="lazy" decoding="async" />`;
@@ -420,6 +424,7 @@ function toolCell(t, depth) {
     to ? `<a href="${esc(to)}"${rest} aria-label="${esc(`${t.name}: ${label}`)}">${label} ${mark}</a>` : '';
 
   const media = toolMedia(t, depth);
+  const film = t.image && t.image.vimeo;
   const used = (t.usedIn || [])
     .map((s) => `<a href="${esc(link('/' + s, depth))}">${esc(projects.get(s).title)}</a>`)
     .join(', ');
@@ -438,7 +443,7 @@ function toolCell(t, depth) {
   ].filter(Boolean);
 
   return `        <li id="${slugify(t.name)}" class="card tool${t.key ? ' is-key' : ''}${media ? ' has-media' : ''}" data-group="${slugify(t.type)}">
-          ${media ? go(media, ' class="tool-media" tabindex="-1" aria-hidden="true"') : ''}
+          ${media && !film ? go(media, ' class="tool-media" tabindex="-1" aria-hidden="true"') : media}
           <h3>${go(esc(t.name))}</h3>
           ${t.description ? `<p>${esc(t.description)}</p>` : ''}
           <div class="tool-foot meta">

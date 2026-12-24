@@ -29,7 +29,7 @@
   }
 
   /* -------------------------------------------------- projects side list */
-  // Marks the title of the project being looked at.
+  // Marks the titles of the row of projects being looked at.
   var cards = Array.prototype.slice.call(document.querySelectorAll('.feed .card'));
   if (cards.length) {
     var titles = document.querySelectorAll('.side--titles a');
@@ -44,8 +44,15 @@
       if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4) {
         current = cards[cards.length - 1];
       }
+      var row = cards
+        .filter(function (c) {
+          return c.offsetTop === current.offsetTop;
+        })
+        .map(function (c) {
+          return c.dataset.slug;
+        });
       titles.forEach(function (t) {
-        t.classList.toggle('is-on', t.dataset.for === current.dataset.slug);
+        t.classList.toggle('is-on', row.indexOf(t.dataset.for) !== -1);
       });
     };
     var queue = function () {
