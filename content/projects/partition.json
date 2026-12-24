@@ -3,7 +3,7 @@
   "section": "work",
   "title": "Parametric Partition",
   "subtitle": null,
-  "year": null,
+  "year": "2008",
   "with": null,
   "thumb": {
     "type": "image",
@@ -21,7 +21,7 @@
     }
   ],
   "body": [
-    "Fabrication research into modular “bricks” created from curved folding of sheet metal. The shape and angle of each unit is determined by the alteration of 10 radii on each module. Each module is designed to be CNC cut and scored from sheet metal and robotically folded to the final shape. The corresponding software uses a target surface shape the individual units and generates a cut file for the entire partition."
+    "Fabrication research into modular “bricks” created from curved folding of sheet metal. The shape and angle of each unit is determined by the alteration of 10 radii on each module. Each module is designed to be CNC cut and scored from sheet metal and robotically folded to the final shape. The corresponding software uses a target surface to shape the individual units and generates a cut file for the entire partition."
   ],
   "media": [
     [
@@ -31,7 +31,8 @@
         "src": "assets/img/a2br4tBKuW5cMoSGgeR6vj-1044x768.webp",
         "zoom": "assets/img/a2br4tBKuW5cMoSGgeR6vj-1044x768.webp",
         "w": "1044",
-        "h": "768"
+        "h": "768",
+        "alt": "Rendering of a curved wall of folded metal units, with a figure standing beside it for scale"
       }
     ],
     [
@@ -41,7 +42,8 @@
         "src": "assets/img/4pEyUu3enc1bsgwMBkdbG9-936x723.webp",
         "zoom": "assets/img/4pEyUu3enc1bsgwMBkdbG9-993x768.webp",
         "w": "936",
-        "h": "723"
+        "h": "723",
+        "alt": "Rendering of the same wall from the other side, its scale-like units catching the light"
       },
       {
         "type": "image",
@@ -49,7 +51,8 @@
         "src": "assets/img/gQhOIOtVcKCe3wou8YMYA5-1004x585.webp",
         "zoom": "assets/img/gQhOIOtVcKCe3wou8YMYA5-1200x700.webp",
         "w": "1004",
-        "h": "585"
+        "h": "585",
+        "alt": "Outline of a single unit with its ten radii labelled R1 to R10"
       },
       {
         "type": "image",
@@ -57,7 +60,8 @@
         "src": "assets/img/8bK4gDfUuHmcMUZemUCtG0-916x586.webp",
         "zoom": "assets/img/8bK4gDfUuHmcMUZemUCtG0-1094x700.webp",
         "w": "916",
-        "h": "586"
+        "h": "586",
+        "alt": "Flat cutting pattern of ten numbered units side by side, drawn in red and green lines"
       }
     ]
   ]

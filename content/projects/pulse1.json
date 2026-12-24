@@ -33,7 +33,7 @@
     }
   ],
   "body": [
-    "Pulse v1 scans and visualizes the shifting landscape of the exhibition as a field of vibrating antennae. A custom Lidar laser scanner is used to continually digitize the surrounding crowds, exhibits, and architecture to create a dynamic map of the space. With each scanning pass, these digital maps are translated into the movement of 250 robotic antennae, which vibrate in response to the current and historic activity in the space. Each radial line of antennae are activated only as the lidar intersects with them. The entire system operates at a very slow refresh rate of 0.15 Hz.",
+    "Pulse v1 scans and visualizes the shifting landscape of the exhibition as a field of vibrating antennae. A custom Lidar laser scanner is used to continually digitize the surrounding crowds, exhibits, and architecture to create a dynamic map of the space. With each scanning pass, these digital maps are translated into the movement of 180 robotic antennae, which vibrate in response to the current and historic activity in the space. Each radial line of antennae is activated only as the lidar intersects with them. The entire system operates at a very slow refresh rate of 0.15 Hz.",
     "Over time, each antenna builds up an inertia that multiplies or resists the current activity within the exhibition based on patterns of occupation. This process operates continuously during the exhibition, providing visitors with a visualization of the current state of the exhibition space in relationship to its history.",
     "Commissioned by The Bi City Biennale Of Urbanism &amp; Architecture (UABB)"
   ],
@@ -45,7 +45,8 @@
         "src": "assets/img/100FAJ0KbQcfXljJhHGBPJ-1920x1022.webp",
         "zoom": "assets/img/100FAJ0KbQcfXljJhHGBPJ-2704x1440.webp",
         "w": "1920",
-        "h": "1022"
+        "h": "1022",
+        "alt": "Crowd of visitors standing around a field of small black devices with thin upright antennae"
       }
     ],
     [
@@ -56,7 +57,8 @@
         "srcset": "assets/img/0VQ5tCNg7DLg5ezy6TGlr2-823x617.webp 1x, assets/img/0VQ5tCNg7DLg5ezy6TGlr2-1645x1234.webp 2x",
         "zoom": "assets/img/0VQ5tCNg7DLg5ezy6TGlr2-2880x2160.webp",
         "w": "823",
-        "h": "617"
+        "h": "617",
+        "alt": "Fan-shaped field of black antenna units on a concrete floor, in front of a yellow and white wall with a scanner mounted on it"
       },
       {
         "type": "image",
@@ -65,7 +67,8 @@
         "srcset": "assets/img/6XNy74QQb98ccenxeAmZsw-1097x617.webp 1x, assets/img/6XNy74QQb98ccenxeAmZsw-1644x925.webp 1.5x",
         "zoom": "assets/img/6XNy74QQb98ccenxeAmZsw-2048x1152.webp",
         "w": "1097",
-        "h": "617"
+        "h": "617",
+        "alt": "Computer model of the antenna field from above, with the tip of each antenna marked by a purple dot"
       }
     ],
     [
@@ -73,7 +76,8 @@
         "type": "video",
         "aspect": "1366/642",
         "src": "assets/video/lCUomv6aFoGdY66zKKuYJz.mp4",
-        "poster": "assets/img/gNkzNPfy6kkfxZeUMPNplW-1919x902.webp"
+        "poster": "assets/img/gNkzNPfy6kkfxZeUMPNplW-1919x902.webp",
+        "alt": "Row of thin wire antennae in black mounts, with the scanner on the yellow wall behind"
       }
     ],
     [
@@ -81,7 +85,8 @@
         "type": "video",
         "aspect": "1920/1080",
         "src": "assets/video/3xwembakKPlc19nKXfPIuv.mp4",
-        "poster": "assets/img/eep3v6qrcnZc3olUQay5Gj-1920x1080.webp"
+        "poster": "assets/img/eep3v6qrcnZc3olUQay5Gj-1920x1080.webp",
+        "alt": "Plan of the antenna field, with a scanning line lighting one row in orange and people standing around the edge"
       }
     ]
   ]

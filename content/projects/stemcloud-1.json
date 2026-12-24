@@ -1,7 +1,7 @@
 {
   "slug": "stemcloud-1",
   "section": "work",
-  "title": "STEMcloud",
+  "title": "STEMcloud v2",
   "subtitle": null,
   "year": "2006–08",
   "with": "with ecoLogicStudio",
@@ -39,8 +39,8 @@
     }
   ],
   "body": [
-    "STEMcloud v2 was developed in collaboration with Ecologic Studio as an interactive installation that invited visitors to participate in the growth of algae that were collected in the water from a local river. A secondary digital monitoring system was created to monitor the health of the overall system and provide visitors with a visualization of their influence on the bioreactor.",
-    "The basic variables in the system were Water + Nutrients + CO2. The CO2 was to be provided by the visitors by blowing into the tubes. The goal for the monitoring system was to track the amount of interaction (and thus CO2) units were receiving, save this to a database to compare to the other variables over time, and reflect this through the intensity of the LEDs. Units which received less CO2 glow brighter to attract attention from visitors to gain theri CO2. The LEDs also provided realtime feedback to users as to which units they were affecting."
+    "STEMcloud v2 was developed in collaboration with ecoLogicStudio as an interactive installation that invited visitors to participate in the growth of algae that were collected in the water from a local river. A secondary digital monitoring system was created to monitor the health of the overall system and provide visitors with a visualization of their influence on the bioreactor.",
+    "The basic variables in the system were Water + Nutrients + CO2. The CO2 was to be provided by the visitors by blowing into the tubes. The goal for the monitoring system was to track the amount of interaction (and thus CO2) units were receiving, save this to a database to compare to the other variables over time, and reflect this through the intensity of the LEDs. Units which received less CO2 glow brighter to attract attention from visitors to gain their CO2. The LEDs also provided realtime feedback to users as to which units they were affecting."
   ],
   "media": [
     [
@@ -50,7 +50,8 @@
         "src": "assets/img/bQdU4LCh0dygkQNESKgshg-1920x1440.webp",
         "zoom": "assets/img/bQdU4LCh0dygkQNESKgshg-2880x2160.webp",
         "w": "1920",
-        "h": "1440"
+        "h": "1440",
+        "alt": "Visitors standing among large clusters of clear tubes, glowing white and pink in a dark room"
       }
     ],
     [
@@ -61,7 +62,8 @@
         "srcset": "assets/img/bJjCnjyMGeRcAOjIn2nbgD-960x720.webp 1x, assets/img/bJjCnjyMGeRcAOjIn2nbgD-1440x1080.webp 1.5x",
         "zoom": "assets/img/bJjCnjyMGeRcAOjIn2nbgD-1632x1224.webp",
         "w": "960",
-        "h": "720"
+        "h": "720",
+        "alt": "Clear container half filled with bright green algae"
       },
       {
         "type": "image",
@@ -70,7 +72,8 @@
         "srcset": "assets/img/2Aozf3wL0J1eUF0GvfngLt-960x720.webp 1x, assets/img/2Aozf3wL0J1eUF0GvfngLt-1920x1440.webp 2x",
         "zoom": "assets/img/2Aozf3wL0J1eUF0GvfngLt-2880x2160.webp",
         "w": "960",
-        "h": "720"
+        "h": "720",
+        "alt": "Close view of clear plastic tubes and vessels lit by small red lights"
       },
       {
         "type": "image",
@@ -78,7 +81,8 @@
         "src": "assets/img/8i42hWqn7ybfRUFbdcqZKI-500x375.webp",
         "zoom": "assets/img/8i42hWqn7ybfRUFbdcqZKI-500x375.webp",
         "w": "500",
-        "h": "375"
+        "h": "375",
+        "alt": "Breadboard with clear LEDs, two of them lit red, wired to a circuit board with green terminals"
       }
     ]
   ]

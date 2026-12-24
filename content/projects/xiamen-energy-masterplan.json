@@ -68,7 +68,8 @@
         "src": "assets/img/dSAKw38Q0AdfAtIRj2edP6-1200x700.webp",
         "zoom": "assets/img/dSAKw38Q0AdfAtIRj2edP6-1200x700.webp",
         "w": "1200",
-        "h": "700"
+        "h": "700",
+        "alt": "White relief model of a city and its hills, dotted with coloured lights"
       }
     ],
     [
@@ -85,7 +86,8 @@
         "src": "assets/img/6RsrCEkRa25fhPBiYC1hTv-960x560.webp",
         "zoom": "assets/img/6RsrCEkRa25fhPBiYC1hTv-1200x700.webp",
         "w": "960",
-        "h": "560"
+        "h": "560",
+        "alt": "The model from a low angle, lit pink and blue, with a screen on a stand behind it"
       }
     ],
     [
@@ -95,7 +97,8 @@
         "src": "assets/img/5ZeNQbqtYmNbLYoGVOF4QY-960x560.webp",
         "zoom": "assets/img/5ZeNQbqtYmNbLYoGVOF4QY-1200x700.webp",
         "w": "960",
-        "h": "560"
+        "h": "560",
+        "alt": "Close view of the model from above, with roads and buildings lit in pink, blue and yellow"
       },
       {
         "type": "image",
@@ -103,7 +106,8 @@
         "src": "assets/img/9hmbw55vwHBeOjG0nyY8cR-960x560.webp",
         "zoom": "assets/img/9hmbw55vwHBeOjG0nyY8cR-1200x700.webp",
         "w": "960",
-        "h": "560"
+        "h": "560",
+        "alt": "The unlit white relief model, with hills, dense buildings and gaps where its sections meet"
       }
     ]
   ]

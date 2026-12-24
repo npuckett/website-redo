@@ -69,7 +69,8 @@
         "srcset": "assets/img/dc-visitors-night-960x640.webp 1x, assets/img/dc-visitors-night-1920x1280.webp 2x",
         "zoom": "assets/img/dc-visitors-night-2400x1600.webp",
         "w": "960",
-        "h": "640"
+        "h": "640",
+        "alt": "Five people silhouetted at night in front of bright light panels in a shop window"
       },
       {
         "type": "image",
@@ -78,7 +79,8 @@
         "srcset": "assets/img/dc-passerby-snow-960x640.webp 1x, assets/img/dc-passerby-snow-1920x1280.webp 2x",
         "zoom": "assets/img/dc-passerby-snow-2400x1600.webp",
         "w": "960",
-        "h": "640"
+        "h": "640",
+        "alt": "Silhouette of a person looking at a phone, walking past the glowing panels in falling snow"
       }
     ],
     [
@@ -89,7 +91,8 @@
         "srcset": "assets/img/dc-sidewalk-day-960x640.webp 1x, assets/img/dc-sidewalk-day-1920x1280.webp 2x",
         "zoom": "assets/img/dc-sidewalk-day-2400x1600.webp",
         "w": "960",
-        "h": "640"
+        "h": "640",
+        "alt": "Pedestrians blurred by motion, passing the row of light panels in a window by day"
       },
       {
         "type": "image",
@@ -98,7 +101,8 @@
         "srcset": "assets/img/dc-panels-window-960x640.webp 1x, assets/img/dc-panels-window-1920x1280.webp 2x",
         "zoom": "assets/img/dc-panels-window-2400x1600.webp",
         "w": "960",
-        "h": "640"
+        "h": "640",
+        "alt": "Row of leaning light panels behind glass, with the street and passersby reflected"
       }
     ],
     [

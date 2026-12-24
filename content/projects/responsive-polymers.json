@@ -17,7 +17,7 @@
           "Anton Bakerjian"
         ],
         [
-          "Ian Mchone"
+          "Ian McHone"
         ]
       ]
     },
@@ -86,7 +86,8 @@
         "type": "video",
         "aspect": "1280/720",
         "src": "assets/video/1VK5shsqMtLbhmw6BEwP1N.mp4",
-        "poster": "assets/img/polymer-pattern-response-1280x720.webp"
+        "poster": "assets/img/polymer-pattern-response-1280x720.webp",
+        "alt": "Pale blue sheet of polymer with rows of curved tabs, partly open"
       }
     ],
     [
@@ -97,7 +98,8 @@
         "srcset": "assets/img/3bVy1XwS9sNdzYgBG4Y5s6-823x617.webp 1x, assets/img/3bVy1XwS9sNdzYgBG4Y5s6-1645x1234.webp 2x",
         "zoom": "assets/img/3bVy1XwS9sNdzYgBG4Y5s6-2880x2160.webp",
         "w": "823",
-        "h": "617"
+        "h": "617",
+        "alt": "Close view of cut tabs in a translucent polymer sheet, some bent open, with daylight behind"
       },
       {
         "type": "vimeo",
@@ -151,7 +153,8 @@
         "srcset": "assets/img/hERIxeqfR7sdiG1l85WRDY-831x613.webp 1x, assets/img/hERIxeqfR7sdiG1l85WRDY-1245x919.webp 1.5x",
         "zoom": "assets/img/hERIxeqfR7sdiG1l85WRDY-1525x1125.webp",
         "w": "831",
-        "h": "613"
+        "h": "613",
+        "alt": "Jointed arm made of white strips and small blue servo motors, on a workbench"
       },
       {
         "type": "vimeo",

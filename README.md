@@ -1,6 +1,6 @@
 # puckettrand.com
 
-Static rebuild of the Puckett Research and Design portfolio, migrated off
+Static rebuild of the Puckett Research & Design portfolio, migrated off
 Carbonmade. Content lives in editable JSON, a dependency-free Node script
 renders it to static HTML, and GitHub Actions publishes the result.
 

@@ -45,7 +45,8 @@
         "srcset": "assets/img/dc-controller-960x720.webp 1x, assets/img/dc-controller-1440x1080.webp 2x",
         "zoom": "assets/img/dc-controller-1440x1080.webp",
         "w": "960",
-        "h": "720"
+        "h": "720",
+        "alt": "Black circuit board labelled DropCeiling, with green screw terminals, an Ethernet cable and a small screen showing green level bars"
       }
     ]
   ]

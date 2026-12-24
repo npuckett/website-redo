@@ -75,7 +75,8 @@
         "srcset": "assets/img/4nSPfwBOHLTbaVd97UqTlK-1920x1090.webp 1x, assets/img/4nSPfwBOHLTbaVd97UqTlK-2878x1635.webp 1.5x",
         "zoom": "assets/img/4nSPfwBOHLTbaVd97UqTlK-3648x2072.webp",
         "w": "1920",
-        "h": "1090"
+        "h": "1090",
+        "alt": "Red tent-like pavilion with pointed roofs and the letters MAI, seen through trees in a park"
       }
     ],
     [
@@ -85,7 +86,8 @@
         "src": "assets/img/0a2MSJK7OwMeCji4QiSdCT-960x560.webp",
         "zoom": "assets/img/0a2MSJK7OwMeCji4QiSdCT-1200x700.webp",
         "w": "960",
-        "h": "560"
+        "h": "560",
+        "alt": "The red MAI pavilion behind a round pool with a black metal fountain sculpture"
       },
       {
         "type": "image",
@@ -93,7 +95,8 @@
         "src": "assets/img/ckvfmuMpKtnfYXZKaLEMxt-960x560.webp",
         "zoom": "assets/img/ckvfmuMpKtnfYXZKaLEMxt-1200x700.webp",
         "w": "960",
-        "h": "560"
+        "h": "560",
+        "alt": "Two cutaway models of the red hexagonal chambers, one showing camera positions and the other RFID readers, above a strip of seven camera views"
       }
     ],
     [
@@ -103,7 +106,8 @@
         "src": "assets/img/6pVGGsMsU12cq6O8WfZzuy-960x560.webp",
         "zoom": "assets/img/6pVGGsMsU12cq6O8WfZzuy-1200x700.webp",
         "w": "960",
-        "h": "560"
+        "h": "560",
+        "alt": "Diagram of the seven hexagonal chambers with cameras and RFID readers wired together, and the Reception chamber marked as live"
       },
       {
         "type": "image",
@@ -111,7 +115,8 @@
         "src": "assets/img/g0KFgvbHwEDbyjzc7ytMkj-960x560.webp",
         "zoom": "assets/img/g0KFgvbHwEDbyjzc7ytMkj-1200x700.webp",
         "w": "960",
-        "h": "560"
+        "h": "560",
+        "alt": "Left, a row of small circuit boards with ribbon cables. Right, a grey felt boot with a white tag at the top"
       }
     ]
   ]

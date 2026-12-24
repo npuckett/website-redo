@@ -15,8 +15,8 @@
       "label": "Conferences",
       "entries": [
         [
-          "<em>TechNarte 2014</em>",
-          "BilBao, Spain"
+          "<em>Technarte 2014</em>",
+          "Bilbao, Spain"
         ]
       ]
     }
@@ -33,7 +33,8 @@
         "srcset": "assets/img/ePm5qyvQpExeTFZFjPvZPl-480x360.webp 1x, assets/img/ePm5qyvQpExeTFZFjPvZPl-960x720.webp 2x",
         "zoom": "assets/img/ePm5qyvQpExeTFZFjPvZPl-2880x2160.webp",
         "w": "480",
-        "h": "360"
+        "h": "360",
+        "alt": "Linear actuator made from cream 3D-printed parts, wooden rails and a small servo motor"
       },
       {
         "type": "image",
@@ -42,7 +43,8 @@
         "srcset": "assets/img/j1zIs2N7EW5cuGUAJnOSs2-480x360.webp 1x, assets/img/j1zIs2N7EW5cuGUAJnOSs2-960x720.webp 2x",
         "zoom": "assets/img/j1zIs2N7EW5cuGUAJnOSs2-2880x2160.webp",
         "w": "480",
-        "h": "360"
+        "h": "360",
+        "alt": "A second version of the 3D-printed linear actuator, with its arm folded over the servo motor"
       },
       {
         "type": "image",
@@ -51,7 +53,8 @@
         "srcset": "assets/img/iXBWTnfIX3JbhX98GrM58I-480x360.webp 1x, assets/img/iXBWTnfIX3JbhX98GrM58I-960x720.webp 2x",
         "zoom": "assets/img/iXBWTnfIX3JbhX98GrM58I-2880x2160.webp",
         "w": "480",
-        "h": "360"
+        "h": "360",
+        "alt": "Open box-shaped frame of cream 3D-printed parts, with a servo motor mounted at one end"
       },
       {
         "type": "image",
@@ -60,7 +63,8 @@
         "srcset": "assets/img/6BIVd8KpDEwdPDEGWf99dV-480x360.webp 1x, assets/img/6BIVd8KpDEwdPDEGWf99dV-960x720.webp 2x",
         "zoom": "assets/img/6BIVd8KpDEwdPDEGWf99dV-2880x2160.webp",
         "w": "480",
-        "h": "360"
+        "h": "360",
+        "alt": "Grey 3D-printed clamp-like mechanism on a slotted base"
       }
     ],
     [
@@ -71,7 +75,8 @@
         "srcset": "assets/img/e9cTjtqXS49e30TNwKbsbK-611x356.webp 1x, assets/img/e9cTjtqXS49e30TNwKbsbK-915x534.webp 1.5x",
         "zoom": "assets/img/e9cTjtqXS49e30TNwKbsbK-1200x700.webp",
         "w": "611",
-        "h": "356"
+        "h": "356",
+        "alt": "Rows of folded yellow sticky notes on a white wall, seen from the side"
       },
       {
         "type": "image",
@@ -80,13 +85,15 @@
         "srcset": "assets/img/fYIbdMS9xRqdFzG7vsaAUf-357x357.webp 1x, assets/img/fYIbdMS9xRqdFzG7vsaAUf-714x714.webp 2x",
         "zoom": "assets/img/fYIbdMS9xRqdFzG7vsaAUf-1024x1024.webp",
         "w": "357",
-        "h": "357"
+        "h": "357",
+        "alt": "Grid of yellow sticky notes folded to different angles, forming a gradient from flat to upright"
       },
       {
         "type": "video",
         "aspect": "640/480",
         "src": "assets/video/iX9h0bZPwXGg3HGbZ5J28k.mp4",
-        "poster": "assets/img/iPu6nlsR008diznuNI2q81-476x357.webp"
+        "poster": "assets/img/iPu6nlsR008diznuNI2q81-476x357.webp",
+        "alt": "Tabletop machine of 3D-printed arms and servo motors, holding a yellow sticky note"
       },
       {
         "type": "image",
@@ -95,7 +102,8 @@
         "srcset": "assets/img/i3s6cIu4EmhcysPNJt0GMk-476x357.webp 1x, assets/img/i3s6cIu4EmhcysPNJt0GMk-952x714.webp 2x",
         "zoom": "assets/img/i3s6cIu4EmhcysPNJt0GMk-1600x1200.webp",
         "w": "476",
-        "h": "357"
+        "h": "357",
+        "alt": "Computer model of a linear actuator with a red motor block, green linked arm and wooden rail"
       }
     ],
     [
@@ -106,7 +114,8 @@
         "srcset": "assets/img/ldUSAKNyxmKgnCyOXSRqgJ-1920x663.webp 1x, assets/img/ldUSAKNyxmKgnCyOXSRqgJ-2877x994.webp 1.5x",
         "zoom": "assets/img/ldUSAKNyxmKgnCyOXSRqgJ-3648x1260.webp",
         "w": "1920",
-        "h": "663"
+        "h": "663",
+        "alt": "Single row of ten yellow sticky notes, each folded to a different height"
       }
     ]
   ]

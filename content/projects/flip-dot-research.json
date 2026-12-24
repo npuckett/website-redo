@@ -31,13 +31,15 @@
         "type": "video",
         "aspect": "1920/1080",
         "src": "assets/video/5TDTFEWSjpYeWtZPzvVgII.mp4",
-        "poster": "assets/img/329cKAGmAEsckgAgCh0FGG-960x540.webp"
+        "poster": "assets/img/329cKAGmAEsckgAgCh0FGG-960x540.webp",
+        "alt": "Flip-dot display in a clear case on a workbench, half white with a dark diagonal pattern"
       },
       {
         "type": "video",
         "aspect": "1280/720",
         "src": "assets/video/a9oed83Zc6ueqpgC8xvPpg.mp4",
-        "poster": "assets/img/gX2SFhH8S7QbtmTJp5Cg4G-960x540.webp"
+        "poster": "assets/img/gX2SFhH8S7QbtmTJp5Cg4G-960x540.webp",
+        "alt": "Black flip-dot display with a small square of white dots, beside a speaker"
       }
     ]
   ]

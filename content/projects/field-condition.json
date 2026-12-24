@@ -17,7 +17,7 @@
           "Anton Bakerjian"
         ],
         [
-          "Ian Mchone"
+          "Ian McHone"
         ]
       ]
     },
@@ -60,7 +60,8 @@
         "aspect": "1200/600",
         "src": "assets/img/jIF3TlVyHHbfwNB7TFuVof-1200x600.webp",
         "w": "1200",
-        "h": "600"
+        "h": "600",
+        "alt": "Orange grass trimmer mounted on a wheeled metal frame, cutting a lawn"
       }
     ],
     [
@@ -88,7 +89,8 @@
         "src": "assets/img/fb5m0FcdWBIcZaaf7tCB0U-960x560.webp",
         "zoom": "assets/img/fb5m0FcdWBIcZaaf7tCB0U-1200x700.webp",
         "w": "960",
-        "h": "560"
+        "h": "560",
+        "alt": "Wheeled metal frame carrying a laptop on top and an orange grass trimmer below"
       },
       {
         "type": "image",
@@ -96,7 +98,8 @@
         "src": "assets/img/32lIyshol6SdJN6wxGeIPw-960x560.webp",
         "zoom": "assets/img/32lIyshol6SdJN6wxGeIPw-1200x700.webp",
         "w": "960",
-        "h": "560"
+        "h": "560",
+        "alt": "Computer rendering of a strip of grass cut into long flowing ridges"
       }
     ],
     [
@@ -142,7 +145,8 @@
         "src": "assets/img/3YI45FvcMfLb5UvJsNTdb1-960x560.webp",
         "zoom": "assets/img/3YI45FvcMfLb5UvJsNTdb1-1200x700.webp",
         "w": "960",
-        "h": "560"
+        "h": "560",
+        "alt": "Person standing behind the wheeled mower frame on a lawn, with a laptop mounted on top"
       },
       {
         "type": "image",
@@ -151,7 +155,8 @@
         "srcset": "assets/img/aOtzrtwa3NjfFQlHc3yTrH-960x560.webp 1x, assets/img/aOtzrtwa3NjfFQlHc3yTrH-1920x1120.webp 2x",
         "zoom": "assets/img/aOtzrtwa3NjfFQlHc3yTrH-2316x1351.webp",
         "w": "960",
-        "h": "560"
+        "h": "560",
+        "alt": "Line drawing of the mower, with labelled motors, a vertical slide and a cutting head above red concentric rings"
       }
     ]
   ]

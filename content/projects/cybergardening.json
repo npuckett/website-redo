@@ -57,7 +57,8 @@
         "src": "assets/img/baEKBtdehcmcmRqCc0oj5w-1200x700.webp",
         "zoom": "assets/img/baEKBtdehcmcmRqCc0oj5w-1200x700.webp",
         "w": "1200",
-        "h": "700"
+        "h": "700",
+        "alt": "Glowing white mesh model with three twisting towers, two people looking on from behind and a green pattern projected at the side"
       }
     ],
     [
@@ -75,7 +76,8 @@
         "src": "assets/img/0wWj1BGtXLwboMMgqTEVYa-960x560.webp",
         "zoom": "assets/img/0wWj1BGtXLwboMMgqTEVYa-1200x700.webp",
         "w": "960",
-        "h": "560"
+        "h": "560",
+        "alt": "Close view of the clear layered model, with tiny red figures and red pieces caught in a net"
       }
     ],
     [
@@ -103,7 +105,8 @@
         "src": "assets/img/kRtbKnK1PHmed0v6I67uQf-1200x700.webp",
         "zoom": "assets/img/kRtbKnK1PHmed0v6I67uQf-1200x700.webp",
         "w": "1200",
-        "h": "700"
+        "h": "700",
+        "alt": "Six petri dishes of red gel in two rows, with a pale growth spreading further in each"
       }
     ]
   ]

@@ -55,14 +55,15 @@
       "zoom": "assets/img/lyWEneFSHftesFcGOaHPOL-2631x1650.webp",
       "w": "1292",
       "h": "810",
-      "caption": "Pulse V1 Sensing System. Each antenna is mapped in space to an interaction zone. If the LIDAR detects anyone in any of the 12 sub-zone while passing through, that antennae is NOT pulsed."
+      "caption": "Pulse V1 Sensing System. Each antenna is mapped in space to an interaction zone. If the LIDAR detects anyone in any of the 12 sub-zones while passing through, that antenna is NOT pulsed."
     },
     {
       "project": "interactive-lidar",
       "type": "video",
       "aspect": "960/720",
       "src": "assets/video/6rstRTu06eaflRCCdAQptm.mp4",
-      "poster": "assets/img/i7sewfbWKeJd5tpUIxLmFk-960x720.webp"
+      "poster": "assets/img/i7sewfbWKeJd5tpUIxLmFk-960x720.webp",
+      "alt": "Simulation of small aircraft and cylinders, linked to two points by green and red scanning lines"
     },
     {
       "project": "stemcloud-1",
@@ -72,7 +73,7 @@
       "zoom": "assets/img/gLudhuP8P6lbM7ktLpQOli-1024x768.webp",
       "w": "960",
       "h": "720",
-      "caption": "System Logic for STEMcloud"
+      "caption": "System Logic for STEMcloud v2"
     },
     {
       "project": "field-condition",
@@ -101,7 +102,8 @@
       "type": "video",
       "aspect": "454/360",
       "src": "assets/video/lSzxMk20pQAcDSs4ri5jE2.mp4",
-      "poster": "assets/img/lfzPnZyRwQrejhy8ywosRz-826x655.webp"
+      "poster": "assets/img/lfzPnZyRwQrejhy8ywosRz-826x655.webp",
+      "alt": "Animation of small white blocks in a long diagonal line on black"
     },
     {
       "project": "partition",
@@ -111,7 +113,7 @@
       "zoom": "assets/img/36htTlXZYc1eKI2SYQlLdi-797x478.webp",
       "w": "797",
       "h": "478",
-      "caption": "Weaving testes using simple agents programmed in Massive 3D."
+      "caption": "Weaving tests using simple agents programmed in Massive 3D."
     },
     {
       "project": "mai-responsive-broadcast",
@@ -128,14 +130,16 @@
       "type": "video",
       "aspect": "1280/720",
       "src": "assets/video/9SGJCivVWHgb2Xx3WQN7O7.mp4",
-      "poster": "assets/img/1ZKliZl2uK5eyym6YnkoJf-1000x563.webp"
+      "poster": "assets/img/1ZKliZl2uK5eyym6YnkoJf-1000x563.webp",
+      "alt": "Seated person in an office, with a white grid drawn over the camera image above them"
     },
     {
       "project": "pulse1",
       "type": "video",
       "aspect": "1920/1080",
       "src": "assets/video/2F2IVjuGy9EdQgloZzeZBC.mp4",
-      "poster": "assets/img/2NZ20Fu7EFMd2TDQa8DvBc-1920x1080.webp"
+      "poster": "assets/img/2NZ20Fu7EFMd2TDQa8DvBc-1920x1080.webp",
+      "alt": "Plan of the antenna field, with a scanning line lighting one row in orange and people standing around the edge"
     },
     {
       "project": "urban-algae-folly",
@@ -145,7 +149,7 @@
       "zoom": "assets/img/6PbZaT8UhK5bvK9a29K3CH-795x1125.webp",
       "w": "603",
       "h": "853",
-      "caption": "Interactive Components used in Urban Algae Folly. Position of visitors is balance with overall algae health by controlling the flow of algae via solenoid valves."
+      "caption": "Interactive Components used in Urban Algae Folly. Position of visitors is balanced with overall algae health by controlling the flow of algae via solenoid valves."
     },
     {
       "type": "image",
@@ -155,14 +159,16 @@
       "zoom": "assets/img/gwUpwhMu5MCfmjj7wjen4A-2898x1875.webp",
       "w": "1317",
       "h": "852",
-      "caption": "CV as a GAN Chart. Created for Pathways to Practice keynote to try and explain my pathway."
+      "alt": "Bar chart of study and work roles over time, stepping down from student to professor, with four bars continuing as arrows",
+      "caption": "CV as a Gantt Chart. Created for Pathways to Practice keynote to try and explain my pathway."
     },
     {
       "project": "interactive-lidar",
       "type": "video",
       "aspect": "1920/1080",
       "src": "assets/video/f8hyavI1SBvcEwpafNsEAQ.mp4",
-      "poster": "assets/img/1dgf2GRQbMidmJvFZHI8rt-1920x1080.webp"
+      "poster": "assets/img/1dgf2GRQbMidmJvFZHI8rt-1920x1080.webp",
+      "alt": "Three steps shown as diagrams: generate point cloud, remove background points, group points into trackable blobs"
     },
     {
       "project": "field-condition",
@@ -203,7 +209,7 @@
       "zoom": "assets/img/jFRiMKGYMv1fiMmGrpOlVt-2804x2160.webp",
       "w": "947",
       "h": "729",
-      "caption": "Detail of METAfolly logic. The specific amount of delay for each buzzer is determined by it’s distance from the ‘key’ buzzer. All 3d coordinates are embedded in the Arduino code."
+      "caption": "Detail of METAfolly logic. The specific amount of delay for each buzzer is determined by its distance from the ‘key’ buzzer. All 3d coordinates are embedded in the Arduino code."
     },
     {
       "project": "robotic-folding",
@@ -232,28 +238,32 @@
       "zoom": "assets/img/jYungWaYWKTg8tcKgT69Ni-2435x1120.webp",
       "w": "1920",
       "h": "883",
-      "caption": "Standard design process of Puckett RanD"
+      "alt": "Diagram running from a question through many prototypes, tools, development and construction to an event, then drawings and writing",
+      "caption": "Standard design process of Puckett Research &amp; Design"
     },
     {
       "project": "metafolly",
       "type": "video",
       "aspect": "850/540",
       "src": "assets/video/9xJoJMm2QZxelGENNhGmX4.mp4",
-      "poster": "assets/img/91ozCZwoLARfbkDWgGEH9h-1038x660.webp"
+      "poster": "assets/img/91ozCZwoLARfbkDWgGEH9h-1038x660.webp",
+      "alt": "Wireframe model of the structure in coloured lines, with sliders for the tone and delay of two modules"
     },
     {
       "project": "interactive-lidar",
       "type": "video",
       "aspect": "892/898",
       "src": "assets/video/1Zo1tURpr6odApnEsiKQ7M.mp4",
-      "poster": "assets/img/1YdoD7U19ZbcCd7aw20Ay0-818x824.webp"
+      "poster": "assets/img/1YdoD7U19ZbcCd7aw20Ay0-818x824.webp",
+      "alt": "Lines spreading from a scanner to grey dots at the points it hits, with a bar chart of the distances below"
     },
     {
       "project": "robotic-folding",
       "type": "video",
       "aspect": "480/360",
       "src": "assets/video/1dC5mgrkEDBcpAZ7ZHQ31B.mp4",
-      "poster": "assets/img/9f4ZTisocpgdZhMptEodMa-1100x825.webp"
+      "poster": "assets/img/9f4ZTisocpgdZhMptEodMa-1100x825.webp",
+      "alt": "Model of three orange robot arms holding a flat sheet"
     },
     {
       "type": "image",
@@ -263,6 +273,7 @@
       "zoom": "assets/img/k2bn5EykAeqfuE59jlGdYB-1650x1275.webp",
       "w": "945",
       "h": "730",
+      "alt": "Line running from No to Yes, with minus maybe and plus maybe near each end and probably in the middle",
       "caption": "The “Art of Probably”"
     },
     {
@@ -280,7 +291,8 @@
       "type": "video",
       "aspect": "1280/720",
       "src": "assets/video/gBOGzDt4UZnfKzOOLLnKCJ.mp4",
-      "poster": "assets/img/2fa0RMITH9GglLgg3Sz5Ww-1920x1080.webp"
+      "poster": "assets/img/2fa0RMITH9GglLgg3Sz5Ww-1920x1080.webp",
+      "alt": "Dense scan of a room as grey lines spreading from a central scanner"
     },
     {
       "project": "urban-algae-folly",
@@ -318,28 +330,32 @@
       "type": "video",
       "aspect": "408/304",
       "src": "assets/video/kwBSaFGxODmfADsDzNINDY.mp4",
-      "poster": "assets/img/49unOU178dCg86ZbJKHx4N-1099x819.webp"
+      "poster": "assets/img/49unOU178dCg86ZbJKHx4N-1099x819.webp",
+      "alt": "Computer model of a jointed robot arm above a looping path"
     },
     {
       "project": "pulse2",
       "type": "video",
       "aspect": "720/720",
       "src": "assets/video/eVQLn8SFXcleDYh1d2E1sS.mp4",
-      "poster": "assets/img/hTXI3P916X4eVeFquMMeMN-820x820.webp"
+      "poster": "assets/img/hTXI3P916X4eVeFquMMeMN-820x820.webp",
+      "alt": "Glowing round form of blue and orange particles on black"
     },
     {
       "project": "partition",
       "type": "video",
       "aspect": "676/540",
       "src": "assets/video/dHNDuzzPtzCfEM0hATbBq4.mp4",
-      "poster": "assets/img/7EFLHnLSGsUcYGwE1b8XbC-928x742.webp"
+      "poster": "assets/img/7EFLHnLSGsUcYGwE1b8XbC-928x742.webp",
+      "alt": "Curved surface made of many small repeated units, on black"
     },
     {
       "project": "interactive-lidar",
       "type": "video",
       "aspect": "960/720",
       "src": "assets/video/kHYX2ZJvgEwdxwchlbQl6Y.mp4",
-      "poster": "assets/img/6KTNtyOmCIjcYPKh557oWW-989x742.webp"
+      "poster": "assets/img/6KTNtyOmCIjcYPKh557oWW-989x742.webp",
+      "alt": "Room outline drawn from scanner data, beside an estimated position and a camera view of a small scanner and a hand"
     },
     {
       "project": "urban-algae-folly",
@@ -357,7 +373,8 @@
       "type": "video",
       "aspect": "1366/644",
       "src": "assets/video/eHFyqEDlQxOcZAZzAbE2as.mp4",
-      "poster": "assets/img/lHUg987Pm7DdgfBZGv3MEu-1151x543.webp"
+      "poster": "assets/img/lHUg987Pm7DdgfBZGv3MEu-1151x543.webp",
+      "alt": "Simulation of three canopy sections filling with green algae, beside a panel of controls"
     }
   ]
 }

@@ -38,7 +38,8 @@
         "type": "video",
         "aspect": "1280/720",
         "src": "assets/video/9SGJCivVWHgb2Xx3WQN7O7.mp4",
-        "poster": "assets/img/1ZKliZl2uK5eyym6YnkoJf-1000x563.webp"
+        "poster": "assets/img/1ZKliZl2uK5eyym6YnkoJf-1000x563.webp",
+        "alt": "Seated person in an office, with a white grid drawn over the camera image above them"
       }
     ],
     [

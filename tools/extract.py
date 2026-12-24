@@ -349,7 +349,7 @@ def parse_site(doc):
 
     icon = re.search(r'<link rel="icon"[^>]*href="([^"]+)"', doc)
     return {
-        "title": strip_tags(inner(doc, "h1") or "") or "Puckett Research and Design",
+        "title": strip_tags(inner(doc, "h1") or "") or "Puckett Research & Design",
         "description": meta("description"),
         "ogTitle": meta("og:title", "property"),
         "ogImage": register_image((meta("og:image", "property") or "")

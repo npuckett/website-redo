@@ -46,7 +46,7 @@
           "Toronto, Canada"
         ],
         [
-          "<em>EDIT: Expo for Design,Innovation, &amp; Technology</em>",
+          "<em>EDIT: Expo for Design, Innovation, &amp; Technology</em>",
           "Unilever Factory",
           "Toronto, Canada"
         ],
@@ -67,7 +67,8 @@
         "type": "video",
         "aspect": "1920/1080",
         "src": "assets/video/fJqQeqoHZNkbkuBPWGmuKd.mp4",
-        "poster": "assets/img/expiry-dates-film-1920x1080.webp"
+        "poster": "assets/img/expiry-dates-film-1920x1080.webp",
+        "alt": "Three flip-dot displays in clear cases on plinths, showing speckled patterns in grey, yellow and white"
       }
     ],
     [
@@ -78,7 +79,8 @@
         "srcset": "assets/img/jFUr7HJFmDpb9FnaTc0aYB-823x617.webp 1x, assets/img/jFUr7HJFmDpb9FnaTc0aYB-1645x1234.webp 2x",
         "zoom": "assets/img/jFUr7HJFmDpb9FnaTc0aYB-2880x2160.webp",
         "w": "823",
-        "h": "617"
+        "h": "617",
+        "alt": "Visitors in a dark room facing a yellow flip-dot display that reads GONE"
       },
       {
         "type": "image",
@@ -87,7 +89,8 @@
         "srcset": "assets/img/9jNyRxsdPNBdrtuS4m1VuL-960x720.webp 1x, assets/img/9jNyRxsdPNBdrtuS4m1VuL-1920x1440.webp 2x",
         "zoom": "assets/img/9jNyRxsdPNBdrtuS4m1VuL-2880x2160.webp",
         "w": "960",
-        "h": "720"
+        "h": "720",
+        "alt": "Close view of a yellow and black flip-dot display in a clear case"
       },
       {
         "type": "image",
@@ -96,7 +99,8 @@
         "srcset": "assets/img/b6Zw3GgJL1Lbn0P1IpZPjb-960x720.webp 1x, assets/img/b6Zw3GgJL1Lbn0P1IpZPjb-1920x1440.webp 2x",
         "zoom": "assets/img/b6Zw3GgJL1Lbn0P1IpZPjb-2880x2160.webp",
         "w": "960",
-        "h": "720"
+        "h": "720",
+        "alt": "Three flip-dot displays on grey plinths in a row, in a dark concrete room with a red wall"
       }
     ]
   ]

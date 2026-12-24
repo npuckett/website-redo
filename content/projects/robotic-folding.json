@@ -54,7 +54,7 @@
     }
   ],
   "body": [
-    "The collaboration with RoboFold was based around creating a proof of concept system for the company’s proposed robotic manufacturing system. The concept of the system is that flat sheets can be CNC scored using curved fold lines and then folded into a 3d form using a group of collaborating robot arms. To create this system off the shelf educational robot arms were outfitted with custom end effectors, hardware controllers, and software. The behaviour was created using software developed in Maya that could be used to calculated the trajectory of each of the arms in tandem with the other robots. A test of this system was commissioned by Studio Joris Laarman as a means of prototyping a chair he had designed to be folded out of a single sheet of steel."
+    "The collaboration with RoboFold was based around creating a proof of concept system for the company’s proposed robotic manufacturing system. The concept of the system is that flat sheets can be CNC scored using curved fold lines and then folded into a 3d form using a group of collaborating robot arms. To create this system off the shelf educational robot arms were outfitted with custom end effectors, hardware controllers, and software. The behaviour was created using software developed in Maya that could be used to calculate the trajectory of each of the arms in tandem with the other robots. A test of this system was commissioned by Studio Joris Laarman as a means of prototyping a chair he had designed to be folded out of a single sheet of steel."
   ],
   "media": [
     [
@@ -64,7 +64,8 @@
         "src": "assets/img/hTCC18tSIKmbud2ioVnbtf-1200x700.webp",
         "zoom": "assets/img/hTCC18tSIKmbud2ioVnbtf-1200x700.webp",
         "w": "1200",
-        "h": "700"
+        "h": "700",
+        "alt": "Two small robot arms on a black base holding folded sheet forms, under a spotlight"
       }
     ],
     [
@@ -72,13 +73,15 @@
         "type": "video",
         "aspect": "640/480",
         "src": "assets/video/0QcuRjeRiJ2eTt8yAamZiv.mp4",
-        "poster": "assets/img/04A2pTGcwJXeNnT3GeWfLM-1920x1440.webp"
+        "poster": "assets/img/04A2pTGcwJXeNnT3GeWfLM-1920x1440.webp",
+        "alt": "Small robot arms around a flat white shape on a black table in a workshop"
       },
       {
         "type": "video",
         "aspect": "1920/1080",
         "src": "assets/video/lT2jUlOyI2Lfnn4oK5rZsw.mp4",
-        "poster": "assets/img/7lrJz6f38EBgtv3dkymop6-976x549.webp"
+        "poster": "assets/img/7lrJz6f38EBgtv3dkymop6-976x549.webp",
+        "alt": "Line animation of several jointed arms around a dark rounded shape, with numbered points"
       }
     ]
   ]
