@@ -3,7 +3,7 @@
 Compiled 24 December 2026 from the `npuckett`, `socialbodylab` and `DigitalFuturesOCADU` accounts on GitHub, plus the CV.
 
 - Every link below was checked signed out, and every repo listed is public. npmjs.com blocks scripted checks, so those packages were confirmed through the npm registry instead. Tools without a public repo are in "Current entries with no repo link".
-- **Key** marks the tools recommended for the Tools page (`"key": true` in `content/tools.json`).
+- **Key** marks the tools recommended for the Tools page (`"key": true` in `content/tools.json`). The final number of key tools is still to be decided.
 - Years for repo-backed tools come from commit dates. Years for older tools come from the CV.
 - "Site" says whether the tool is in the `index` of `content/tools.json`.
 
@@ -21,24 +21,26 @@ Compiled 24 December 2026 from the `npuckett`, `socialbodylab` and `DigitalFutur
 | TinyFilmFestival | In the Arduino Library Manager, 17 registered versions, full documentation site |
 | Spatial Context Modeller | Runs in the browser with nothing to install, and shows the current spatial and AI work |
 
-The DropCeiling controller and lighting control are also strong candidates. They belong to the session adding the Drop Ceiling project, so they are not marked here.
+The DropCeiling Controller and DropCeiling Lighting Control are also strong candidates. They are not marked until the number of key tools is decided.
 
 ## Lighting & Show Control
 
 | Tool | What it does | Language / platform | Years | Repo | Demo, docs or download | Site |
 |---|---|---|---|---|---|---|
 | **PrimusCentral** (Key) | Web-based control of LED costumes: clips, looks, cues, OSC input, Art-Net output | Python, HTML, ESP32 | 2026– | [PrimusV3](https://github.com/socialbodylab/PrimusV3) | [Releases](https://github.com/socialbodylab/PrimusV3/releases/latest) | Yes |
-| **PrimusNode** (Key, hardware) | Wireless receiver that drives two LED outputs from Art-Net | ESP32, KiCad | 2026 | [Firmware](https://github.com/socialbodylab/PrimusV3), [board files on a branch](https://github.com/socialbodylab/PrimusV3/tree/controller-hardware) | None found | Yes |
+| **PrimusNode** (Key, hardware) | Wireless receiver that drives two LED outputs from Art-Net. Designer: Juan Sulca | ESP32, KiCad | 2026 | [Firmware](https://github.com/socialbodylab/PrimusV3), [board files on a branch](https://github.com/socialbodylab/PrimusV3/tree/controller-hardware) | None found | Yes |
 | RadiusCentral | Audio playback and cue control for wearable sound devices, on the same backend as PrimusCentral | Python, HTML, ESP32 | 2026 | [PrimusV3](https://github.com/socialbodylab/PrimusV3) | [Releases](https://github.com/socialbodylab/PrimusV3/releases/latest) | Yes |
 | DeviceManager | Monitors, configures and updates Primus and Radius devices by performer | Python, HTML | 2026 | [PrimusV3](https://github.com/socialbodylab/PrimusV3) | [Releases](https://github.com/socialbodylab/PrimusV3/releases/latest) | No, part of the Primus set |
 | Costume Lighting Controls | First public version of the Primus system: desktop controller and Wi-Fi receiver | Processing, Arduino | 2025 | [primus-makeEdition](https://github.com/socialbodylab/primus-makeEdition) | [Releases](https://github.com/socialbodylab/primus-makeEdition/releases/latest) | Yes |
 | tdprimus | Drives Primus receivers from TouchDesigner | Python, TouchDesigner | 2026 | [tdprimus](https://github.com/npuckett/tdprimus) | None | No, still in progress |
+| Pixel Mapper | Samples live video and sends LED colors to several devices over OSC | Processing, Arduino | 2022 | [tapestry, `colorRelay_7`](https://github.com/npuckett/tapestry/tree/main/Processing/colorRelay_7) | None | Yes |
 | FlipDot Controller | Draws from Processing to AlfaZeta flipdot panels | Processing | 2019 (repo starts 2016) | [flipDots_mouseFollow](https://github.com/npuckett/flipDots_mouseFollow) | None | Yes |
 
 ## Tracking & Sensing
 
 | Tool | What it does | Language / platform | Years | Repo | Demo, docs or download | Site |
 |---|---|---|---|---|---|---|
+| Multi-Camera Homography System | Tracks people across security cameras calibrated to a shared floor plan | Python, OpenCV, CUDA | 2026 | [Drop-Ceiling](https://github.com/npuckett/Drop-Ceiling) (`calibration/`, `IO/`) | None | Yes |
 | **Multi-Person LIDAR** (Key) | Tracks people in a room from RPLidar data, with zones, masks and OSC output | Processing | 2020 on the CV; repo 2022–23 | [lidarInteraction](https://github.com/npuckett/lidarInteraction) | None | Yes |
 | UWB-MaUWB-AT | Simplifies positioning with Makerfabs Ultra Wide Band boards | Arduino, ESP32 | 2025 | [UWB-MaUWB-AT](https://github.com/socialbodylab/UWB-MaUWB-AT) | [Arduino registry](https://docs.arduino.cc/libraries/uwb-mauwb-at/) | Yes |
 | RD03D | Reads up to three targets from the RD-03D 24 GHz radar | Arduino, ESP32 | 2025 | [RD03D](https://github.com/npuckett/RD03D) | None | Yes |
@@ -95,7 +97,7 @@ UR Robot Bridge is not marked key because its README says it has not driven a re
 
 ## Drop Ceiling repos
 
-Noted only. The session adding the Drop Ceiling project owns these entries.
+The site lists three Drop Ceiling tools: DropCeiling Lighting Control and DropCeiling Controller (Lighting & Show Control), and DropCeiling Panel Connector (Fabrication).
 
 | Repo | What it holds |
 |---|---|
@@ -105,14 +107,11 @@ Noted only. The session adding the Drop Ceiling project owns these entries.
 | [DropCeiling-Data](https://github.com/npuckett/DropCeiling-Data) | Run data, figures and findings |
 | [Drop-Ceiling-DEV](https://github.com/npuckett/Drop-Ceiling-DEV), [DC-BoardDev](https://github.com/npuckett/DC-BoardDev) | Early development |
 
-The Multi-Camera Homography System has a `type` but no `repo` here, because that session is editing the entry. The matching public code is `calibration/` and `IO/` in Drop-Ceiling.
-
 ## Current entries with no repo link
 
 | Entry | Type | What was found |
 |---|---|---|
-| P5-UWB | Tracking & Sensing | No packaged p5.js library. The nearest code is the set of p5 sketches in [ultrawideband-interactions](https://github.com/socialbodylab/ultrawideband-interactions), most of them committed by Juan Sulca |
-| Pixel Mapper | Lighting & Show Control | Likely an early version in [tapestry](https://github.com/npuckett/tapestry) (`colorRelay_1` to `colorRelay_7`, 2022): samples live video and sends LED colors to devices over OSC. Needs confirming |
+| P5-UWB | Tracking & Sensing | No packaged p5.js library in any `socialbodylab` repo or branch. The closest match is a set of standalone p5 sketches in [ultrawideband-interactions](https://github.com/socialbodylab/ultrawideband-interactions), committed by Juan Sulca |
 | DMX Plan | Lighting & Show Control | No public repo |
 | RFID Studio | Lighting & Show Control | None |
 | LED Animation System | Lighting & Show Control | None |
@@ -129,10 +128,10 @@ The Multi-Camera Homography System has a `type` but no `repo` here, because that
 
 Of the featured pages, Kinect Research Framework also has no repo.
 
-## To confirm
+## Notes
 
-- **PrimusNode:** the KiCad files are on the `controller-hardware` branch of PrimusV3, not on `main`, and were committed by Juan Sulca. The site links to the main repo.
-- **Multi-Person LIDAR:** the CV says 2020 and Processing/GLSL. The public repo runs from March 2022 to April 2023 and contains no shader files, so it looks like a later version.
+- **Multi-Person LIDAR:** the work predates the public repo (March 2022 to April 2023). The site keeps the 2020 date from the CV and links that repo. The repo contains no shader files, although the listed stack includes GLSL.
+- **PrimusNode:** the KiCad files are on the `controller-hardware` branch of PrimusV3, not on `main`. The site links to the main repo.
 - **FlipDot Controller:** the repo holds a basic single-panel example, not the full control system described.
 - **RD03D and P5PhoneBLE:** both READMEs say to install from the Arduino Library Manager, but neither was in the registry index on 24 December 2026.
 - **UWB-MaUWB-AT:** its registry entry still has a placeholder website address (`github.com/yourusername/...`).

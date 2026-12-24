@@ -129,11 +129,13 @@
       "page": "dropceiling-lighting-control",
       "usedIn": [
         "drop-ceiling-v1"
-      ]
+      ],
+      "repo": "https://github.com/npuckett/Drop-Ceiling"
     },
     {
       "name": "DropCeiling Lighting Control",
       "kind": "software",
+      "type": "Lighting & Show Control",
       "stack": "Python / SQL",
       "year": "2026–",
       "description": "Interactive control of standard LED lights via multi-level evolution",
@@ -274,7 +276,8 @@
       "description": "Video-driven light controller for multiple devices via OSC",
       "usedIn": [
         "rur"
-      ]
+      ],
+      "repo": "https://github.com/npuckett/tapestry/tree/main/Processing/colorRelay_7"
     },
     {
       "name": "DMX Plan",
@@ -451,11 +454,18 @@
       "stack": "",
       "year": "2026",
       "description": "Wireless, modular RGB LED controller via ArtNet",
-      "repo": "https://github.com/socialbodylab/PrimusV3"
+      "repo": "https://github.com/socialbodylab/PrimusV3",
+      "credits": [
+        {
+          "role": "Designer",
+          "name": "Juan Sulca"
+        }
+      ]
     },
     {
       "name": "DropCeiling Controller",
       "kind": "hardware",
+      "type": "Lighting & Show Control",
       "stack": "",
       "year": "2026",
       "description": "Eight 0–10 V outputs via ArtNet, Bluetooth, or WebSerial",
@@ -465,6 +475,7 @@
     {
       "name": "DropCeiling Panel Connector",
       "kind": "hardware",
+      "type": "Fabrication",
       "stack": "3D print",
       "year": "2026",
       "description": "3D-printable joint that turns standard 2 ft × 2 ft ceiling panels into free-standing forms",
