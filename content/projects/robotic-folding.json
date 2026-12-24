@@ -60,17 +60,11 @@
     [
       {
         "type": "image",
-        "aspect": "943/550",
-        "src": "assets/img/hTCC18tSIKmbud2ioVnbtf-943x550.webp",
+        "aspect": "1200/700",
+        "src": "assets/img/hTCC18tSIKmbud2ioVnbtf-1200x700.webp",
         "zoom": "assets/img/hTCC18tSIKmbud2ioVnbtf-1200x700.webp",
-        "w": "943",
-        "h": "550"
-      },
-      {
-        "type": "video",
-        "aspect": "1920/1080",
-        "src": "assets/video/lT2jUlOyI2Lfnn4oK5rZsw.mp4",
-        "poster": "assets/img/7lrJz6f38EBgtv3dkymop6-976x549.webp"
+        "w": "1200",
+        "h": "700"
       }
     ],
     [
@@ -79,6 +73,12 @@
         "aspect": "640/480",
         "src": "assets/video/0QcuRjeRiJ2eTt8yAamZiv.mp4",
         "poster": "assets/img/04A2pTGcwJXeNnT3GeWfLM-1920x1440.webp"
+      },
+      {
+        "type": "video",
+        "aspect": "1920/1080",
+        "src": "assets/video/lT2jUlOyI2Lfnn4oK5rZsw.mp4",
+        "poster": "assets/img/7lrJz6f38EBgtv3dkymop6-976x549.webp"
       }
     ]
   ]
