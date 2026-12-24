@@ -17,7 +17,9 @@
   --pad: clamp(16px, 2.8vw, 44px);
   --gap: 12px;
   --header: 60px;
-  --max: 1760px;
+  --max: 1520px;
+  --side: clamp(200px, 19vw, 270px);
+  --top: clamp(12px, 2vw, 28px);
 }
 
 *,
@@ -58,13 +60,28 @@ p,
 dl,
 dd,
 ol,
+ul,
 figure {
   margin: 0;
 }
 
-ol {
+ol,
+ul {
   padding: 0;
   list-style: none;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
 }
 
 :focus-visible {
@@ -76,11 +93,9 @@ ol {
 .meta,
 figcaption,
 .credits dt,
-.site-footer,
-.index h2 span,
-.index-year,
-.index-stack,
-.index-used {
+.side span,
+.tile-label,
+.site-footer {
   font: 400 12.5px/1.5 var(--mono);
   color: var(--muted);
 }
@@ -145,30 +160,75 @@ main,
   color: var(--fg);
 }
 
-.cards--top {
-  padding-top: clamp(12px, 2vw, 28px);
-}
+/* ------------------------------------------------- side list and content
 
-/* ------------------------------------------------------------------ lede */
+   Projects, Drawings and Tools share this frame: a list that stays put at
+   the left, and a feed or a ruled sheet at the right. */
 
-.lede {
-  padding-block: clamp(28px, 5vw, 72px) clamp(32px, 5vw, 76px);
-}
-
-.lede p {
-  max-width: 30em;
-  font-size: clamp(22px, 2.5vw, 38px);
-  line-height: 1.22;
-  letter-spacing: -0.015em;
-  text-wrap: balance;
-}
-
-/* ----------------------------------------------------------------- cards */
-
-.cards {
+.split {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: clamp(28px, 3.4vw, 52px) clamp(14px, 1.6vw, 26px);
+  grid-template-columns: var(--side) minmax(0, 1fr);
+  gap: clamp(24px, 3.4vw, 52px);
+  align-items: start;
+  padding-top: var(--top);
+}
+
+.side {
+  position: sticky;
+  top: calc(var(--header) + var(--top));
+  max-height: calc(100vh - var(--header) - 2 * var(--top));
+  overflow-y: auto;
+}
+
+.side a:not(.meta),
+.side button {
+  display: inline-block;
+  padding: 3px 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  font-size: 18px;
+  line-height: 1.35;
+  letter-spacing: -0.008em;
+  text-align: left;
+  color: var(--muted);
+  cursor: pointer;
+}
+
+.side a:hover,
+.side button:hover,
+.side .is-on,
+.side [aria-pressed='true'] {
+  color: var(--fg);
+}
+
+.side .is-on,
+.side [aria-pressed='true'] {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 5px;
+}
+
+.side span {
+  display: inline-block;
+  margin-left: 4px;
+}
+
+/* The link to a project appears once its drawings are chosen. */
+.side a.meta {
+  display: none;
+}
+
+.side [aria-pressed='true'] + a.meta {
+  display: block;
+  padding-bottom: 6px;
+}
+
+/* ------------------------------------------------------------- projects */
+
+.feed {
+  display: grid;
+  gap: clamp(28px, 3.4vw, 52px);
 }
 
 .card-media {
@@ -332,7 +392,45 @@ img.zoomable {
   border-block-width: 6px;
 }
 
-.drawings-group,
+.sheet {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  border-top: 1px solid var(--line);
+  border-left: 1px solid var(--line);
+}
+
+.sheet > * {
+  padding: 10px;
+  border-right: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+.sheet .tile-media {
+  border: 0;
+}
+
+.tile-label {
+  padding-top: 8px;
+}
+
+.tile-label a:hover {
+  color: var(--fg);
+}
+
+/* Unfiltered, a drawing carries its project's name. Filtered, its caption. */
+.sheet figcaption,
+.sheet.is-filtered .tile-label {
+  display: none;
+}
+
+.sheet.is-filtered figcaption {
+  display: block;
+}
+
+.sheet.is-filtered {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
 .drawings-block {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 3fr);
@@ -341,22 +439,10 @@ img.zoomable {
   border-top: 1px solid var(--line);
 }
 
-.drawings-group:first-child {
-  border-top: 0;
-  padding-top: clamp(12px, 2vw, 28px);
-}
-
-.drawings-group:target h2 {
-  text-decoration: underline;
-  text-decoration-thickness: 1px;
-  text-underline-offset: 5px;
-}
-
 .drawings-block {
   margin-top: clamp(40px, 6vw, 96px);
 }
 
-.drawings-group > header,
 .drawings-block > header {
   display: grid;
   align-content: start;
@@ -364,7 +450,6 @@ img.zoomable {
   gap: 4px;
 }
 
-.drawings-group h2,
 .drawings-block h2 {
   font-size: clamp(20px, 2.2vw, 32px);
   font-weight: 400;
@@ -372,7 +457,6 @@ img.zoomable {
   line-height: 1.1;
 }
 
-.drawings-group header a:hover,
 .drawings-block header a:hover {
   color: var(--fg);
 }
@@ -440,7 +524,7 @@ img.zoomable {
 
 .credits a,
 .prose a,
-.index a {
+.tool-foot a {
   text-decoration: underline;
   text-decoration-color: color-mix(in srgb, currentColor 35%, transparent);
   text-underline-offset: 3px;
@@ -449,7 +533,7 @@ img.zoomable {
 
 .credits a:hover,
 .prose a:hover,
-.index a:hover {
+.tool-foot a:hover {
   text-decoration-color: currentColor;
 }
 
@@ -498,54 +582,86 @@ img.zoomable {
   text-underline-offset: 5px;
 }
 
-/* ----------------------------------------------------------- tools index */
+/* ----------------------------------------------------------------- tools */
 
-.index {
-  margin-top: clamp(56px, 8vw, 120px);
+.sheet--tools:not(.is-filtered) {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 
-.index h2 {
-  padding-bottom: 12px;
-  font-size: clamp(22px, 2.5vw, 38px);
-  font-weight: 400;
-  letter-spacing: -0.015em;
+.tool {
+  display: flex;
+  flex-direction: column;
+  padding: 14px;
 }
 
-.index h2 span {
-  vertical-align: super;
-  margin-left: 4px;
-}
-
-.index li {
-  display: grid;
-  grid-template-columns: 7ch minmax(0, 1.1fr) minmax(0, 2fr) minmax(0, 1fr) minmax(0, 1fr);
-  gap: 2px 20px;
-  align-items: baseline;
-  padding-block: 11px;
-  border-top: 1px solid var(--line);
-}
-
-.index li:target {
+.tool:target {
   background: var(--tile);
-  box-shadow: 0 0 0 100vmax var(--tile);
-  clip-path: inset(0 -100vmax);
 }
 
-.index-name {
-  font-weight: 500;
+.tool .card-media {
+  margin-bottom: 12px;
 }
 
-.index-desc {
+.tool .is-drawing {
+  background: none;
+}
+
+.tool .is-drawing > * {
+  object-fit: contain;
+}
+
+.tool h3 {
+  line-height: 1.3;
+  background: none;
+}
+
+.tool h3 a:hover {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+}
+
+.tool p {
+  padding-top: 2px;
+  font-size: 15px;
+  line-height: 1.4;
   color: #333;
 }
 
-.index-used em {
-  font-style: normal;
-  opacity: 0.6;
+.tool.is-key h3 {
+  font-size: 22px;
+  font-weight: 400;
+  letter-spacing: -0.015em;
+  line-height: 1.2;
 }
 
-.index-used a {
+.tool.is-key p {
+  padding-top: 4px;
+  font-size: 16px;
+}
+
+/* Without a picture, a key tool's description carries the cell. */
+.tool.is-key:not(.has-media) p {
+  padding-top: 0;
+  font-size: 22px;
+  letter-spacing: -0.015em;
+  line-height: 1.2;
+  color: var(--muted);
+}
+
+/* Pushed down, so links line up along a row. */
+.tool-foot {
+  margin-top: auto;
+  padding-top: 12px;
+}
+
+.tool-foot a {
   color: var(--fg);
+}
+
+.tool-foot div:last-child a {
+  margin-right: 8px;
+  white-space: nowrap;
 }
 
 /* ----------------------------------------------------------------- about */
@@ -555,7 +671,7 @@ img.zoomable {
   grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   gap: 40px clamp(24px, 4vw, 72px);
   align-items: start;
-  padding-top: clamp(12px, 2vw, 28px);
+  padding-top: var(--top);
 }
 
 .about > img {
@@ -626,23 +742,48 @@ img.zoomable {
 /* ------------------------------------------------------------ responsive */
 
 @media (max-width: 1100px) {
-  .index li {
-    grid-template-columns: 7ch minmax(0, 1fr) minmax(0, 1.6fr);
-  }
-  .index-stack,
-  .index-used {
-    grid-column: 3;
-  }
-  .index-used:empty {
-    display: none;
+  .sheet:not(.is-filtered) {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
 
 @media (max-width: 900px) {
-  .cards {
+  .split {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+  }
+  .side--titles {
+    display: none;
+  }
+  /* The filters become one row that scrolls sideways under the header. */
+  .side:not(.side--titles) {
+    top: var(--header);
+    z-index: 5;
+    margin-inline: calc(-1 * var(--pad));
+    padding: 8px var(--pad);
+    background: var(--bg);
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+  .side ul {
+    display: flex;
+    gap: 20px;
+    width: max-content;
+  }
+  .side li {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+  }
+  .side button {
+    font-size: 16px;
+  }
+  .side [aria-pressed='true'] + a.meta {
+    padding: 0;
+  }
+  .sheet--tools:not(.is-filtered) {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
-  .drawings-group,
   .drawings-block,
   .project-info,
   .about {
@@ -657,8 +798,33 @@ img.zoomable {
   :root {
     --gap: 8px;
   }
-  .cards {
+  .sheet:not(.is-filtered) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .sheet.is-filtered,
+  .sheet--tools:not(.is-filtered) {
     grid-template-columns: minmax(0, 1fr);
+  }
+  /* Pictures sit beside the text, so the list stays short. */
+  .tool.has-media {
+    display: grid;
+    grid-template-columns: 104px minmax(0, 1fr);
+    column-gap: 14px;
+  }
+  .tool.has-media > * {
+    grid-column: 2;
+  }
+  .tool.has-media > :first-child {
+    grid-column: 1;
+    grid-row: 1 / span 4;
+  }
+  .tool .card-media {
+    aspect-ratio: 1;
+    margin-bottom: 0;
+  }
+  .tool.is-key h3,
+  .tool.is-key:not(.has-media) p {
+    font-size: 19px;
   }
   .tiles {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -671,14 +837,6 @@ img.zoomable {
   }
   .row--many figure {
     flex: 1 1 calc(50% - var(--gap)) !important;
-  }
-  .index li {
-    grid-template-columns: 7ch minmax(0, 1fr);
-  }
-  .index-desc,
-  .index-stack,
-  .index-used {
-    grid-column: 2;
   }
   .pager-title {
     font-size: 18px;

@@ -10,6 +10,16 @@
     "fab-nodes",
     "kinect-research-framework"
   ],
+  "types": [
+    "Lighting & Show Control",
+    "Tracking & Sensing",
+    "Phone & Browser Libraries",
+    "Arduino Libraries",
+    "Robotics & Actuation",
+    "Fabrication",
+    "Modelling & Simulation",
+    "Teaching & Workflow"
+  ],
   "index": [
     {
       "name": "PrimusCentral",
@@ -20,7 +30,10 @@
       "year": "2026–",
       "description": "Lighting effects controls for multi-devices over Wi-Fi",
       "repo": "https://github.com/socialbodylab/PrimusV3",
-      "link": "https://github.com/socialbodylab/PrimusV3/releases/latest"
+      "link": "https://github.com/socialbodylab/PrimusV3/releases/latest",
+      "image": {
+        "src": "assets/img/tool-primus-central-1280x640.webp"
+      }
     },
     {
       "name": "RadiusCentral",
@@ -40,7 +53,10 @@
       "year": "2026",
       "description": "Desktop app that lets creative coding tools drive a Universal Robots arm",
       "repo": "https://github.com/DigitalFuturesOCADU/ur-robot-bridge",
-      "link": "https://digitalfuturesocadu.github.io/ur-robot-bridge/"
+      "link": "https://digitalfuturesocadu.github.io/ur-robot-bridge/",
+      "image": {
+        "src": "assets/img/tool-ur-robot-bridge-1040x520.webp"
+      }
     },
     {
       "name": "Three-Phone",
@@ -50,7 +66,11 @@
       "year": "2026",
       "description": "Phone sensors, camera, and touch as inputs to three.js scenes",
       "repo": "https://github.com/npuckett/three-phone",
-      "link": "https://npuckett.github.io/three-phone/examples/homepage/"
+      "link": "https://npuckett.github.io/three-phone/examples/homepage/",
+      "image": {
+        "src": "assets/img/tool-three-phone-1280x640.webp",
+        "credit": "Illustration: Angela Torchio"
+      }
     },
     {
       "name": "P5PhoneBLE",
@@ -70,7 +90,10 @@
       "year": "2026",
       "description": "Browser-based 3D editor that describes a physical space, its sensors, and its actuators to AI agents",
       "repo": "https://github.com/npuckett/spatial-context-modeller",
-      "link": "https://npuckett.github.io/spatial-context-modeller/"
+      "link": "https://npuckett.github.io/spatial-context-modeller/",
+      "image": {
+        "src": "assets/img/tool-spatial-context-modeller-840x420.webp"
+      }
     },
     {
       "name": "vmap",
@@ -130,7 +153,10 @@
       "usedIn": [
         "drop-ceiling-v1"
       ],
-      "repo": "https://github.com/npuckett/Drop-Ceiling"
+      "repo": "https://github.com/npuckett/Drop-Ceiling",
+      "image": {
+        "src": "assets/img/dc-camera-calibration-960x360.webp"
+      }
     },
     {
       "name": "DropCeiling Lighting Control",
@@ -154,7 +180,11 @@
       "year": "2025–",
       "description": "P5.js library to enable sensor-based interactions on smartphones",
       "repo": "https://github.com/npuckett/p5-phone",
-      "link": "https://npuckett.github.io/p5-phone/examples/homepage/"
+      "link": "https://npuckett.github.io/p5-phone/examples/homepage/",
+      "image": {
+        "src": "assets/img/tool-p5-phone-1280x640.webp",
+        "credit": "Illustration: Angela Torchio"
+      }
     },
     {
       "name": "The Arduino Library",
@@ -165,7 +195,10 @@
       "year": "2025",
       "description": "Explorable interface of all current Arduino libraries based on physical library methods",
       "repo": "https://github.com/npuckett/arduino-libBrowser",
-      "link": "https://thearduinolibrary.com/"
+      "link": "https://thearduinolibrary.com/",
+      "image": {
+        "src": "assets/img/tool-arduino-library-1280x640.webp"
+      }
     },
     {
       "name": "P5-UWB",
@@ -184,7 +217,10 @@
       "year": "2025",
       "description": "Instructional website that explains core programming concepts via prepositions",
       "repo": "https://github.com/npuckett/preposition-programming",
-      "link": "https://prepositionprogramming.com/"
+      "link": "https://prepositionprogramming.com/",
+      "image": {
+        "src": "assets/img/tool-preposition-programming-870x434.webp"
+      }
     },
     {
       "name": "WebGUI",
@@ -195,7 +231,10 @@
       "year": "2025",
       "description": "Arduino library for browser-based control panels that run on the board",
       "repo": "https://github.com/npuckett/WebGUI",
-      "link": "https://docs.arduino.cc/libraries/webgui/"
+      "link": "https://docs.arduino.cc/libraries/webgui/",
+      "image": {
+        "src": "assets/img/tool-webgui-580x290.webp"
+      }
     },
     {
       "name": "TinyFilmFestival",
@@ -206,7 +245,11 @@
       "year": "2025–26",
       "description": "Animation and drawing library for the LED matrix on the Arduino UNO R4 WiFi",
       "repo": "https://github.com/DigitalFuturesOCADU/TinyFilmFestival",
-      "link": "https://digitalfuturesocadu.github.io/TinyFilmFestival/docs/"
+      "link": "https://digitalfuturesocadu.github.io/TinyFilmFestival/docs/",
+      "image": {
+        "src": "assets/video/tool-tinyfilmfestival.mp4",
+        "fit": "contain"
+      }
     },
     {
       "name": "You've Been Notified",
@@ -255,7 +298,10 @@
       "year": "2024–26",
       "description": "Two-player browser game played with handmade Bluetooth controllers",
       "repo": "https://github.com/DigitalFuturesOCADU/df-pong",
-      "link": "https://digitalfuturesocadu.github.io/df-pong/game/cc26/"
+      "link": "https://digitalfuturesocadu.github.io/df-pong/game/cc26/",
+      "image": {
+        "src": "assets/img/tool-df-pong-1280x640.webp"
+      }
     },
     {
       "name": "AltController",
@@ -277,7 +323,11 @@
       "usedIn": [
         "rur"
       ],
-      "repo": "https://github.com/npuckett/tapestry/tree/main/Processing/colorRelay_7"
+      "repo": "https://github.com/npuckett/tapestry/tree/main/Processing/colorRelay_7",
+      "image": {
+        "src": "assets/img/2NZ20Fu7EFMd2TDQa8DvBc-1920x1080.webp",
+        "fit": "contain"
+      }
     },
     {
       "name": "DMX Plan",
@@ -288,7 +338,11 @@
       "description": "Control system for 24 DMX lights as an animated architectural plan",
       "usedIn": [
         "airbubble"
-      ]
+      ],
+      "image": {
+        "src": "assets/img/3U0p9LNtrwpcqtt4Hx8OJx-1920x1080.webp",
+        "fit": "contain"
+      }
     },
     {
       "name": "Animation Tools",
@@ -336,7 +390,11 @@
       "description": "Control system linking position data, temperature, and pH to control solenoid valves",
       "usedIn": [
         "urban-algae-folly"
-      ]
+      ],
+      "image": {
+        "src": "assets/img/6PbZaT8UhK5bvK9a29K3CH-603x853.webp",
+        "fit": "contain"
+      }
     },
     {
       "name": "Algae Flow Simulator",
@@ -348,7 +406,11 @@
       "usedIn": [
         "urban-algae-folly"
       ],
-      "minor": true
+      "minor": true,
+      "image": {
+        "src": "assets/img/lHUg987Pm7DdgfBZGv3MEu-1151x543.webp",
+        "fit": "contain"
+      }
     },
     {
       "name": "LIDAR to multiServo",
@@ -359,7 +421,11 @@
       "description": "Control system linking the input of a single point LIDAR to 180 servo motors",
       "usedIn": [
         "pulse1"
-      ]
+      ],
+      "image": {
+        "src": "assets/img/lyWEneFSHftesFcGOaHPOL-1292x810.webp",
+        "fit": "contain"
+      }
     },
     {
       "name": "RFID Studio",
@@ -371,7 +437,11 @@
       "usedIn": [
         "mai-responsive-broadcast"
       ],
-      "minor": true
+      "minor": true,
+      "image": {
+        "src": "assets/img/8ROTWi4kpPygrni22LsGk0-1171x749.webp",
+        "fit": "contain"
+      }
     },
     {
       "name": "BlackBox Curing Controller",
@@ -393,7 +463,11 @@
       "usedIn": [
         "robotic-folding"
       ],
-      "minor": true
+      "minor": true,
+      "image": {
+        "src": "assets/img/9f4ZTisocpgdZhMptEodMa-1100x825.webp",
+        "fit": "contain"
+      }
     },
     {
       "name": "LED Animation System",
@@ -417,7 +491,11 @@
       "usedIn": [
         "stemcloud-1"
       ],
-      "minor": true
+      "minor": true,
+      "image": {
+        "src": "assets/img/gLudhuP8P6lbM7ktLpQOli-960x720.webp",
+        "fit": "contain"
+      }
     },
     {
       "name": "MayaComponents",
@@ -460,7 +538,10 @@
           "role": "Designer",
           "name": "Juan Sulca"
         }
-      ]
+      ],
+      "image": {
+        "src": "assets/img/tool-primus-node-1280x640.webp"
+      }
     },
     {
       "name": "DropCeiling Controller",
@@ -482,7 +563,16 @@
       "usedIn": [
         "drop-ceiling-v1"
       ],
-      "repo": "https://github.com/npuckett/Drop-Ceiling"
+      "repo": "https://github.com/npuckett/Drop-Ceiling",
+      "image": {
+        "src": "assets/img/dc-connector-960x720.webp"
+      },
+      "credits": [
+        {
+          "role": "Designer",
+          "name": "Josh Pothen"
+        }
+      ]
     },
     {
       "name": "Fab Nodes",
@@ -492,6 +582,12 @@
       "year": "2014",
       "description": "3D-printable linear actuators and modular, custom fabrication systems",
       "page": "fab-nodes"
+    },
+    {
+      "name": "Kinect Research Framework",
+      "kind": "software",
+      "type": "Tracking & Sensing",
+      "page": "kinect-research-framework"
     }
   ]
 }

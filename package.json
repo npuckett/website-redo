@@ -5,7 +5,7 @@
   "description": "Puckett Research and Design — portfolio site",
   "scripts": {
     "build": "node tools/build.js",
-    "serve": "node tools/build.js --options && python3 tools/serve.py ${PORT:-8000}",
+    "serve": "node tools/build.js && python3 tools/serve.py ${PORT:-8000}",
     "assets": "python3 tools/fetch-assets.py",
     "fonts": "python3 tools/fetch-fonts.py"
   }

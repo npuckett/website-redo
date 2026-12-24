@@ -19,8 +19,8 @@ font scripts need Python 3.
 ```
 content/            the site's source of truth — edit these
   site.json           title, nav, social links
-  work.json           order of the Projects (home) grid
-  tools.json          Tools cards + software/hardware index
+  work.json           order of the Projects (home) page
+  tools.json          tool types + every entry on the Tools page
   projects/*.json     one file per project page
   about.json
   drawings.json
@@ -67,21 +67,33 @@ plus `/`, `/about`, and `/drawings`. `/tools` and
   Item types are `image`, `video` (self-hosted) and `vimeo` (`id`, `title`,
   `poster`; the player loads only on click).
 
-**Projects grid.** `work.json` is the ordered list of slugs on the home page.
+**Projects.** `work.json` is the ordered list of slugs on the home page.
 Prev/next links follow that order.
 
-**Tools.** `tools.json` has `featured` (slugs shown as cards, in order) and
-`index`, the full software/hardware list. An index entry can set `page` (slug
-of its project page) and `usedIn` (slugs of works it ran in). `usedIn` also
-adds a "Tools" credit to those project pages.
+**Tools.** `tools.json` has `index`, every entry on the Tools page, and
+`types`, the filter list in order. An index entry can set:
+
+- `type` — one of `types` (required)
+- `key` — `true` puts it first, with a larger name
+- `image` — `{ src, fit, credit }`, an image or `.mp4`. `fit: "contain"` shows
+  a drawing whole instead of cropping it. Without `image`, an entry uses its
+  project page's thumbnail
+- `page` — slug of its project page
+- `usedIn` — slugs of works it ran in; also adds a "Tools" credit to those
+  project pages
+- `repo`, `link` — shown as Code and Site
+- `credits` — list of `{ role, name }`
+
+`featured` lists the tools that have a project page, in prev/next order.
 
 **Drawings.** `drawings.json` is a flat `items` list. Give an item a
-`project` slug and it is grouped under that project on `/drawings` and shown
-in a Drawings section on the project's own page; items without one fall under
-`generalLabel`.
+`project` slug and it can be filtered by that project on `/drawings` and is
+shown in a Drawings section on the project's own page; items without one fall
+under `generalLabel`.
 
 **Adding a project.** Add `content/projects/<slug>.json`, then add the slug
-to `work.json` or to `featured` in `tools.json`. The build creates `/<slug>`.
+to `work.json`, or for a tool, to `featured` in `tools.json` along with an
+`index` entry whose `page` is the slug. The build creates `/<slug>`.
 
 ## Deploying
 

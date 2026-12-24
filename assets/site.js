@@ -1,4 +1,5 @@
-/* Thumbnail playback, click-to-play films and image zoom. No dependencies. */
+/* Thumbnail playback, side lists, click-to-play films and image zoom.
+ * No dependencies. */
 (function () {
   'use strict';
 
@@ -25,6 +26,77 @@
     thumbs.forEach(function (v) {
       io.observe(v);
     });
+  }
+
+  /* -------------------------------------------------- projects side list */
+  // Marks the title of the project being looked at.
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.feed .card'));
+  if (cards.length) {
+    var titles = document.querySelectorAll('.side--titles a');
+    var queued = false;
+    var mark = function () {
+      queued = false;
+      var line = window.innerHeight * 0.35;
+      var current = cards[0];
+      cards.forEach(function (c) {
+        if (c.getBoundingClientRect().top < line) current = c;
+      });
+      if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4) {
+        current = cards[cards.length - 1];
+      }
+      titles.forEach(function (t) {
+        t.classList.toggle('is-on', t.dataset.for === current.dataset.slug);
+      });
+    };
+    var queue = function () {
+      if (!queued) requestAnimationFrame(mark);
+      queued = true;
+    };
+    window.addEventListener('scroll', queue, { passive: true });
+    window.addEventListener('resize', queue);
+    mark();
+  }
+
+  /* ------------------------------------------- drawings and tools filter */
+  // The choice is kept in the hash, so /drawings#pulse1 opens filtered.
+  var filters = Array.prototype.slice.call(document.querySelectorAll('[data-filter]'));
+  if (filters.length) {
+    var sheet = document.querySelector('.sheet');
+    var filter = function (id) {
+      var known = filters.some(function (f) {
+        return f.dataset.filter === id;
+      });
+      if (!known) return;
+      filters.forEach(function (f) {
+        f.setAttribute('aria-pressed', String(f.dataset.filter === id));
+      });
+      sheet.classList.toggle('is-filtered', !!id);
+      sheet.querySelectorAll('[data-group]').forEach(function (el) {
+        el.hidden = !!id && el.dataset.group !== id;
+        if (el.hidden) {
+          el.querySelectorAll('video').forEach(function (v) {
+            v.pause();
+          });
+        }
+      });
+    };
+    var fromHash = function () {
+      filter(decodeURIComponent(location.hash.slice(1)));
+    };
+    filters.forEach(function (f) {
+      f.addEventListener('click', function () {
+        var id = f.dataset.filter;
+        filter(id);
+        history.replaceState(null, '', id ? '#' + id : location.pathname);
+        if (sheet.getBoundingClientRect().top < 0) window.scrollTo(0, 0);
+      });
+    });
+    window.addEventListener('hashchange', fromHash);
+    fromHash();
+    // On phones the list scrolls sideways; bring the chosen filter into view.
+    var on = document.querySelector('.side [aria-pressed="true"]');
+    var strip = document.querySelector('.side');
+    strip.scrollLeft = on.offsetLeft - strip.offsetLeft - 16;
   }
 
   /* -------------------------------------------------------------- films */
@@ -56,7 +128,8 @@
   if (!box) return;
   var img = box.querySelector('img');
   var cap = box.querySelector('.lightbox-caption');
-  var items = Array.prototype.slice.call(document.querySelectorAll('img.zoomable'));
+  var zoomable = Array.prototype.slice.call(document.querySelectorAll('img.zoomable'));
+  var items = [];
   var at = -1;
 
   function show(i) {
@@ -76,9 +149,13 @@
     document.body.style.overflow = '';
   }
 
-  items.forEach(function (el, i) {
+  zoomable.forEach(function (el) {
     el.addEventListener('click', function () {
-      show(i);
+      // Step through what the filter shows.
+      items = zoomable.filter(function (z) {
+        return !z.closest('[hidden]');
+      });
+      show(items.indexOf(el));
     });
   });
 
