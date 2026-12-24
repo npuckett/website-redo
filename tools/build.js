@@ -80,7 +80,13 @@ const srcset = (s, depth) =>
     : null;
 
 const attr = (name, value) => (value ? ` ${name}="${esc(value)}"` : '');
-const stripTags = (s) => String(s).replace(/<[^>]*>/g, '').trim();
+/** HTML from the content files as plain text, ready to be escaped once. */
+const stripTags = (s) => String(s).replace(/<[^>]*>/g, '').replace(/&amp;/g, '&').trim();
+/** What a picture shows, for visitors who can't see it. */
+const altText = (item) => item.alt || (item.caption ? stripTags(item.caption) : '');
+const playLabel = (item) => `Play video${altText(item) ? `: ${altText(item)}` : ''}`;
+/** Pictures open larger in the lightbox, by click or keyboard. */
+const zoomButton = (img) => `<button class="zoom" type="button" aria-haspopup="dialog">${img}</button>`;
 const slugify = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const ratio = (aspect) => {
   const m = /^([\d.]+)\s*\/\s*([\d.]+)$/.exec(aspect || '');
@@ -184,13 +190,14 @@ function figure(item, depth) {
     // Poster + play button; site.js swaps in the <video> on click so pages
     // with several films don't preload them all.
     const poster = asset(item.poster, depth);
-    inner = `<button class="video" type="button" data-src="${esc(asset(item.src, depth))}"${box} aria-label="Play video">
+    inner = `<button class="video" type="button" data-src="${esc(asset(item.src, depth))}"${box} aria-label="${esc(playLabel(item))}">
             ${poster ? `<img src="${esc(poster)}" alt=""${loadAttrs} decoding="async" />` : ''}
             <span class="play" aria-hidden="true"></span>
           </button>`;
   } else {
     const zoom = item.zoom ? ` class="zoomable" data-zoom="${esc(asset(item.zoom, depth))}"` : '';
-    inner = `<img${zoom} src="${esc(asset(item.src, depth))}"${attr('srcset', srcset(item.srcset, depth))}${attr('width', item.w)}${attr('height', item.h)}${box} alt="${esc(item.caption ? stripTags(item.caption) : '')}"${loadAttrs} decoding="async" />`;
+    const img = `<img${zoom} src="${esc(asset(item.src, depth))}"${attr('srcset', srcset(item.srcset, depth))}${attr('width', item.w)}${attr('height', item.h)}${box} alt="${esc(altText(item))}"${loadAttrs} decoding="async" />`;
+    inner = item.zoom ? zoomButton(img) : img;
   }
 
   // flex-grow = aspect ratio gives every item in a row the same height.
@@ -218,12 +225,12 @@ function tile(item, depth, group) {
   let inner;
   if (item.type === 'video') {
     const poster = asset(item.poster, depth);
-    inner = `<button class="video" type="button" data-src="${esc(asset(item.src, depth))}" aria-label="Play video">
+    inner = `<button class="video" type="button" data-src="${esc(asset(item.src, depth))}" aria-label="${esc(playLabel(item))}">
               ${poster ? `<img src="${esc(poster)}" alt="" loading="lazy" decoding="async" />` : ''}
               <span class="play" aria-hidden="true"></span>
             </button>`;
   } else {
-    inner = `<img class="zoomable"${attr('data-zoom', asset(item.zoom, depth))} src="${esc(asset(item.src, depth))}"${attr('srcset', srcset(item.srcset, depth))} alt="${esc(item.caption ? stripTags(item.caption) : '')}" loading="lazy" decoding="async" />`;
+    inner = zoomButton(`<img class="zoomable"${attr('data-zoom', asset(item.zoom, depth))} src="${esc(asset(item.src, depth))}"${attr('srcset', srcset(item.srcset, depth))} alt="${esc(altText(item))}" loading="lazy" decoding="async" />`);
   }
   return `        <figure class="tile"${group ? attr('data-group', group.id) : ''}>
           <div class="tile-media">
@@ -283,10 +290,18 @@ ${header(depth, current)}
 ${main()}
     </main>
 ${footer()}
-    <div class="lightbox" id="lightbox" hidden>
-      <img alt="" />
+    <dialog class="lightbox" id="lightbox" aria-label="Enlarged picture">
+      <div class="lightbox-bar">
+        <p class="lightbox-count" aria-hidden="true"></p>
+        <button class="lightbox-size" type="button">Full size</button>
+        <button class="lightbox-close" type="button">Close <span aria-hidden="true">×</span></button>
+      </div>
+      <button class="lightbox-prev" type="button" aria-label="Previous picture"><span aria-hidden="true">←</span></button>
+      <div class="lightbox-stage"><img alt="" /></div>
+      <button class="lightbox-next" type="button" aria-label="Next picture"><span aria-hidden="true">→</span></button>
       <p class="lightbox-caption"></p>
-    </div>
+      <p class="lightbox-status sr-only" aria-live="polite"></p>
+    </dialog>
     <script src="${esc(a('assets/site.js'))}" defer></script>
   </body>
 </html>
@@ -528,7 +543,7 @@ function renderAbout() {
     depth,
     current: '/about',
     main: () => `    <section class="about">
-      <img src="${esc(asset(about.image, depth))}" alt="" />
+      <img src="${esc(asset(about.image, depth))}" alt="${esc(about.imageAlt || '')}" />
       <div>
         <div class="prose prose--large">
 ${about.body.map((b) => `          <p>${b}</p>`).join('\n')}

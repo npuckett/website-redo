@@ -1,4 +1,4 @@
-/* Thumbnail playback, side lists, click-to-play films and image zoom.
+/* Thumbnail playback, side lists, click-to-play films and enlarged pictures.
  * No dependencies. */
 (function () {
   'use strict';
@@ -131,46 +131,96 @@
   });
 
   /* --------------------------------------------------------------- zoom */
+  // A <dialog>, so the browser keeps the keyboard inside it, closes it on
+  // Escape and stops the page behind from being used.
   var box = document.getElementById('lightbox');
-  if (!box) return;
-  var img = box.querySelector('img');
-  var cap = box.querySelector('.lightbox-caption');
-  var zoomable = Array.prototype.slice.call(document.querySelectorAll('img.zoomable'));
+  if (!box || !box.showModal) return;
+  var part = function (name) {
+    return box.querySelector('.lightbox-' + name);
+  };
+  var stage = part('stage');
+  var img = stage.querySelector('img');
+  var size = part('size');
+  var openers = Array.prototype.slice.call(document.querySelectorAll('.zoom'));
   var items = [];
   var at = -1;
+  var opener = null;
+
+  // Full size is the file's own size, and at least twice the fitted one, so
+  // the labels on wide drawings can be read on a phone.
+  function fullWidth() {
+    return Math.max(img.naturalWidth, stage.clientWidth * 2);
+  }
+
+  function setFull(on, x, y) {
+    box.classList.toggle('is-full', on);
+    img.style.width = on ? fullWidth() + 'px' : '';
+    size.textContent = on ? 'Fit to screen' : 'Full size';
+    if (on) {
+      stage.tabIndex = 0;
+      stage.scrollLeft = img.offsetWidth * (x === undefined ? 0.5 : x) - stage.clientWidth / 2;
+      stage.scrollTop = img.offsetHeight * (y === undefined ? 0.5 : y) - stage.clientHeight / 2;
+    } else {
+      stage.removeAttribute('tabindex');
+    }
+  }
 
   function show(i) {
     at = (i + items.length) % items.length;
-    var el = items[at];
-    var fc = el.closest('figure').querySelector('figcaption');
+    var el = items[at].querySelector('img');
+    var fc = items[at].closest('figure').querySelector('figcaption');
+    setFull(false);
     img.src = el.dataset.zoom || el.currentSrc || el.src;
     img.alt = el.alt || '';
-    cap.textContent = fc ? fc.textContent : '';
-    box.hidden = false;
-    document.body.style.overflow = 'hidden';
+    part('caption').textContent = fc ? fc.textContent : '';
+    part('count').textContent = items.length > 1 ? at + 1 + ' / ' + items.length : '';
+    part('status').textContent = 'Picture ' + (at + 1) + ' of ' + items.length + (el.alt ? ': ' + el.alt : '');
+    part('prev').hidden = part('next').hidden = items.length < 2;
   }
 
-  function close() {
-    box.hidden = true;
-    img.removeAttribute('src');
-    document.body.style.overflow = '';
-  }
-
-  zoomable.forEach(function (el) {
+  openers.forEach(function (el) {
     el.addEventListener('click', function () {
       // Step through what the filter shows.
-      items = zoomable.filter(function (z) {
-        return !z.closest('[hidden]');
+      items = openers.filter(function (o) {
+        return !o.closest('[hidden]');
       });
+      opener = el;
+      document.documentElement.style.overflow = 'hidden';
+      box.showModal();
       show(items.indexOf(el));
+      part('close').focus();
     });
   });
 
-  box.addEventListener('click', close);
-  document.addEventListener('keydown', function (e) {
-    if (box.hidden) return;
-    if (e.key === 'Escape') close();
-    else if (e.key === 'ArrowRight') show(at + 1);
+  box.addEventListener('close', function () {
+    img.removeAttribute('src');
+    document.documentElement.style.overflow = '';
+    if (opener) opener.focus();
+  });
+  part('close').addEventListener('click', function () {
+    box.close();
+  });
+  part('prev').addEventListener('click', function () {
+    show(at - 1);
+  });
+  part('next').addEventListener('click', function () {
+    show(at + 1);
+  });
+  size.addEventListener('click', function () {
+    setFull(!box.classList.contains('is-full'));
+  });
+  img.addEventListener('click', function (e) {
+    var r = img.getBoundingClientRect();
+    setFull(!box.classList.contains('is-full'), (e.clientX - r.left) / r.width, (e.clientY - r.top) / r.height);
+  });
+  // Anywhere else on the background closes it.
+  box.addEventListener('click', function (e) {
+    if (e.target === box || e.target === stage) box.close();
+  });
+  box.addEventListener('keydown', function (e) {
+    // At full size the arrow keys move around the picture instead.
+    if (document.activeElement === stage || items.length < 2) return;
+    if (e.key === 'ArrowRight') show(at + 1);
     else if (e.key === 'ArrowLeft') show(at - 1);
   });
 })();
