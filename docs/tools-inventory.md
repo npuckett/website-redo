@@ -91,7 +91,7 @@ UR Robot Bridge is not marked key because its README says it has not driven a re
 | Fritzing Pressure Sensor Part Maker | Generates Fritzing parts for handmade Velostat sensors | Python | 2026 | [fritzing-pressureSensor-part-maker](https://github.com/npuckett/fritzing-pressureSensor-part-maker) | None | Yes |
 | Deadlines | Desktop widget for upcoming deadlines | Swift, macOS | 2026 | [deadline-board](https://github.com/npuckett/deadline-board) | [Download](https://github.com/npuckett/deadline-board/releases/latest) | Yes |
 | OPEN Show archive | Archive of the Digital Futures OPEN Show and the tools that run it | JavaScript, Astro | 2026 | [openShow](https://github.com/DigitalFuturesOCADU/openShow) | [Site](https://digitalfuturesocadu.github.io/openShow/) | No, an institutional archive |
-| Thesis Archive | Browsable archive of Digital Futures graduate theses | JavaScript | 2026 | [thesisArchive](https://github.com/DigitalFuturesOCADU/thesisArchive) | [Site](https://digitalfuturesocadu.github.io/thesisArchive/) | No, an institutional archive |
+| Thesis Archive | Browsable archive of Digital Futures graduate theses | TypeScript | 2026 | [thesisArchive](https://github.com/DigitalFuturesOCADU/thesisArchive) | [Site](https://digitalfuturesocadu.github.io/thesisArchive/) | No, an institutional archive |
 
 ## Drop Ceiling repos
 
