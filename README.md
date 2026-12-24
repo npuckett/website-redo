@@ -66,6 +66,8 @@ plus `/`, `/about`, and `/drawings`. `/tools` and
   height automatically from their `aspect`; the first row is the page's lead.
   Item types are `image`, `video` (self-hosted) and `vimeo` (`id`, `title`,
   `poster`; the player loads only on click).
+- `alt` (on a media item or drawing) — one plain sentence on what the picture or
+  film shows, for visitors who can't see it. Without it the caption is used.
 
 **Projects.** `work.json` is the ordered list of slugs on the home page.
 Prev/next links follow that order.
