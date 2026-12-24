@@ -54,18 +54,46 @@
       {
         "type": "image",
         "aspect": "12/7",
-        "src": "assets/img/0wWj1BGtXLwboMMgqTEVYa-960x560.webp",
-        "zoom": "assets/img/0wWj1BGtXLwboMMgqTEVYa-1200x700.webp",
-        "w": "960",
-        "h": "560"
+        "src": "assets/img/baEKBtdehcmcmRqCc0oj5w-1200x700.webp",
+        "zoom": "assets/img/baEKBtdehcmcmRqCc0oj5w-1200x700.webp",
+        "w": "1200",
+        "h": "700"
+      }
+    ],
+    [
+      {
+        "type": "vimeo",
+        "aspect": "960/538",
+        "id": "24623951",
+        "title": "CyberGarden robot development",
+        "poster": "assets/img/cybergarden-robodev-1280x720.webp",
+        "caption": "Building and testing the robotic model"
       },
       {
         "type": "image",
         "aspect": "12/7",
-        "src": "assets/img/baEKBtdehcmcmRqCc0oj5w-960x560.webp",
-        "zoom": "assets/img/baEKBtdehcmcmRqCc0oj5w-1200x700.webp",
+        "src": "assets/img/0wWj1BGtXLwboMMgqTEVYa-960x560.webp",
+        "zoom": "assets/img/0wWj1BGtXLwboMMgqTEVYa-1200x700.webp",
         "w": "960",
         "h": "560"
+      }
+    ],
+    [
+      {
+        "type": "vimeo",
+        "aspect": "640/480",
+        "id": "20645108",
+        "title": "CyberGarden robot, Maya control",
+        "poster": "assets/img/cybergarden-maya-control-1280x960.webp",
+        "caption": "Robot arm controlled in real time from Maya"
+      },
+      {
+        "type": "vimeo",
+        "aspect": "640/472",
+        "id": "20568279",
+        "title": "CyberGarden robot arm, calibration test",
+        "poster": "assets/img/cybergarden-calibration-1280x938.webp",
+        "caption": "First calibration test of the garden arm"
       }
     ],
     [
