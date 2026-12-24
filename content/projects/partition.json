@@ -27,22 +27,22 @@
     [
       {
         "type": "image",
+        "aspect": "1044/768",
+        "src": "assets/img/a2br4tBKuW5cMoSGgeR6vj-1044x768.webp",
+        "zoom": "assets/img/a2br4tBKuW5cMoSGgeR6vj-1044x768.webp",
+        "w": "1044",
+        "h": "768"
+      }
+    ],
+    [
+      {
+        "type": "image",
         "aspect": "312/241",
         "src": "assets/img/4pEyUu3enc1bsgwMBkdbG9-936x723.webp",
         "zoom": "assets/img/4pEyUu3enc1bsgwMBkdbG9-993x768.webp",
         "w": "936",
         "h": "723"
       },
-      {
-        "type": "image",
-        "aspect": "328/241",
-        "src": "assets/img/a2br4tBKuW5cMoSGgeR6vj-984x723.webp",
-        "zoom": "assets/img/a2br4tBKuW5cMoSGgeR6vj-1044x768.webp",
-        "w": "984",
-        "h": "723"
-      }
-    ],
-    [
       {
         "type": "image",
         "aspect": "1004/585",

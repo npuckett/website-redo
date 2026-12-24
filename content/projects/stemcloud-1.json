@@ -47,6 +47,16 @@
       {
         "type": "image",
         "aspect": "4/3",
+        "src": "assets/img/bQdU4LCh0dygkQNESKgshg-1920x1440.webp",
+        "zoom": "assets/img/bQdU4LCh0dygkQNESKgshg-2880x2160.webp",
+        "w": "1920",
+        "h": "1440"
+      }
+    ],
+    [
+      {
+        "type": "image",
+        "aspect": "4/3",
         "src": "assets/img/bJjCnjyMGeRcAOjIn2nbgD-960x720.webp",
         "srcset": "assets/img/bJjCnjyMGeRcAOjIn2nbgD-960x720.webp 1x, assets/img/bJjCnjyMGeRcAOjIn2nbgD-1440x1080.webp 1.5x",
         "zoom": "assets/img/bJjCnjyMGeRcAOjIn2nbgD-1632x1224.webp",
@@ -59,17 +69,6 @@
         "src": "assets/img/2Aozf3wL0J1eUF0GvfngLt-960x720.webp",
         "srcset": "assets/img/2Aozf3wL0J1eUF0GvfngLt-960x720.webp 1x, assets/img/2Aozf3wL0J1eUF0GvfngLt-1920x1440.webp 2x",
         "zoom": "assets/img/2Aozf3wL0J1eUF0GvfngLt-2880x2160.webp",
-        "w": "960",
-        "h": "720"
-      }
-    ],
-    [
-      {
-        "type": "image",
-        "aspect": "4/3",
-        "src": "assets/img/bQdU4LCh0dygkQNESKgshg-960x720.webp",
-        "srcset": "assets/img/bQdU4LCh0dygkQNESKgshg-960x720.webp 1x, assets/img/bQdU4LCh0dygkQNESKgshg-1920x1440.webp 2x",
-        "zoom": "assets/img/bQdU4LCh0dygkQNESKgshg-2880x2160.webp",
         "w": "960",
         "h": "720"
       },
