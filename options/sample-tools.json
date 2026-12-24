@@ -1,0 +1,32 @@
+{
+  "_note": "SAMPLE DATA for the /options/ previews only. Fills in type, repo, link and key where content/tools.json does not have them yet; real values always win. Every URL here is a placeholder pointing at the GitHub profile, not a real repository link.",
+  "types": ["Light and display", "Tracking and sensing", "Motion and fabrication", "Libraries and learning", "Design and simulation"],
+  "entries": {
+    "PrimusCentral": { "type": "Light and display", "repo": "https://github.com/npuckett", "key": true },
+    "PrimusNode": { "type": "Light and display", "repo": "https://github.com/npuckett" },
+    "DropCeiling Lighting Control": { "type": "Light and display", "repo": "https://github.com/npuckett", "key": true },
+    "DropCeiling Controller": { "type": "Light and display", "repo": "https://github.com/npuckett" },
+    "Pixel Mapper": { "type": "Light and display" },
+    "DMX Plan": { "type": "Light and display" },
+    "FlipDot Controller": { "type": "Light and display", "repo": "https://github.com/npuckett" },
+    "LED Animation System": { "type": "Light and display" },
+    "Multi-Camera Homography System": { "type": "Tracking and sensing", "repo": "https://github.com/npuckett", "key": true },
+    "Multi-Person LIDAR": { "type": "Tracking and sensing", "repo": "https://github.com/npuckett", "key": true },
+    "Kinect Research Framework": { "type": "Tracking and sensing" },
+    "RFID Studio": { "type": "Tracking and sensing" },
+    "Algae Health Control": { "type": "Tracking and sensing" },
+    "Breath to Light": { "type": "Tracking and sensing" },
+    "Fab Nodes": { "type": "Motion and fabrication", "key": true },
+    "LIDAR to multiServo": { "type": "Motion and fabrication" },
+    "BlackBox Curing Controller": { "type": "Motion and fabrication" },
+    "Multi-Robot Control": { "type": "Motion and fabrication" },
+    "Auxetic Controller": { "type": "Motion and fabrication" },
+    "P5-Phone": { "type": "Libraries and learning", "repo": "https://github.com/npuckett", "link": "https://github.com/npuckett", "key": true },
+    "P5-UWB": { "type": "Libraries and learning", "repo": "https://github.com/npuckett" },
+    "The Arduino Library": { "type": "Libraries and learning", "repo": "https://github.com/npuckett", "link": "https://github.com/npuckett" },
+    "Preposition Programming": { "type": "Libraries and learning", "link": "https://github.com/npuckett" },
+    "Algae Flow Simulator": { "type": "Design and simulation" },
+    "MayaComponents": { "type": "Design and simulation" },
+    "FlightControl": { "type": "Design and simulation" }
+  }
+}

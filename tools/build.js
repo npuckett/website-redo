@@ -501,6 +501,15 @@ function main() {
   if (fs.existsSync(cname)) fs.copyFileSync(cname, path.join(DIST, 'CNAME'));
 
   console.log(`built ${projects.size + 4} pages -> dist/`);
+
+  // Layout previews at /options/. Local only: CI builds without the flag.
+  // To remove them, delete options/, this block and the flag in package.json.
+  if (process.argv.includes('--options')) {
+    require('../options/build.js')({
+      site, work, tools, drawings, projects, drawingsFor,
+      esc, asset, link, srcset, attr, slugify, page, card, tile, write, copyDir,
+    });
+  }
 }
 
 main();
