@@ -83,6 +83,14 @@
   "media": [
     [
       {
+        "type": "video",
+        "aspect": "1280/720",
+        "src": "assets/video/1VK5shsqMtLbhmw6BEwP1N.mp4",
+        "poster": "assets/img/polymer-pattern-response-1280x720.webp"
+      }
+    ],
+    [
+      {
         "type": "image",
         "aspect": "823/617",
         "src": "assets/img/3bVy1XwS9sNdzYgBG4Y5s6-823x617.webp",
@@ -92,10 +100,47 @@
         "h": "617"
       },
       {
+        "type": "vimeo",
+        "aspect": "1440/900",
+        "id": "201077331",
+        "title": "Magic Materials Exhibition",
+        "poster": "assets/img/polymer-magic-materials-1280x800.webp",
+        "caption": "<em>Magic Materials</em> exhibition, The Science Gallery, Dublin"
+      }
+    ],
+    [
+      {
+        "type": "vimeo",
+        "aspect": "1280/720",
+        "id": "27825310",
+        "title": "Shape Memory Polymer surface test",
+        "poster": "assets/img/polymer-surface-test-1280x720.webp",
+        "caption": "Surface test. Laser-cut tabs close as the temperature rises."
+      },
+      {
+        "type": "vimeo",
+        "aspect": "1280/720",
+        "id": "27921902",
+        "title": "Active Pattern, test 2",
+        "poster": "assets/img/polymer-active-pattern-2-1280x720.webp",
+        "caption": "Active Pattern, test 2"
+      }
+    ],
+    [
+      {
+        "type": "vimeo",
+        "aspect": "640/480",
+        "id": "22662235",
+        "title": "Shape memory polymer, initial tests",
+        "poster": "assets/img/polymer-initial-tests-1280x952.webp",
+        "caption": "First tests with heat-responsive polymer"
+      },
+      {
         "type": "video",
         "aspect": "1280/720",
-        "src": "assets/video/1VK5shsqMtLbhmw6BEwP1N.mp4",
-        "poster": "assets/img/eSrPm6ExmSEbENHQ00mhDT-1096x617.webp"
+        "src": "assets/video/0NlTMMk6PAOcl5DotZvtUU.mp4",
+        "poster": "assets/img/jy6tqwkejltbX9LImiMWTj-1088x612.webp",
+        "caption": "Beyond Mechanics workshop, Smart Geometry 2012"
       }
     ],
     [
@@ -109,10 +154,12 @@
         "h": "613"
       },
       {
-        "type": "video",
-        "aspect": "1280/720",
-        "src": "assets/video/0NlTMMk6PAOcl5DotZvtUU.mp4",
-        "poster": "assets/img/jy6tqwkejltbX9LImiMWTj-1088x612.webp"
+        "type": "vimeo",
+        "aspect": "640/472",
+        "id": "24325735",
+        "title": "Shape Memory Polymer Former",
+        "poster": "assets/img/polymer-former-1280x938.webp",
+        "caption": "Shape memory polymer former"
       }
     ]
   ]
