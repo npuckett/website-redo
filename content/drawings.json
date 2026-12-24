@@ -3,6 +3,39 @@
   "generalLabel": "Studio",
   "items": [
     {
+      "project": "drop-ceiling-v1",
+      "type": "image",
+      "aspect": "800/600",
+      "src": "assets/img/dc-tracking-zones-800x600.webp",
+      "srcset": "assets/img/dc-tracking-zones-800x600.webp 1x, assets/img/dc-tracking-zones-1600x1200.webp 2x",
+      "zoom": "assets/img/dc-tracking-zones-2400x1800.webp",
+      "w": "800",
+      "h": "600",
+      "caption": "Tracking zones on the sidewalk. People in the active zone engage the light directly, while the passive zone reads the flow of passersby."
+    },
+    {
+      "project": "drop-ceiling-v1",
+      "type": "image",
+      "aspect": "800/600",
+      "src": "assets/img/dc-point-light-800x600.webp",
+      "srcset": "assets/img/dc-point-light-800x600.webp 1x, assets/img/dc-point-light-1600x1200.webp 2x",
+      "zoom": "assets/img/dc-point-light-2400x1800.webp",
+      "w": "800",
+      "h": "600",
+      "caption": "The virtual point light and its bounds. Each panel is sampled by its distance from the light."
+    },
+    {
+      "project": "dropceiling-lighting-control",
+      "type": "image",
+      "aspect": "800/777",
+      "src": "assets/img/dc-system-diagram-800x777.webp",
+      "srcset": "assets/img/dc-system-diagram-800x777.webp 1x, assets/img/dc-system-diagram-954x926.webp 2x",
+      "zoom": "assets/img/dc-system-diagram-954x926.webp",
+      "w": "800",
+      "h": "777",
+      "caption": "Control system diagram, from camera tracking to Art-Net output."
+    },
+    {
       "project": "pulse1",
       "type": "image",
       "aspect": "314/405",
