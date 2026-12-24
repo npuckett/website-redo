@@ -37,6 +37,22 @@
   "media": [
     [
       {
+        "type": "video",
+        "aspect": "1280/720",
+        "src": "assets/video/cohd5dbIeaMbmpCxFuSLh5.mp4",
+        "poster": "assets/img/urban-algae-folly-underneath-1280x720.webp"
+      }
+    ],
+    [
+      {
+        "type": "image",
+        "aspect": "961/559",
+        "src": "assets/img/1gr8KieyIHtd4TqYEipNXX-961x559.webp",
+        "zoom": "assets/img/1gr8KieyIHtd4TqYEipNXX-1200x699.webp",
+        "w": "961",
+        "h": "559"
+      },
+      {
         "type": "image",
         "aspect": "959/559",
         "src": "assets/img/aumVAQ2gMEWb55DhMQLRSD-959x559.webp",
@@ -46,27 +62,11 @@
       },
       {
         "type": "image",
-        "aspect": "961/559",
-        "src": "assets/img/1gr8KieyIHtd4TqYEipNXX-961x559.webp",
-        "zoom": "assets/img/1gr8KieyIHtd4TqYEipNXX-1200x699.webp",
-        "w": "961",
-        "h": "559"
-      }
-    ],
-    [
-      {
-        "type": "image",
         "aspect": "943/550",
         "src": "assets/img/kwMaCksFp5RcYFYo4KI7yp-943x550.webp",
         "zoom": "assets/img/kwMaCksFp5RcYFYo4KI7yp-1200x700.webp",
         "w": "943",
         "h": "550"
-      },
-      {
-        "type": "video",
-        "aspect": "1280/720",
-        "src": "assets/video/cohd5dbIeaMbmpCxFuSLh5.mp4",
-        "poster": "assets/img/5j7TLhrVeNJdbJ6P2xTCvA-976x549.webp"
       }
     ]
   ]
