@@ -6,9 +6,8 @@
   "year": "2015",
   "with": null,
   "thumb": {
-    "type": "image",
-    "src": "assets/img/jnryzAEkHmwd8rYFRCov9V-640x320.webp",
-    "srcset": "assets/img/jnryzAEkHmwd8rYFRCov9V-1204x602.webp 2x"
+    "type": "video",
+    "src": "assets/video/pulse-v1-thumb.mp4"
   },
   "credits": [
     {
