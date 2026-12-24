@@ -45,6 +45,16 @@
     [
       {
         "type": "image",
+        "aspect": "1916/1280",
+        "src": "assets/img/7D5xvSYOi5lcwVyxtkCtPp-1916x1280.webp",
+        "zoom": "assets/img/7D5xvSYOi5lcwVyxtkCtPp-2000x1336.webp",
+        "w": "1916",
+        "h": "1280"
+      }
+    ],
+    [
+      {
+        "type": "image",
         "aspect": "891/578",
         "src": "assets/img/b3iC7ZjksSreF76h2QOSRY-891x578.webp",
         "zoom": "assets/img/b3iC7ZjksSreF76h2QOSRY-1200x779.webp",
@@ -61,21 +71,11 @@
     [
       {
         "type": "image",
-        "aspect": "959/640",
-        "src": "assets/img/7D5xvSYOi5lcwVyxtkCtPp-959x640.webp",
-        "srcset": "assets/img/7D5xvSYOi5lcwVyxtkCtPp-959x640.webp 1x, assets/img/7D5xvSYOi5lcwVyxtkCtPp-1916x1280.webp 2x",
-        "zoom": "assets/img/7D5xvSYOi5lcwVyxtkCtPp-2000x1336.webp",
-        "w": "959",
-        "h": "640"
-      },
-      {
-        "type": "image",
-        "aspect": "961/641",
-        "src": "assets/img/1GLrU3pN4W1c5oYaOKTiiy-961x641.webp",
-        "srcset": "assets/img/1GLrU3pN4W1c5oYaOKTiiy-961x641.webp 1x, assets/img/1GLrU3pN4W1c5oYaOKTiiy-1921x1282.webp 2x",
+        "aspect": "1921/1282",
+        "src": "assets/img/1GLrU3pN4W1c5oYaOKTiiy-1921x1282.webp",
         "zoom": "assets/img/1GLrU3pN4W1c5oYaOKTiiy-2001x1335.webp",
-        "w": "961",
-        "h": "641"
+        "w": "1921",
+        "h": "1282"
       }
     ]
   ]
