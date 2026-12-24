@@ -53,9 +53,29 @@
       {
         "type": "image",
         "aspect": "4/3",
-        "src": "assets/img/bt6CrwXLlFgbB7rBABpqR9-960x720.webp",
-        "srcset": "assets/img/bt6CrwXLlFgbB7rBABpqR9-960x720.webp 1x, assets/img/bt6CrwXLlFgbB7rBABpqR9-1920x1440.webp 2x",
-        "zoom": "assets/img/bt6CrwXLlFgbB7rBABpqR9-2880x2160.webp",
+        "src": "assets/img/airbubble-dusk-960x720.webp",
+        "srcset": "assets/img/airbubble-dusk-960x720.webp 1x, assets/img/airbubble-dusk-1920x1440.webp 2x",
+        "zoom": "assets/img/airbubble-dusk-2880x2160.webp",
+        "w": "960",
+        "h": "720"
+      },
+      {
+        "type": "image",
+        "aspect": "4/3",
+        "src": "assets/img/airbubble-skin-960x720.webp",
+        "srcset": "assets/img/airbubble-skin-960x720.webp 1x, assets/img/airbubble-skin-1920x1440.webp 2x",
+        "zoom": "assets/img/airbubble-skin-2880x2160.webp",
+        "w": "960",
+        "h": "720"
+      }
+    ],
+    [
+      {
+        "type": "image",
+        "aspect": "4/3",
+        "src": "assets/img/airbubble-inside-960x720.webp",
+        "srcset": "assets/img/airbubble-inside-960x720.webp 1x, assets/img/airbubble-inside-1920x1440.webp 2x",
+        "zoom": "assets/img/airbubble-inside-2880x2160.webp",
         "w": "960",
         "h": "720"
       },
@@ -71,10 +91,50 @@
     ],
     [
       {
+        "type": "image",
+        "aspect": "4/3",
+        "src": "assets/img/bt6CrwXLlFgbB7rBABpqR9-960x720.webp",
+        "srcset": "assets/img/bt6CrwXLlFgbB7rBABpqR9-960x720.webp 1x, assets/img/bt6CrwXLlFgbB7rBABpqR9-1920x1440.webp 2x",
+        "zoom": "assets/img/bt6CrwXLlFgbB7rBABpqR9-2880x2160.webp",
+        "w": "960",
+        "h": "720"
+      },
+      {
+        "type": "image",
+        "aspect": "4/3",
+        "src": "assets/img/airbubble-sensor-960x720.webp",
+        "srcset": "assets/img/airbubble-sensor-960x720.webp 1x, assets/img/airbubble-sensor-1920x1440.webp 2x",
+        "zoom": "assets/img/airbubble-sensor-2880x2160.webp",
+        "w": "960",
+        "h": "720"
+      }
+    ],
+    [
+      {
         "type": "video",
         "aspect": "1920/1080",
         "src": "assets/video/4VOZBH3JQdNgqQPClHpKil.mp4",
         "poster": "assets/img/6wf18UBKLcYg15jj8p2npR-1920x1080.webp"
+      }
+    ],
+    [
+      {
+        "type": "image",
+        "aspect": "4/3",
+        "src": "assets/img/airbubble-interface-960x720.webp",
+        "srcset": "assets/img/airbubble-interface-960x720.webp 1x, assets/img/airbubble-interface-1920x1440.webp 2x",
+        "zoom": "assets/img/airbubble-interface-2880x2160.webp",
+        "w": "960",
+        "h": "720"
+      },
+      {
+        "type": "image",
+        "aspect": "4/3",
+        "src": "assets/img/airbubble-bench-960x720.webp",
+        "srcset": "assets/img/airbubble-bench-960x720.webp 1x, assets/img/airbubble-bench-1920x1440.webp 2x",
+        "zoom": "assets/img/airbubble-bench-2880x2160.webp",
+        "w": "960",
+        "h": "720"
       }
     ]
   ]
