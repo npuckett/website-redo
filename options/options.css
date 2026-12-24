@@ -583,7 +583,7 @@
 /* --------------------------------------------------- Tools C: directory */
 
 .strip {
-  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
   padding-top: clamp(12px, 2vw, 28px);
 }
 
@@ -609,45 +609,45 @@
   letter-spacing: -0.015em;
 }
 
-.directory details {
+.entry {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 0 16px;
   padding-block: 7px;
   border-top: 1px solid var(--line);
 }
 
-.directory summary {
-  display: flex;
-  justify-content: space-between;
-  align-items: baseline;
-  gap: 12px;
+.entry .t-links {
+  flex-wrap: nowrap;
+  line-height: 24px;
+}
+
+.entry summary {
   list-style: none;
   cursor: pointer;
 }
 
-.directory summary::-webkit-details-marker {
+.entry summary::-webkit-details-marker {
   display: none;
 }
 
-.directory summary:hover {
+.entry summary:hover {
   text-decoration: underline;
   text-underline-offset: 4px;
 }
 
-.directory .is-key summary {
+.entry.is-key summary {
   font-weight: 500;
 }
 
-.directory details > p:not(.t-links) {
+.entry details > p {
   font-size: 15px;
   line-height: 1.4;
   color: #333;
 }
 
-.directory .t-stack {
+.entry .t-stack {
   display: block;
-}
-
-.directory .t-links {
-  padding-bottom: 6px;
 }
 
 /* ------------------------------------------------------------ responsive */

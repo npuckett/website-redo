@@ -1,32 +1,492 @@
 {
-  "_note": "SAMPLE DATA for the /options/ previews only. Fills in type, repo, link and key where content/tools.json does not have them yet; real values always win. Every URL here is a placeholder pointing at the GitHub profile, not a real repository link.",
-  "types": ["Light and display", "Tracking and sensing", "Motion and fabrication", "Libraries and learning", "Design and simulation"],
-  "entries": {
-    "PrimusCentral": { "type": "Light and display", "repo": "https://github.com/npuckett", "key": true },
-    "PrimusNode": { "type": "Light and display", "repo": "https://github.com/npuckett" },
-    "DropCeiling Lighting Control": { "type": "Light and display", "repo": "https://github.com/npuckett", "key": true },
-    "DropCeiling Controller": { "type": "Light and display", "repo": "https://github.com/npuckett" },
-    "Pixel Mapper": { "type": "Light and display" },
-    "DMX Plan": { "type": "Light and display" },
-    "FlipDot Controller": { "type": "Light and display", "repo": "https://github.com/npuckett" },
-    "LED Animation System": { "type": "Light and display" },
-    "Multi-Camera Homography System": { "type": "Tracking and sensing", "repo": "https://github.com/npuckett", "key": true },
-    "Multi-Person LIDAR": { "type": "Tracking and sensing", "repo": "https://github.com/npuckett", "key": true },
-    "Kinect Research Framework": { "type": "Tracking and sensing" },
-    "RFID Studio": { "type": "Tracking and sensing" },
-    "Algae Health Control": { "type": "Tracking and sensing" },
-    "Breath to Light": { "type": "Tracking and sensing" },
-    "Fab Nodes": { "type": "Motion and fabrication", "key": true },
-    "LIDAR to multiServo": { "type": "Motion and fabrication" },
-    "BlackBox Curing Controller": { "type": "Motion and fabrication" },
-    "Multi-Robot Control": { "type": "Motion and fabrication" },
-    "Auxetic Controller": { "type": "Motion and fabrication" },
-    "P5-Phone": { "type": "Libraries and learning", "repo": "https://github.com/npuckett", "link": "https://github.com/npuckett", "key": true },
-    "P5-UWB": { "type": "Libraries and learning", "repo": "https://github.com/npuckett" },
-    "The Arduino Library": { "type": "Libraries and learning", "repo": "https://github.com/npuckett", "link": "https://github.com/npuckett" },
-    "Preposition Programming": { "type": "Libraries and learning", "link": "https://github.com/npuckett" },
-    "Algae Flow Simulator": { "type": "Design and simulation" },
-    "MayaComponents": { "type": "Design and simulation" },
-    "FlightControl": { "type": "Design and simulation" }
-  }
+  "_note": "Snapshot for the /options/ previews only: content/tools.json merged with the claude/tools-links-a2c157 branch, plus the types that branch suggested for the DropCeiling tools. Ignored as soon as content/tools.json has a type on any entry.",
+  "types": [
+    "Lighting & Show Control",
+    "Tracking & Sensing",
+    "Phone & Browser Libraries",
+    "Arduino Libraries",
+    "Robotics & Actuation",
+    "Fabrication",
+    "Modelling & Simulation",
+    "Teaching & Workflow"
+  ],
+  "index": [
+    {
+      "name": "PrimusCentral",
+      "kind": "software",
+      "type": "Lighting & Show Control",
+      "key": true,
+      "stack": "Python / HTML / ArtNet",
+      "year": "2026–",
+      "description": "Lighting effects controls for multi-devices over Wi-Fi",
+      "repo": "https://github.com/socialbodylab/PrimusV3",
+      "link": "https://github.com/socialbodylab/PrimusV3/releases/latest"
+    },
+    {
+      "name": "RadiusCentral",
+      "kind": "software",
+      "type": "Lighting & Show Control",
+      "stack": "Python / HTML / Arduino",
+      "year": "2026",
+      "description": "Sound playback and cue control for wearable audio devices over Wi-Fi",
+      "repo": "https://github.com/socialbodylab/PrimusV3",
+      "link": "https://github.com/socialbodylab/PrimusV3/releases/latest"
+    },
+    {
+      "name": "UR Robot Bridge",
+      "kind": "software",
+      "type": "Robotics & Actuation",
+      "stack": "Python / OSC / WebSocket",
+      "year": "2026",
+      "description": "Desktop app that lets creative coding tools drive a Universal Robots arm",
+      "repo": "https://github.com/DigitalFuturesOCADU/ur-robot-bridge",
+      "link": "https://digitalfuturesocadu.github.io/ur-robot-bridge/"
+    },
+    {
+      "name": "Three-Phone",
+      "kind": "software",
+      "type": "Phone & Browser Libraries",
+      "stack": "JavaScript / three.js",
+      "year": "2026",
+      "description": "Phone sensors, camera, and touch as inputs to three.js scenes",
+      "repo": "https://github.com/npuckett/three-phone",
+      "link": "https://npuckett.github.io/three-phone/examples/homepage/"
+    },
+    {
+      "name": "P5PhoneBLE",
+      "kind": "software",
+      "type": "Phone & Browser Libraries",
+      "stack": "Arduino / C++",
+      "year": "2026",
+      "description": "Arduino companion to P5-Phone that exchanges typed values with a phone over Bluetooth",
+      "repo": "https://github.com/npuckett/P5PhoneBLE"
+    },
+    {
+      "name": "Spatial Context Modeller",
+      "kind": "software",
+      "type": "Modelling & Simulation",
+      "key": true,
+      "stack": "JavaScript / React / three.js",
+      "year": "2026",
+      "description": "Browser-based 3D editor that describes a physical space, its sensors, and its actuators to AI agents",
+      "repo": "https://github.com/npuckett/spatial-context-modeller",
+      "link": "https://npuckett.github.io/spatial-context-modeller/"
+    },
+    {
+      "name": "vmap",
+      "kind": "software",
+      "type": "Modelling & Simulation",
+      "stack": "Python / OpenStreetMap",
+      "year": "2026",
+      "description": "Turns an OpenStreetMap area into a flat, editorial vector map using a style ruleset",
+      "repo": "https://github.com/npuckett/mapConverter"
+    },
+    {
+      "name": "Canvas Design Agent",
+      "kind": "software",
+      "type": "Teaching & Workflow",
+      "stack": "Python / HTML",
+      "year": "2026",
+      "description": "Visual editor and agent skill for designing Canvas LMS courses as plain files",
+      "repo": "https://github.com/npuckett/canvas-design-agent",
+      "link": "https://npuckett.github.io/canvas-design-agent/docs/"
+    },
+    {
+      "name": "P5 Web Editor Sync",
+      "kind": "software",
+      "type": "Teaching & Workflow",
+      "stack": "JavaScript / Node",
+      "year": "2026",
+      "description": "Command-line tool to batch publish local P5.js projects to the P5 Web Editor",
+      "repo": "https://github.com/npuckett/p5-webeditor-sync"
+    },
+    {
+      "name": "Fritzing Pressure Sensor Part Maker",
+      "kind": "software",
+      "type": "Teaching & Workflow",
+      "stack": "Python",
+      "year": "2026",
+      "description": "Generates Fritzing parts matching the shape and size of handmade Velostat pressure sensors",
+      "repo": "https://github.com/npuckett/fritzing-pressureSensor-part-maker"
+    },
+    {
+      "name": "Deadlines",
+      "kind": "software",
+      "type": "Teaching & Workflow",
+      "stack": "Swift",
+      "year": "2026",
+      "description": "macOS desktop widget that ranks project and submission deadlines",
+      "repo": "https://github.com/npuckett/deadline-board",
+      "link": "https://github.com/npuckett/deadline-board/releases/latest"
+    },
+    {
+      "name": "Multi-Camera Homography System",
+      "kind": "software",
+      "type": "Tracking & Sensing",
+      "stack": "Python / OpenCV / CUDA",
+      "year": "2026",
+      "description": "Real-time 3D human tracking from standard security feeds",
+      "page": "dropceiling-lighting-control",
+      "usedIn": [
+        "drop-ceiling-v1"
+      ]
+    },
+    {
+      "name": "DropCeiling Lighting Control",
+      "kind": "software",
+      "stack": "Python / SQL",
+      "year": "2026–",
+      "description": "Interactive control of standard LED lights via multi-level evolution",
+      "page": "dropceiling-lighting-control",
+      "usedIn": [
+        "drop-ceiling-v1"
+      ],
+      "repo": "https://github.com/npuckett/Drop-Ceiling",
+      "type": "Lighting & Show Control",
+      "key": true,
+      "link": "https://thedropceiling.com"
+    },
+    {
+      "name": "P5-Phone",
+      "kind": "software",
+      "type": "Phone & Browser Libraries",
+      "key": true,
+      "stack": "JavaScript",
+      "year": "2025–",
+      "description": "P5.js library to enable sensor-based interactions on smartphones",
+      "repo": "https://github.com/npuckett/p5-phone",
+      "link": "https://npuckett.github.io/p5-phone/examples/homepage/"
+    },
+    {
+      "name": "The Arduino Library",
+      "kind": "software",
+      "type": "Teaching & Workflow",
+      "key": true,
+      "stack": "JavaScript / HTML",
+      "year": "2025",
+      "description": "Explorable interface of all current Arduino libraries based on physical library methods",
+      "repo": "https://github.com/npuckett/arduino-libBrowser",
+      "link": "https://thearduinolibrary.com/"
+    },
+    {
+      "name": "P5-UWB",
+      "kind": "software",
+      "type": "Tracking & Sensing",
+      "stack": "JavaScript",
+      "year": "2025",
+      "description": "P5.js library for Ultra Wide Band (UWB), real-time spatial tracking"
+    },
+    {
+      "name": "Preposition Programming",
+      "kind": "software",
+      "type": "Teaching & Workflow",
+      "key": true,
+      "stack": "JavaScript / HTML",
+      "year": "2025",
+      "description": "Instructional website that explains core programming concepts via prepositions",
+      "repo": "https://github.com/npuckett/preposition-programming",
+      "link": "https://prepositionprogramming.com/"
+    },
+    {
+      "name": "WebGUI",
+      "kind": "software",
+      "type": "Arduino Libraries",
+      "key": true,
+      "stack": "Arduino / C++",
+      "year": "2025",
+      "description": "Arduino library for browser-based control panels that run on the board",
+      "repo": "https://github.com/npuckett/WebGUI",
+      "link": "https://docs.arduino.cc/libraries/webgui/"
+    },
+    {
+      "name": "TinyFilmFestival",
+      "kind": "software",
+      "type": "Arduino Libraries",
+      "key": true,
+      "stack": "Arduino / C++",
+      "year": "2025–26",
+      "description": "Animation and drawing library for the LED matrix on the Arduino UNO R4 WiFi",
+      "repo": "https://github.com/DigitalFuturesOCADU/TinyFilmFestival",
+      "link": "https://digitalfuturesocadu.github.io/TinyFilmFestival/docs/"
+    },
+    {
+      "name": "You've Been Notified",
+      "kind": "software",
+      "type": "Arduino Libraries",
+      "stack": "Arduino / C++",
+      "year": "2025",
+      "description": "Keyframe animation library for servos and LEDs, driven by a real-time clock",
+      "repo": "https://github.com/DigitalFuturesOCADU/YouveBeenNotified",
+      "link": "https://docs.arduino.cc/libraries/youvebeennotified/"
+    },
+    {
+      "name": "UWB-MaUWB-AT",
+      "kind": "software",
+      "type": "Tracking & Sensing",
+      "stack": "Arduino / C++",
+      "year": "2025",
+      "description": "Arduino library for Ultra Wide Band positioning with multiple tags and anchors",
+      "repo": "https://github.com/socialbodylab/UWB-MaUWB-AT",
+      "link": "https://docs.arduino.cc/libraries/uwb-mauwb-at/"
+    },
+    {
+      "name": "RD03D",
+      "kind": "software",
+      "type": "Tracking & Sensing",
+      "stack": "Arduino / C++",
+      "year": "2025",
+      "description": "Arduino library for tracking up to three people with a 24 GHz radar sensor",
+      "repo": "https://github.com/npuckett/RD03D"
+    },
+    {
+      "name": "Costume Lighting Controls",
+      "kind": "software",
+      "type": "Lighting & Show Control",
+      "stack": "Processing / Arduino",
+      "year": "2025",
+      "description": "Wi-Fi control of LED costumes via ArtNet; precursor to PrimusCentral",
+      "repo": "https://github.com/socialbodylab/primus-makeEdition",
+      "link": "https://github.com/socialbodylab/primus-makeEdition/releases/latest"
+    },
+    {
+      "name": "DF Pong",
+      "kind": "software",
+      "type": "Teaching & Workflow",
+      "stack": "JavaScript / Arduino",
+      "year": "2024–26",
+      "description": "Two-player browser game played with handmade Bluetooth controllers",
+      "repo": "https://github.com/DigitalFuturesOCADU/df-pong",
+      "link": "https://digitalfuturesocadu.github.io/df-pong/game/cc26/"
+    },
+    {
+      "name": "AltController",
+      "kind": "software",
+      "type": "Arduino Libraries",
+      "stack": "Arduino / C++",
+      "year": "2024–25",
+      "description": "Arduino library for building custom keyboard controllers",
+      "repo": "https://github.com/DigitalFuturesOCADU/AltController",
+      "link": "https://docs.arduino.cc/libraries/altcontroller/"
+    },
+    {
+      "name": "Pixel Mapper",
+      "kind": "software",
+      "type": "Lighting & Show Control",
+      "stack": "Processing / Arduino",
+      "year": "2022",
+      "description": "Video-driven light controller for multiple devices via OSC",
+      "usedIn": [
+        "rur"
+      ]
+    },
+    {
+      "name": "DMX Plan",
+      "kind": "software",
+      "type": "Lighting & Show Control",
+      "stack": "Processing / Arduino",
+      "year": "2022",
+      "description": "Control system for 24 DMX lights as an animated architectural plan",
+      "usedIn": [
+        "airbubble"
+      ]
+    },
+    {
+      "name": "Animation Tools",
+      "kind": "software",
+      "type": "Arduino Libraries",
+      "stack": "Arduino / C++",
+      "year": "2018–24",
+      "description": "Arduino library for oscillation and keyframe timelines on servos, LEDs, and motors",
+      "repo": "https://github.com/npuckett/arduinoAnimation",
+      "link": "https://docs.arduino.cc/libraries/animation-tools/"
+    },
+    {
+      "name": "Multi-Person LIDAR",
+      "kind": "software",
+      "type": "Tracking & Sensing",
+      "key": true,
+      "stack": "Processing / GLSL",
+      "year": "2020",
+      "description": "Room-scale tracking of people using standard 2D LIDAR",
+      "page": "interactive-lidar",
+      "usedIn": [
+        "pulse2"
+      ],
+      "repo": "https://github.com/npuckett/lidarInteraction"
+    },
+    {
+      "name": "FlipDot Controller",
+      "kind": "software",
+      "type": "Lighting & Show Control",
+      "stack": "Processing",
+      "year": "2019",
+      "description": "Custom control system for AlfaZeta flipdot hardware",
+      "page": "flip-dot-research",
+      "usedIn": [
+        "expiry-dates"
+      ],
+      "repo": "https://github.com/npuckett/flipDots_mouseFollow"
+    },
+    {
+      "name": "Algae Health Control",
+      "kind": "software",
+      "type": "Robotics & Actuation",
+      "stack": "Arduino",
+      "year": "2015",
+      "description": "Control system linking position data, temperature, and pH to control solenoid valves",
+      "usedIn": [
+        "urban-algae-folly"
+      ]
+    },
+    {
+      "name": "Algae Flow Simulator",
+      "kind": "software",
+      "type": "Modelling & Simulation",
+      "stack": "JavaScript / Box2D",
+      "year": "2015",
+      "description": "Two-dimensional simulation of algae flow through custom ETFE panels",
+      "usedIn": [
+        "urban-algae-folly"
+      ],
+      "minor": true
+    },
+    {
+      "name": "LIDAR to multiServo",
+      "kind": "software",
+      "type": "Robotics & Actuation",
+      "stack": "Arduino",
+      "year": "2015",
+      "description": "Control system linking the input of a single point LIDAR to 180 servo motors",
+      "usedIn": [
+        "pulse1"
+      ]
+    },
+    {
+      "name": "RFID Studio",
+      "kind": "software",
+      "type": "Lighting & Show Control",
+      "stack": "Processing / Arduino",
+      "year": "2013",
+      "description": "Control system for 8 camera streaming system via RFID readers",
+      "usedIn": [
+        "mai-responsive-broadcast"
+      ],
+      "minor": true
+    },
+    {
+      "name": "BlackBox Curing Controller",
+      "kind": "software",
+      "type": "Fabrication",
+      "stack": "Processing / Arduino",
+      "year": "2012",
+      "description": "Control software for the BlackBox UV curing system",
+      "page": "blackbox",
+      "minor": true
+    },
+    {
+      "name": "Multi-Robot Control",
+      "kind": "software",
+      "type": "Robotics & Actuation",
+      "stack": "Maya / Arduino",
+      "year": "2010",
+      "description": "Animation-based control for multi-robot coordination",
+      "usedIn": [
+        "robotic-folding"
+      ],
+      "minor": true
+    },
+    {
+      "name": "LED Animation System",
+      "kind": "software",
+      "type": "Lighting & Show Control",
+      "stack": "Arduino / Flash",
+      "year": "2009",
+      "description": "Control system for 400 individual LEDs as informational patterns",
+      "usedIn": [
+        "xiamen-energy-masterplan"
+      ],
+      "minor": true
+    },
+    {
+      "name": "Breath to Light",
+      "kind": "software",
+      "type": "Tracking & Sensing",
+      "stack": "Arduino / Flash",
+      "year": "2008",
+      "description": "Control for measuring interaction via a network of piezoelectric sensors",
+      "usedIn": [
+        "stemcloud-1"
+      ],
+      "minor": true
+    },
+    {
+      "name": "MayaComponents",
+      "kind": "software",
+      "type": "Modelling & Simulation",
+      "stack": "Maya / HTML / Flash",
+      "year": "2005",
+      "description": "Design system for creating and deploying smart components across 3D surfaces",
+      "minor": true
+    },
+    {
+      "name": "Auxetic Controller",
+      "kind": "software",
+      "type": "Robotics & Actuation",
+      "stack": "Max/MSP",
+      "year": "2004",
+      "description": "Interactive control of a 3D auxetic mesh",
+      "minor": true
+    },
+    {
+      "name": "FlightControl",
+      "kind": "software",
+      "type": "Modelling & Simulation",
+      "stack": "Maya / HTML / Flash",
+      "year": "2004",
+      "description": "Real-time link for Heathrow Airport flight data to a digital model",
+      "minor": true
+    },
+    {
+      "name": "PrimusNode",
+      "kind": "hardware",
+      "type": "Lighting & Show Control",
+      "key": true,
+      "stack": "",
+      "year": "2026",
+      "description": "Wireless, modular RGB LED controller via ArtNet",
+      "repo": "https://github.com/socialbodylab/PrimusV3"
+    },
+    {
+      "name": "DropCeiling Controller",
+      "kind": "hardware",
+      "stack": "",
+      "year": "2026",
+      "description": "Eight 0–10 V outputs via ArtNet, Bluetooth, or WebSerial",
+      "page": "dropceiling-controller",
+      "repo": "https://github.com/npuckett/Drop-Ceiling-Controller",
+      "type": "Lighting & Show Control",
+      "key": true
+    },
+    {
+      "name": "DropCeiling Panel Connector",
+      "kind": "hardware",
+      "stack": "3D print",
+      "year": "2026",
+      "description": "3D-printable joint that turns standard 2 ft × 2 ft ceiling panels into free-standing forms",
+      "usedIn": [
+        "drop-ceiling-v1"
+      ],
+      "repo": "https://github.com/npuckett/Drop-Ceiling",
+      "type": "Fabrication"
+    },
+    {
+      "name": "Fab Nodes",
+      "kind": "hardware",
+      "type": "Fabrication",
+      "stack": "",
+      "year": "2014",
+      "description": "3D-printable linear actuators and modular, custom fabrication systems",
+      "page": "fab-nodes"
+    }
+  ]
 }

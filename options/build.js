@@ -4,8 +4,8 @@
  * given --options (`npm run serve` does; CI does not). Delete this folder to
  * remove them all.
  *
- * OPTIONS_SAMPLE=0 leaves out sample-tools.json, to see the Tools pages with
- * only what content/tools.json holds.
+ * Until content/tools.json has a `type` on any entry, the Tools options show the
+ * snapshot in sample-tools.json. OPTIONS_SAMPLE=0 leaves it out.
  */
 'use strict';
 
@@ -37,11 +37,11 @@ const PAGES = {
     label: 'Tools',
     current: '/tools',
     options: {
-      a: ['Key cards, lists by type', 'Key tools as cards, then every tool in lists grouped by type.'],
+      a: ['Key cards, lists by type', 'Up to six key tools as cards, then every tool in lists grouped by type.'],
       b: ['Filterable table', 'One table, newest first, with key tools larger at the top and a filter for each type.'],
-      c: ['Directory', 'Types set in columns. Key tools show their details, the rest open on click.'],
+      c: ['Directory', 'Types set in columns, with links beside every name. Key tools show their details, the rest open on click.'],
     },
-    pick: 'a',
+    pick: 'c',
   },
 };
 
@@ -49,10 +49,9 @@ module.exports = function buildOptions(api) {
   const { work, tools, drawings, projects, drawingsFor } = api;
   const { esc, asset, link, srcset, attr, slugify, page, card, tile, write } = api;
   const D = 2; // every option lives at /options/<name>/
-  const sample =
-    process.env.OPTIONS_SAMPLE === '0'
-      ? { types: [], entries: {} }
-      : JSON.parse(fs.readFileSync(path.join(__dirname, 'sample-tools.json'), 'utf8'));
+  const sample = JSON.parse(fs.readFileSync(path.join(__dirname, 'sample-tools.json'), 'utf8'));
+  const useSample = process.env.OPTIONS_SAMPLE !== '0' && !tools.index.some((t) => t.type);
+  const toolIndex = useSample ? sample.index : tools.index;
 
   const url = (slug) => esc(link('/' + slug, D));
 
@@ -243,11 +242,12 @@ ${g.items.map((it, i) => tile(it, D).replace('class="tile"', `class="tile"${i ? 
   /* ----------------------------------------------------------------- tools */
 
   // Featured pages with no index entry of their own (Kinect) join the list.
-  const listed = new Set(tools.index.map((t) => t.page).filter(Boolean));
+  const listed = new Set(toolIndex.map((t) => t.page).filter(Boolean));
   const extra = tools.featured
     .filter((s) => !listed.has(s))
-    .map((s) => ({ name: projects.get(s).title, year: projects.get(s).year || '', kind: 'software', page: s }));
-  const all = [...tools.index, ...extra].map((t) => ({ ...(sample.entries[t.name] || {}), ...t }));
+    .map((s) => ({ name: projects.get(s).title, year: projects.get(s).year || '', kind: 'software', page: s }))
+    .map((t) => (toolIndex.some((x) => x.type === 'Tracking & Sensing') ? { ...t, type: 'Tracking & Sensing' } : t));
+  const all = [...toolIndex, ...extra];
 
   const cap = (s) => (s ? s[0].toUpperCase() + s.slice(1) : 'Other');
   const typeOf = (t) => t.type || cap(t.kind);
@@ -256,6 +256,7 @@ ${g.items.map((it, i) => tile(it, D).replace('class="tile"', `class="tile"${i ? 
 
   const start = (t) => parseInt(t.year, 10) || 0;
   const newest = (x, y) => start(y) - start(x);
+  const pictured = (x, y) => Boolean(y.page) - Boolean(x.page);
   const flagged = all.filter((t) => t.key);
   const keys = flagged.length ? flagged : all.filter((t) => t.page);
   const isKey = (t) => keys.includes(t);
@@ -292,12 +293,16 @@ ${g.items.map((it, i) => tile(it, D).replace('class="tile"', `class="tile"${i ? 
         </div>`;
   }
 
+  // At most two rows of cards; any other key tools lead their type below.
+  const cards = [...keys].sort((x, y) => pictured(x, y) || newest(x, y)).slice(0, 6);
+  const keyFirst = (x, y) => isKey(y) - isKey(x) || newest(x, y);
+
   option('tools', 'a', '', () => `    <section class="cards key-cards">
-${keys.map(keyCard).join('\n')}
+${cards.map(keyCard).join('\n')}
     </section>
 ${types
   .map((type) => {
-    const items = all.filter((t) => typeOf(t) === type).sort(newest);
+    const items = all.filter((t) => typeOf(t) === type).sort(keyFirst);
     return `    <section class="t-group">
       <h2>${esc(type)}</h2>
       <ol>
@@ -344,18 +349,20 @@ ${types
   .map((type) => {
     const items = all
       .filter((t) => typeOf(t) === type)
-      .sort((x, y) => isKey(y) - isKey(x) || newest(x, y));
+      .sort(keyFirst);
     return `      <section>
         <h2>${esc(type)}</h2>
 ${items
   .map(
-    (t) => `        <details id="${slugify(t.name)}"${isKey(t) ? ' open class="is-key"' : ''}>
-          <summary>${esc(t.name)}<span class="t-year">${esc(t.year)}</span></summary>
-          ${t.description ? `<p>${esc(t.description)}</p>` : ''}
-          ${t.stack ? `<span class="t-stack">${esc(t.stack)}</span>` : ''}
-          ${usedLine(t)}
+    (t) => `        <div class="entry${isKey(t) ? ' is-key' : ''}">
+          <details id="${slugify(t.name)}"${isKey(t) ? ' open' : ''}>
+            <summary>${esc(t.name)}</summary>
+            ${t.description ? `<p>${esc(t.description)}</p>` : ''}
+            <span class="t-stack">${[t.year, t.stack || (t.kind === 'hardware' && 'Hardware')].filter(Boolean).map(esc).join(' · ')}</span>
+            ${usedLine(t)}
+          </details>
           <p class="t-links">${links(t)}</p>
-        </details>`
+        </div>`
   )
   .join('\n')}
       </section>`;
