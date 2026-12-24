@@ -58,6 +58,33 @@
     [
       {
         "type": "image",
+        "aspect": "1200/600",
+        "src": "assets/img/jIF3TlVyHHbfwNB7TFuVof-1200x600.webp",
+        "w": "1200",
+        "h": "600"
+      }
+    ],
+    [
+      {
+        "type": "vimeo",
+        "aspect": "640/480",
+        "id": "15485947",
+        "title": "Field Condition, cutting test 1",
+        "poster": "assets/img/field-condition-cutting-test-1-1280x960.webp",
+        "caption": "Cutting test 1"
+      },
+      {
+        "type": "vimeo",
+        "aspect": "640/480",
+        "id": "15486193",
+        "title": "Field Condition, cutting test 2",
+        "poster": "assets/img/field-condition-cutting-test-2-1280x960.webp",
+        "caption": "Cutting test 2"
+      }
+    ],
+    [
+      {
+        "type": "image",
         "aspect": "12/7",
         "src": "assets/img/fb5m0FcdWBIcZaaf7tCB0U-960x560.webp",
         "zoom": "assets/img/fb5m0FcdWBIcZaaf7tCB0U-1200x700.webp",
@@ -71,6 +98,42 @@
         "zoom": "assets/img/32lIyshol6SdJN6wxGeIPw-1200x700.webp",
         "w": "960",
         "h": "560"
+      }
+    ],
+    [
+      {
+        "type": "vimeo",
+        "aspect": "960/538",
+        "id": "24823994",
+        "title": "Field Condition V4, cutting playhead",
+        "poster": "assets/img/field-condition-playhead-1280x714.webp",
+        "caption": "V4. The mower acts as a playhead: moving it along the strip sets the cutting angle and height."
+      },
+      {
+        "type": "vimeo",
+        "aspect": "640/392",
+        "id": "24325507",
+        "title": "Field Condition V4, surface input",
+        "poster": "assets/img/field-condition-surface-input-1280x788.webp",
+        "caption": "V4 control animation"
+      }
+    ],
+    [
+      {
+        "type": "vimeo",
+        "aspect": "640/480",
+        "id": "22610815",
+        "title": "Field Condition V4, cutting arm calibration",
+        "poster": "assets/img/field-condition-calibration-1280x960.webp",
+        "caption": "V4 cutting arm calibration"
+      },
+      {
+        "type": "vimeo",
+        "aspect": "1280/724",
+        "id": "24325599",
+        "title": "Field Condition V4, real-time link",
+        "poster": "assets/img/field-condition-real-time-link-1280x724.webp",
+        "caption": "V4 real-time link between the animation and the prototype"
       }
     ],
     [
