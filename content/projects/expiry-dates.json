@@ -64,6 +64,14 @@
   "media": [
     [
       {
+        "type": "video",
+        "aspect": "1920/1080",
+        "src": "assets/video/fJqQeqoHZNkbkuBPWGmuKd.mp4",
+        "poster": "assets/img/expiry-dates-film-1920x1080.webp"
+      }
+    ],
+    [
+      {
         "type": "image",
         "aspect": "823/617",
         "src": "assets/img/jFUr7HJFmDpb9FnaTc0aYB-823x617.webp",
@@ -72,14 +80,6 @@
         "w": "823",
         "h": "617"
       },
-      {
-        "type": "video",
-        "aspect": "1920/1080",
-        "src": "assets/video/fJqQeqoHZNkbkuBPWGmuKd.mp4",
-        "poster": "assets/img/7niKofV5IkTdjbleyzM8Lj-1096x617.webp"
-      }
-    ],
-    [
       {
         "type": "image",
         "aspect": "4/3",
