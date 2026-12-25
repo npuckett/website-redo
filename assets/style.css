@@ -443,8 +443,7 @@ figcaption {
   grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 
-/* A titled section below a project's pictures: Drawings, then Details. */
-.page-block {
+.drawings-block {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 3fr);
   gap: 16px var(--gap);
@@ -452,26 +451,25 @@ figcaption {
   border-top: 1px solid var(--line);
 }
 
-.gallery + .page-block,
-.project-info + .page-block {
+.drawings-block {
   margin-top: clamp(40px, 6vw, 96px);
 }
 
-.page-block > header {
+.drawings-block > header {
   display: grid;
   align-content: start;
   justify-items: start;
   gap: 4px;
 }
 
-.page-block h2 {
+.drawings-block h2 {
   font-size: clamp(20px, 2.2vw, 32px);
   font-weight: 400;
   letter-spacing: -0.015em;
   line-height: 1.1;
 }
 
-.page-block header a:hover {
+.drawings-block header a:hover {
   color: var(--fg);
 }
 
@@ -504,12 +502,39 @@ figcaption {
   color: var(--muted);
 }
 
-/* The text, Drawings and Details all start on the same line. */
-.project-info {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 3fr);
-  gap: 40px var(--gap);
-  padding-block: clamp(28px, 4vw, 60px);
+/* The credits float, so their length never pushes the pictures down. Pictures
+ * start under the text, run beside any credits still going, and take the full
+ * width once the credits end. Text, pictures beside credits, and Drawings all
+ * start on the same line, a quarter of the way across. */
+.project-body {
+  --space: clamp(28px, 4vw, 60px);
+  --quarter: calc((100% - var(--gap)) / 4);
+  display: flow-root;
+  padding-top: var(--space);
+}
+
+.project-credits {
+  float: left;
+  width: var(--quarter);
+  margin-right: var(--gap);
+  padding: 0 clamp(0px, 2vw, 32px) 32px 0;
+}
+
+.project-credits .credits {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.project-body .prose {
+  margin: 0 0 var(--space) calc(var(--quarter) + var(--gap));
+}
+
+/* Block, not grid, so each row finds its own width beside the credits. */
+.project-body .gallery {
+  display: block;
+}
+
+.project-body .row + .row {
+  margin-top: var(--gap);
 }
 
 .credits {
@@ -518,62 +543,6 @@ figcaption {
   gap: 22px 20px;
   font-size: 14.5px;
   line-height: 1.4;
-}
-
-/* One column beside the text. The build keeps it shorter than the text. */
-.project-credits .credits {
-  grid-template-columns: minmax(0, 1fr);
-  padding-right: clamp(0px, 3vw, 48px);
-}
-
-.project-credits > .meta {
-  display: inline-block;
-  margin-top: 22px;
-}
-
-.project-credits > .meta:hover {
-  color: var(--fg);
-}
-
-/* Details: a group with several places or books spreads across, names stack. */
-.page-block .credits {
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  grid-auto-flow: dense;
-  gap: 32px var(--gap);
-}
-
-.page-block .credits > div {
-  padding-right: 20px;
-}
-
-.credits .span-2,
-.credits .span-3 {
-  display: grid;
-  grid-template-columns: subgrid;
-  align-content: start;
-  row-gap: 0;
-}
-
-.credits .span-2 {
-  grid-column: span 2;
-}
-
-.credits .span-3 {
-  grid-column: span 3;
-}
-
-.credits [class^='span-'] dt {
-  grid-column: 1 / -1;
-}
-
-.credits [class^='span-'] dd {
-  margin-top: 0;
-  padding-right: 20px;
-}
-
-/* A fourth entry starts a second row. */
-.credits .span-3 dd:nth-of-type(n + 4) {
-  margin-top: 16px;
 }
 
 .credits dt {
@@ -961,17 +930,27 @@ figcaption {
   .sheet--tools:not(.is-filtered) {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
-  .page-block,
-  .project-info,
+  .drawings-block,
   .about {
     grid-template-columns: minmax(0, 1fr);
   }
-  .project-info .prose {
-    order: -1;
+  /* One column: text, pictures, then the credits. */
+  .project-body {
+    display: flex;
+    flex-direction: column;
+  }
+  .project-body .prose {
+    margin-left: 0;
+  }
+  .project-credits {
+    float: none;
+    order: 1;
+    width: auto;
+    margin: var(--space) 0 0;
+    padding: 0;
   }
   .project-credits .credits {
-    grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
-    padding-right: 0;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
   }
 }
 
@@ -1041,16 +1020,6 @@ figcaption {
   }
   .row--many figure {
     flex: 1 1 calc(50% - var(--gap)) !important;
-  }
-  .page-block .credits {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 26px var(--gap);
-  }
-  .credits .span-3 {
-    grid-column: span 2;
-  }
-  .credits .span-3 dd:nth-of-type(n + 3) {
-    margin-top: 16px;
   }
   .pager-title {
     font-size: 18px;

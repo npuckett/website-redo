@@ -251,7 +251,7 @@ function projectDrawings(p, depth) {
   const shown = new Set(p.media.flat().map((m) => m.src));
   const items = drawingsFor(p.slug).filter((d) => !shown.has(d.src));
   if (!items.length) return '';
-  return `    <section class="page-block" id="drawings">
+  return `    <section class="drawings-block" id="drawings">
       <header>
         <h2>Drawings</h2>
         <a class="meta" href="${esc(link('/drawings', depth))}#${esc(p.slug)}">All drawings →</a>
@@ -342,63 +342,12 @@ function toolsCredit(slug, depth) {
   };
 }
 
-/* The facts beside a project's text must never be taller than the text, or they
- * push the pictures away. Everything stays there when it fits. When it doesn't,
- * only the groups below stay, in this order and while they fit, and the rest
- * move to the Details section after the pictures.
- *
- * Heights are estimates in px, for the narrowest window that still shows two
- * columns, where the text is shortest compared with the facts. */
-const LEAD = ['Client', 'Collaborator', 'Collaborators', 'Support', 'Source', 'Tools'];
-const FACT_GAP = 22;
-
-const textLength = (html) => stripTags(String(html)).replace(/&[a-z#0-9]+;/gi, '-').length;
-
-function factHeight(g) {
-  const lines = g.entries.flat().filter(Boolean);
-  const rows = lines.reduce((n, l) => n + Math.ceil(textLength(l) / 30), 0);
-  return 21 + rows * 20.5 + (g.entries.length - 1) * 7;
-}
-
-const factsHeight = (groups) =>
-  groups.reduce((h, g) => h + factHeight(g), 0) + Math.max(0, groups.length - 1) * FACT_GAP;
-
-const proseHeight = (body) =>
-  body.reduce((h, b) => h + Math.ceil(textLength(b) / 82) * 26.5, 0) + Math.max(0, body.length - 1) * 17;
-
-function splitFacts(groups, body) {
-  const room = proseHeight(body);
-  if (factsHeight(groups) <= room) return { beside: groups, details: [] };
-  const lead = LEAD.flatMap((label) => groups.filter((g) => g.label === label));
-  const beside = [];
-  for (const g of lead.length ? lead : groups.slice(0, 1)) {
-    if (beside.length && factsHeight([...beside, g]) > room) break;
-    beside.push(g);
-  }
-  return { beside, details: groups.filter((g) => !beside.includes(g)) };
-}
-
-/** Columns a group takes in Details: one per entry, unless it is a plain list of names. */
-const detailSpan = (g) => (g.entries.some((e) => e.filter(Boolean).length > 1) ? Math.min(g.entries.length, 3) : 1);
-
-/** Full-width section after the pictures, on the same grid as Drawings. */
-function projectDetails(groups) {
+function credits(groups) {
   if (!groups.length) return '';
-  return `    <section class="page-block" id="details">
-      <header>
-        <h2>Details</h2>
-      </header>
-        ${credits(groups, detailSpan)}
-    </section>`;
-}
-
-function credits(groups, span) {
-  if (!groups.length) return '';
-  const cls = (g) => (span && span(g) > 1 ? ` class="span-${span(g)}"` : '');
   return `<dl class="credits">
 ${groups
   .map(
-    (g) => `          <div${cls(g)}>
+    (g) => `          <div>
             <dt>${esc(g.label)}</dt>
 ${g.entries
   .map(
@@ -437,7 +386,6 @@ function renderProject(p) {
   const groups = [...p.credits];
   const tc = toolsCredit(p.slug, depth);
   if (tc) groups.push(tc);
-  const { beside, details } = splitFacts(groups, p.body);
   const meta = p.year ? esc(p.year) : '';
 
   return page({
@@ -451,17 +399,16 @@ function renderProject(p) {
       <h1>${esc(p.title)}${p.subtitle ? ` <span>${esc(p.subtitle)}</span>` : ''}</h1>
     </header>
 ${gallery(p.media.slice(0, 1), depth)}
-    <section class="project-info">
+    <div class="project-body">
       <div class="project-credits">
-        ${credits(beside)}${details.length ? '\n        <a class="meta" href="#details">More details ↓</a>' : ''}
+        ${credits(groups)}
       </div>
       <div class="prose">
 ${p.body.map((b) => `        <p>${b}</p>`).join('\n')}
       </div>
-    </section>
 ${gallery(p.media.slice(1), depth)}
+    </div>
 ${projectDrawings(p, depth)}
-${projectDetails(details)}
 ${pager(p, depth)}`,
   });
 }
