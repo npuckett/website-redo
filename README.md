@@ -60,7 +60,11 @@ plus `/`, `/about`, and `/drawings`. `/tools` and
 - `year`, `with` — the small line under the thumbnail and above the title.
 - `thumb` — the looping video or image used on the grids.
 - `credits` — groups of `{ label, entries }`. Each entry is a list of lines;
-  the first is the main line, the rest render muted beneath it.
+  the first is the main line, the rest render muted beneath it. They sit beside
+  the text when they are no taller than it. Otherwise the client, collaborators,
+  support, source and tools stay there, as far as they fit, and the rest move to
+  a Details section after the pictures. The build decides this for each page
+  (`splitFacts` in `tools/build.js`), so there is nothing to set.
 - `body` — a list of paragraphs (inline `<em>`, `<strong>`, `<a>` allowed).
 - `media` — a list of rows, each a list of items. Items in a row share a
   height automatically from their `aspect`; the first row is the page's lead.
