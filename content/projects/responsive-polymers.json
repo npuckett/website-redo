@@ -138,31 +138,21 @@
         "caption": "First tests with heat-responsive polymer"
       },
       {
-        "type": "video",
-        "aspect": "1280/720",
-        "src": "assets/video/0NlTMMk6PAOcl5DotZvtUU.mp4",
-        "poster": "assets/img/jy6tqwkejltbX9LImiMWTj-1088x612.webp",
-        "caption": "Beyond Mechanics workshop, Smart Geometry 2012"
-      }
-    ],
-    [
-      {
-        "type": "image",
-        "aspect": "831/613",
-        "src": "assets/img/hERIxeqfR7sdiG1l85WRDY-831x613.webp",
-        "srcset": "assets/img/hERIxeqfR7sdiG1l85WRDY-831x613.webp 1x, assets/img/hERIxeqfR7sdiG1l85WRDY-1245x919.webp 1.5x",
-        "zoom": "assets/img/hERIxeqfR7sdiG1l85WRDY-1525x1125.webp",
-        "w": "831",
-        "h": "613",
-        "alt": "Jointed arm made of white strips and small blue servo motors, on a workbench"
-      },
-      {
         "type": "vimeo",
         "aspect": "640/472",
         "id": "24325735",
         "title": "Shape Memory Polymer Former",
         "poster": "assets/img/polymer-former-1280x938.webp",
         "caption": "Shape memory polymer former"
+      }
+    ],
+    [
+      {
+        "type": "video",
+        "aspect": "1280/720",
+        "src": "assets/video/0NlTMMk6PAOcl5DotZvtUU.mp4",
+        "poster": "assets/img/jy6tqwkejltbX9LImiMWTj-1088x612.webp",
+        "caption": "Beyond Mechanics workshop, Smart Geometry 2012"
       }
     ]
   ]
