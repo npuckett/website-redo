@@ -372,7 +372,7 @@
       "kind": "software",
       "type": "Lighting & Show Control",
       "stack": "Processing",
-      "year": "2019",
+      "year": "2015",
       "description": "Custom control system for AlfaZeta flipdot hardware",
       "page": "flip-dot-research",
       "usedIn": [
