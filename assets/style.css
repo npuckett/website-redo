@@ -725,20 +725,16 @@ figcaption {
 
 /* ----------------------------------------------------------------- about */
 
+/* Laid out like a project page: the photo leads at full width, then contact
+ * details in the margin with the bio beside them. */
 .about {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-  gap: 40px clamp(24px, 4vw, 72px);
-  align-items: start;
   padding-top: var(--top);
 }
 
-.about > img {
+.about-photo {
   width: 100%;
-}
-
-.about .credits {
-  margin-top: clamp(32px, 4vw, 56px);
+  aspect-ratio: 12 / 7;
+  object-fit: cover;
 }
 
 /* ---------------------------------------------------------------- footer */
@@ -923,8 +919,7 @@ figcaption {
   .sheet--tools:not(.is-filtered) {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
-  .drawings-block,
-  .about {
+  .drawings-block {
     grid-template-columns: minmax(0, 1fr);
   }
   /* One column: text, pictures, then the credits. */

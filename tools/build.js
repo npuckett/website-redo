@@ -543,21 +543,23 @@ function renderAbout() {
     depth,
     current: '/about',
     main: () => `    <section class="about">
-      <img src="${esc(asset(about.image, depth))}" alt="${esc(about.imageAlt || '')}" />
-      <div>
+      <img class="about-photo" src="${esc(asset(about.image, depth))}"${attr('srcset', srcset(about.imageSrcset, depth))} sizes="(max-width: 1520px) 100vw, 1520px" alt="${esc(about.imageAlt || '')}" fetchpriority="high" />
+      <div class="project-body">
+        <div class="project-credits">
+          <dl class="credits">
+            <div>
+              <dt>Contact</dt>
+              <dd><a href="mailto:${esc(about.email)}">${esc(about.email)}</a></dd>
+            </div>
+            <div>
+              <dt>Elsewhere</dt>
+${site.social.map((s) => `              <dd><a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.label)}</a></dd>`).join('\n')}
+            </div>
+          </dl>
+        </div>
         <div class="prose prose--large">
 ${about.body.map((b) => `          <p>${b}</p>`).join('\n')}
         </div>
-        <dl class="credits">
-          <div>
-            <dt>Contact</dt>
-            <dd><a href="mailto:${esc(about.email)}">${esc(about.email)}</a></dd>
-          </div>
-          <div>
-            <dt>Elsewhere</dt>
-${site.social.map((s) => `            <dd><a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.label)}</a></dd>`).join('\n')}
-          </div>
-        </dl>
       </div>
     </section>`,
   });

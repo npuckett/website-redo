@@ -1,6 +1,7 @@
 {
   "title": "About",
-  "image": "assets/img/9wduIaqBsLXczW6iFaBmED-1280x804.webp",
+  "image": "assets/img/about-nick-1920x1206.webp",
+  "imageSrcset": "assets/img/9wduIaqBsLXczW6iFaBmED-1280x804.webp 1280w, assets/img/about-nick-1920x1206.webp 1920w, assets/img/about-nick-2560x1608.webp 2560w",
   "imageAlt": "Person with short dark hair and a beard, working at a laptop behind a table covered in cables, under green lights",
   "email": "info@puckettrand.com",
   "body": [
