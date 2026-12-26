@@ -6,9 +6,8 @@
   "year": "2009–10",
   "with": "with CHORA",
   "thumb": {
-    "type": "image",
-    "src": "assets/img/jSX8t76DPgdbcOmch4ey4r-640x320.webp",
-    "srcset": "assets/img/jSX8t76DPgdbcOmch4ey4r-1200x600.webp 2x"
+    "type": "video",
+    "src": "assets/video/xiamen-thumb.mp4"
   },
   "credits": [
     {
@@ -74,11 +73,11 @@
     ],
     [
       {
-        "type": "vimeo",
+        "type": "video",
         "aspect": "640/480",
-        "id": "16893494",
-        "title": "Xiamen Energy Masterplan",
-        "poster": "assets/img/xiamen-film-1280x960.webp"
+        "src": "assets/video/xiamen-film-restored.mp4",
+        "poster": "assets/img/xiamen-film-restored-1280x960.webp",
+        "alt": "The white city model lit from below by hundreds of red, blue, green and yellow lights that change over time"
       },
       {
         "type": "image",
