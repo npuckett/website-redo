@@ -6,7 +6,7 @@
  * assets/. Run with `npm run build` or `node tools/build.js`.
  *
  * Content model
- *   site.json            title, nav, social, lede
+ *   site.json            url, title, nav, social, lede
  *   work.json            ordered slugs shown on the Projects (home) page
  *   tools.json           featured slugs, tool types + the index of tools
  *   projects/<slug>.json one page each (section: "work" | "tools")
@@ -284,7 +284,7 @@ function page({ title, description, bodyClass, depth, current, main }) {
     <meta property="og:description" content="${esc(description || site.description)}" />
     <meta property="og:type" content="website" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta property="og:image" content="${esc(a(site.ogImage))}" />
+    <meta property="og:image" content="${esc(`${site.url}/${site.ogImage}`)}" />
 ${site.googleSiteVerification ? `    <meta name="google-site-verification" content="${esc(site.googleSiteVerification)}" />\n` : ''}    <link rel="icon" type="image/png" href="${esc(a(site.favicon))}" sizes="32x32" />
     <link rel="preload" href="${esc(a('assets/fonts/PlexSans.woff2'))}" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="${esc(a('assets/style.css'))}" />
@@ -597,8 +597,12 @@ function main() {
   write('drawings/index.html', renderDrawings());
   write('about/index.html', renderAbout());
 
-  // GitHub Pages serves this for unknown paths
-  write('404.html', renderWork().replace('<title>', '<title>Not found — '));
+  // GitHub Pages serves this for unknown paths, at any depth, so its relative
+  // links have to resolve from the root rather than from the mistyped address
+  write(
+    '404.html',
+    renderWork().replace('<title>', '<title>Not found — ').replace('<head>', '<head>\n    <base href="/" />')
+  );
 
   copyDir(path.join(ROOT, 'assets'), path.join(DIST, 'assets'));
   fs.writeFileSync(path.join(DIST, '.nojekyll'), '');
