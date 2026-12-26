@@ -7,7 +7,7 @@
   // Only play the looping thumbnails that are on screen, and not at all
   // for visitors who ask for reduced motion.
   var still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var thumbs = document.querySelectorAll('.card video');
+  var thumbs = document.querySelectorAll('.card video, .tile .zoom video');
   if (still) {
     thumbs.forEach(function (v) {
       v.removeAttribute('autoplay');
@@ -140,6 +140,7 @@
   };
   var stage = part('stage');
   var img = stage.querySelector('img');
+  var film = stage.querySelector('video');
   var size = part('size');
   var openers = Array.prototype.slice.call(document.querySelectorAll('.zoom'));
   var items = [];
@@ -165,16 +166,35 @@
     }
   }
 
+  function stopFilm() {
+    film.pause();
+    film.removeAttribute('src');
+    film.load();
+  }
+
   function show(i) {
     at = (i + items.length) % items.length;
-    var el = items[at].querySelector('img');
+    var el = items[at].querySelector('img, video');
+    var moving = el.tagName === 'VIDEO';
+    var alt = (moving ? el.getAttribute('aria-label') : el.alt) || '';
     var fc = items[at].closest('figure').querySelector('figcaption');
     setFull(false);
-    img.src = el.dataset.zoom || el.currentSrc || el.src;
-    img.alt = el.alt || '';
+    img.hidden = size.hidden = moving;
+    film.hidden = !moving;
+    if (moving) {
+      img.removeAttribute('src');
+      film.poster = el.poster;
+      film.src = el.src;
+      film.setAttribute('aria-label', alt);
+      if (!still) film.play().catch(function () {});
+    } else {
+      stopFilm();
+      img.src = el.dataset.zoom || el.currentSrc || el.src;
+      img.alt = alt;
+    }
     part('caption').textContent = fc ? fc.textContent : '';
     part('count').textContent = items.length > 1 ? at + 1 + ' / ' + items.length : '';
-    part('status').textContent = 'Picture ' + (at + 1) + ' of ' + items.length + (el.alt ? ': ' + el.alt : '');
+    part('status').textContent = 'Picture ' + (at + 1) + ' of ' + items.length + (alt ? ': ' + alt : '');
     part('prev').hidden = part('next').hidden = items.length < 2;
   }
 
@@ -194,6 +214,7 @@
 
   box.addEventListener('close', function () {
     img.removeAttribute('src');
+    stopFilm();
     document.documentElement.style.overflow = '';
     if (opener) opener.focus();
   });
@@ -219,7 +240,7 @@
   });
   box.addEventListener('keydown', function (e) {
     // At full size the arrow keys move around the picture instead.
-    if (document.activeElement === stage || items.length < 2) return;
+    if (document.activeElement === stage || document.activeElement === film || items.length < 2) return;
     if (e.key === 'ArrowRight') show(at + 1);
     else if (e.key === 'ArrowLeft') show(at - 1);
   });

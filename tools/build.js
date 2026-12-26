@@ -223,7 +223,10 @@ function gallery(rows, depth, cls) {
 function tile(item, depth, group) {
   const caption = item.caption ? `\n          <figcaption>${item.caption}</figcaption>` : '';
   let inner;
-  if (item.type === 'video') {
+  if (item.type === 'loop') {
+    // Plays silently in place while on screen; opens larger like a picture.
+    inner = zoomButton(`<video class="zoomable" src="${esc(asset(item.src, depth))}"${attr('poster', asset(item.poster, depth))} aria-label="${esc(altText(item))}" muted loop playsinline preload="none"></video>`);
+  } else if (item.type === 'video') {
     const poster = asset(item.poster, depth);
     inner = `<button class="video" type="button" data-src="${esc(asset(item.src, depth))}" aria-label="${esc(playLabel(item))}">
               ${poster ? `<img src="${esc(poster)}" alt="" loading="lazy" decoding="async" />` : ''}
@@ -240,6 +243,8 @@ function tile(item, depth, group) {
 }
 
 const drawingsFor = (slug) => drawings.items.filter((d) => (d.project || null) === slug);
+/** What the Drawings page shows: long sets stay on their project's page. */
+const onSheet = (slug) => drawingsFor(slug).filter((d) => !d.projectOnly);
 
 for (const d of drawings.items) {
   if (d.project && !projects.has(d.project)) throw new Error(`drawings: unknown project "${d.project}"`);
@@ -297,7 +302,7 @@ ${footer()}
         <button class="lightbox-close" type="button">Close <span aria-hidden="true">×</span></button>
       </div>
       <button class="lightbox-prev" type="button" aria-label="Previous picture"><span aria-hidden="true">←</span></button>
-      <div class="lightbox-stage"><img alt="" /></div>
+      <div class="lightbox-stage"><img alt="" /><video muted loop playsinline controls hidden></video></div>
       <button class="lightbox-next" type="button" aria-label="Next picture"><span aria-hidden="true">→</span></button>
       <p class="lightbox-caption"></p>
       <p class="lightbox-status sr-only" aria-live="polite"></p>
@@ -511,9 +516,9 @@ function renderDrawings() {
       id: slug,
       title: projects.get(slug).title,
       href: link('/' + slug, depth),
-      items: drawingsFor(slug),
+      items: onSheet(slug),
     })),
-    { id: 'studio', title: drawings.generalLabel || 'Studio', items: drawingsFor(null) },
+    { id: 'studio', title: drawings.generalLabel || 'Studio', items: onSheet(null) },
   ].filter((g) => g.items.length);
 
   return page({
@@ -525,7 +530,7 @@ function renderDrawings() {
       <h1 class="sr-only">Drawings</h1>
 ${filterList(
   'Filter by project',
-  drawings.items.length,
+  groups.reduce((n, g) => n + g.items.length, 0),
   groups.map((g) => ({ id: g.id, label: g.title, count: g.items.length, href: g.href }))
 )}
       <div class="sheet">
