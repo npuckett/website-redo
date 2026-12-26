@@ -36,14 +36,14 @@
     var queued = false;
     var mark = function () {
       queued = false;
-      var line = window.innerHeight * 0.35;
+      // The line moves down the window with the scroll, so the first row is
+      // marked at the top of the page and the last row at the bottom.
+      var room = document.documentElement.scrollHeight - window.innerHeight;
+      var line = window.innerHeight * (room > 0 ? Math.min(1, Math.max(0, window.scrollY / room)) : 0);
       var current = cards[0];
       cards.forEach(function (c) {
         if (c.getBoundingClientRect().top < line) current = c;
       });
-      if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4) {
-        current = cards[cards.length - 1];
-      }
       var row = cards
         .filter(function (c) {
           return c.offsetTop === current.offsetTop;

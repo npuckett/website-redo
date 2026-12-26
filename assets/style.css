@@ -197,12 +197,11 @@ main,
 
 .side a:hover,
 .side button:hover,
-.side .is-on,
+.side a.is-on:not(.meta),
 .side [aria-pressed='true'] {
   color: var(--fg);
 }
 
-.side .is-on,
 .side [aria-pressed='true'] {
   text-decoration: underline;
   text-decoration-thickness: 1px;
