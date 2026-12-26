@@ -269,6 +269,35 @@ ${items.map((it) => tile(it, depth)).join('\n')}
 
 /* ------------------------------------------------------------------ shell */
 
+/**
+ * Google Analytics, on the live domain only so local previews are not counted.
+ * Ads stay off, and visitors in Europe get no cookies, since the site has no
+ * consent banner.
+ */
+const EUROPE = 'AT BE BG HR CY CZ DK EE FI FR DE GR HU IS IE IT LV LI LT LU MT NL NO PL PT RO SK SI ES SE GB CH'.split(' ');
+
+function analytics() {
+  const id = site.googleAnalytics;
+  if (!id) return '';
+  const host = new URL(site.url).hostname;
+  const noAds = { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied' };
+  return `    <script>
+      if (location.hostname.replace(/^www\\./, '') === '${host}') {
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('consent', 'default', ${JSON.stringify({ ...noAds, analytics_storage: 'granted' })});
+        gtag('consent', 'default', ${JSON.stringify({ ...noAds, analytics_storage: 'denied', region: EUROPE })});
+        gtag('js', new Date());
+        gtag('config', '${id}', { allow_google_signals: false, allow_ad_personalization_signals: false });
+        const s = document.createElement('script');
+        s.async = true;
+        s.src = 'https://www.googletagmanager.com/gtag/js?id=${id}';
+        document.head.append(s);
+      }
+    </script>
+`;
+}
+
 function page({ title, description, bodyClass, depth, current, main }) {
   const a = (p) => asset(p, depth);
   const full = title ? `${title} — ${site.title}` : site.title;
@@ -288,7 +317,7 @@ function page({ title, description, bodyClass, depth, current, main }) {
 ${site.googleSiteVerification ? `    <meta name="google-site-verification" content="${esc(site.googleSiteVerification)}" />\n` : ''}    <link rel="icon" type="image/png" href="${esc(a(site.favicon))}" sizes="32x32" />
     <link rel="preload" href="${esc(a('assets/fonts/PlexSans.woff2'))}" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="${esc(a('assets/style.css'))}" />
-  </head>
+${analytics()}  </head>
   <body class="${esc(bodyClass)}">
 ${header(depth, current)}
     <main>
