@@ -502,39 +502,32 @@ figcaption {
   color: var(--muted);
 }
 
-/* The credits float, so their length never pushes the pictures down. Pictures
- * start under the text, run beside any credits still going, and take the full
- * width once the credits end. Text, pictures beside credits, and Drawings all
- * start on the same line, a quarter of the way across. */
+/* The credits keep the left quarter to themselves. Text and every picture
+ * after the lead one stay in the column beside them, which starts on the same
+ * line as Drawings. However long the credits run, they only extend the margin. */
 .project-body {
   --space: clamp(28px, 4vw, 60px);
-  --quarter: calc((100% - var(--gap)) / 4);
-  display: flow-root;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 3fr);
+  grid-template-rows: auto 1fr;
+  column-gap: var(--gap);
+  row-gap: var(--space);
+  align-items: start;
   padding-top: var(--space);
 }
 
 .project-credits {
-  float: left;
-  width: var(--quarter);
-  margin-right: var(--gap);
-  padding: 0 clamp(0px, 2vw, 32px) 32px 0;
+  grid-row: 1 / span 2;
+  padding-right: clamp(0px, 2vw, 32px);
 }
 
 .project-credits .credits {
   grid-template-columns: minmax(0, 1fr);
 }
 
-.project-body .prose {
-  margin: 0 0 var(--space) calc(var(--quarter) + var(--gap));
-}
-
-/* Block, not grid, so each row finds its own width beside the credits. */
+.project-body .prose,
 .project-body .gallery {
-  display: block;
-}
-
-.project-body .row + .row {
-  margin-top: var(--gap);
+  grid-column: 2;
 }
 
 .credits {
@@ -938,15 +931,10 @@ figcaption {
   .project-body {
     display: flex;
     flex-direction: column;
-  }
-  .project-body .prose {
-    margin-left: 0;
+    align-items: stretch;
   }
   .project-credits {
-    float: none;
     order: 1;
-    width: auto;
-    margin: var(--space) 0 0;
     padding: 0;
   }
   .project-credits .credits {
