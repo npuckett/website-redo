@@ -39,6 +39,19 @@
         "poster": "assets/img/lONJsJPFs4vb69oMylRLgQ-960x540.webp",
         "alt": "Outline of a room drawn in green, with red dots marking the points the scanner detected"
       }
+    ],
+    [
+      {
+        "type": "image",
+        "aspect": "2880/2160",
+        "src": "assets/img/lidar-scanner-960x720.webp",
+        "srcset": "assets/img/lidar-scanner-960x720.webp 1x, assets/img/lidar-scanner-1920x1440.webp 2x",
+        "zoom": "assets/img/lidar-scanner-2880x2160.webp",
+        "w": "960",
+        "h": "720",
+        "caption": "The RPLIDAR scanner",
+        "alt": "Small round black laser scanner on a white table, with its motor and belt at the side"
+      }
     ]
   ]
 }

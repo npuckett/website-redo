@@ -158,6 +158,39 @@
         "h": "560",
         "alt": "Line drawing of the mower, with labelled motors, a vertical slide and a cutting head above red concentric rings"
       }
+    ],
+    [
+      {
+        "type": "image",
+        "aspect": "2880/1577",
+        "src": "assets/img/field-condition-sparks-960x526.webp",
+        "srcset": "assets/img/field-condition-sparks-960x526.webp 1x, assets/img/field-condition-sparks-1920x1051.webp 2x",
+        "zoom": "assets/img/field-condition-sparks-2880x1577.webp",
+        "w": "960",
+        "h": "526",
+        "caption": "Building the prototype",
+        "alt": "Person in a face shield cutting metal on the mower frame, with sparks spraying across the bench"
+      },
+      {
+        "type": "image",
+        "aspect": "2880/2160",
+        "src": "assets/img/field-condition-exhibit-960x720.webp",
+        "srcset": "assets/img/field-condition-exhibit-960x720.webp 1x, assets/img/field-condition-exhibit-1920x1440.webp 2x",
+        "zoom": "assets/img/field-condition-exhibit-2880x2160.webp",
+        "w": "960",
+        "h": "720",
+        "alt": "Gallery corner with four small screens above three lit shelves of grass, and the mower in front"
+      },
+      {
+        "type": "image",
+        "aspect": "2160/2880",
+        "src": "assets/img/field-condition-mower-720x960.webp",
+        "srcset": "assets/img/field-condition-mower-720x960.webp 1x, assets/img/field-condition-mower-1440x1920.webp 2x",
+        "zoom": "assets/img/field-condition-mower-2160x2880.webp",
+        "w": "720",
+        "h": "960",
+        "alt": "The mower standing in the gallery: a tall frame of perforated metal on four wheels, with an orange trimmer below"
+      }
     ]
   ]
 }

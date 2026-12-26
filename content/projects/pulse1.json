@@ -73,6 +73,16 @@
     ],
     [
       {
+        "type": "image",
+        "aspect": "2880/2160",
+        "src": "assets/img/pulse-v1-visitor-960x720.webp",
+        "srcset": "assets/img/pulse-v1-visitor-960x720.webp 1x, assets/img/pulse-v1-visitor-1920x1440.webp 2x",
+        "zoom": "assets/img/pulse-v1-visitor-2880x2160.webp",
+        "w": "960",
+        "h": "720",
+        "alt": "Visitor seen from behind, looking across the fan of antennae on a concrete floor"
+      },
+      {
         "type": "video",
         "aspect": "1366/642",
         "src": "assets/video/lCUomv6aFoGdY66zKKuYJz.mp4",

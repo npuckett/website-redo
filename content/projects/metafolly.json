@@ -57,6 +57,39 @@
     ],
     [
       {
+        "type": "image",
+        "aspect": "2160/2880",
+        "src": "assets/img/metafolly-side-720x960.webp",
+        "srcset": "assets/img/metafolly-side-720x960.webp 1x, assets/img/metafolly-side-1440x1920.webp 2x",
+        "zoom": "assets/img/metafolly-side-2160x2880.webp",
+        "w": "720",
+        "h": "960",
+        "alt": "The white structure from its closed side, with cables running down its folded panels to a black rubber base"
+      },
+      {
+        "type": "image",
+        "aspect": "2160/2880",
+        "src": "assets/img/metafolly-tablet-720x960.webp",
+        "srcset": "assets/img/metafolly-tablet-720x960.webp 1x, assets/img/metafolly-tablet-1440x1920.webp 2x",
+        "zoom": "assets/img/metafolly-tablet-2160x2880.webp",
+        "w": "720",
+        "h": "960",
+        "caption": "Tablet controls for the installation",
+        "alt": "Hands holding a tablet with blue sliders and dials labelled meta-folly, in front of the white structure"
+      },
+      {
+        "type": "image",
+        "aspect": "2160/2880",
+        "src": "assets/img/metafolly-cables-720x960.webp",
+        "srcset": "assets/img/metafolly-cables-720x960.webp 1x, assets/img/metafolly-cables-1440x1920.webp 2x",
+        "zoom": "assets/img/metafolly-cables-2160x2880.webp",
+        "w": "720",
+        "h": "960",
+        "alt": "Bundles of cable tied into branching lines across translucent patterned panels"
+      }
+    ],
+    [
+      {
         "type": "video",
         "aspect": "1280/720",
         "src": "assets/video/dfW5RmO8a17b6YqNGGAEFO.mp4",

@@ -102,6 +102,28 @@
     [
       {
         "type": "image",
+        "aspect": "2880/2160",
+        "src": "assets/img/mai-chamber-960x720.webp",
+        "srcset": "assets/img/mai-chamber-960x720.webp 1x, assets/img/mai-chamber-1920x1440.webp 2x",
+        "zoom": "assets/img/mai-chamber-2880x2160.webp",
+        "w": "960",
+        "h": "720",
+        "alt": "Chamber lined with white fabric, with two tall wooden chairs facing each other"
+      },
+      {
+        "type": "image",
+        "aspect": "2880/2160",
+        "src": "assets/img/mai-park-960x720.webp",
+        "srcset": "assets/img/mai-park-960x720.webp 1x, assets/img/mai-park-1920x1440.webp 2x",
+        "zoom": "assets/img/mai-park-2880x2160.webp",
+        "w": "960",
+        "h": "720",
+        "alt": "The red MAI pavilion on a lawn in sunshine, with three people standing in front"
+      }
+    ],
+    [
+      {
+        "type": "image",
         "aspect": "12/7",
         "src": "assets/img/6pVGGsMsU12cq6O8WfZzuy-960x560.webp",
         "zoom": "assets/img/6pVGGsMsU12cq6O8WfZzuy-1200x700.webp",

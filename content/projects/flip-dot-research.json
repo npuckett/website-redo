@@ -3,7 +3,7 @@
   "section": "tools",
   "title": "FlipDot Research",
   "subtitle": null,
-  "year": "2019",
+  "year": "2015",
   "with": null,
   "thumb": {
     "type": "video",
@@ -40,6 +40,28 @@
         "src": "assets/video/a9oed83Zc6ueqpgC8xvPpg.mp4",
         "poster": "assets/img/gX2SFhH8S7QbtmTJp5Cg4G-960x540.webp",
         "alt": "Black flip-dot display with a small square of white dots, beside a speaker"
+      }
+    ],
+    [
+      {
+        "type": "image",
+        "aspect": "2880/2160",
+        "src": "assets/img/flipdot-yay-960x720.webp",
+        "srcset": "assets/img/flipdot-yay-960x720.webp 1x, assets/img/flipdot-yay-1920x1440.webp 2x",
+        "zoom": "assets/img/flipdot-yay-2880x2160.webp",
+        "w": "960",
+        "h": "720",
+        "alt": "Black flip-dot display spelling YAY in white dots, on a workbench"
+      },
+      {
+        "type": "image",
+        "aspect": "2880/2160",
+        "src": "assets/img/flipdot-long-960x720.webp",
+        "srcset": "assets/img/flipdot-long-960x720.webp 1x, assets/img/flipdot-long-1920x1440.webp 2x",
+        "zoom": "assets/img/flipdot-long-2880x2160.webp",
+        "w": "960",
+        "h": "720",
+        "alt": "Long flip-dot display running the length of a desk, half black with white streaks and half white"
       }
     ]
   ]

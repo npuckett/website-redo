@@ -6,9 +6,8 @@
   "year": "2014",
   "with": null,
   "thumb": {
-    "type": "image",
-    "src": "assets/img/0AIxUwOgx6Lc231IoFz5of-640x320.webp",
-    "srcset": "assets/img/0AIxUwOgx6Lc231IoFz5of-1280x640.webp 2x"
+    "type": "video",
+    "src": "assets/video/fab-nodes-thumb.mp4"
   },
   "credits": [
     {
@@ -87,7 +86,9 @@
         "w": "357",
         "h": "357",
         "alt": "Grid of yellow sticky notes folded to different angles, forming a gradient from flat to upright"
-      },
+      }
+    ],
+    [
       {
         "type": "video",
         "aspect": "640/480",

@@ -46,6 +46,28 @@
     [
       {
         "type": "image",
+        "aspect": "2160/2880",
+        "src": "assets/img/urban-algae-folly-below-720x960.webp",
+        "srcset": "assets/img/urban-algae-folly-below-720x960.webp 1x, assets/img/urban-algae-folly-below-1440x1920.webp 2x",
+        "zoom": "assets/img/urban-algae-folly-below-2160x2880.webp",
+        "w": "720",
+        "h": "960",
+        "alt": "View up between white beams to clear panels striped with dark green algae, with tubes joining at the centre"
+      },
+      {
+        "type": "image",
+        "aspect": "2160/2880",
+        "src": "assets/img/urban-algae-folly-daylight-720x960.webp",
+        "srcset": "assets/img/urban-algae-folly-daylight-720x960.webp 1x, assets/img/urban-algae-folly-daylight-1440x1920.webp 2x",
+        "zoom": "assets/img/urban-algae-folly-daylight-2160x2880.webp",
+        "w": "720",
+        "h": "960",
+        "alt": "White tapered column holding a clear triangular panel of green algae, in full sun against a deep blue sky"
+      }
+    ],
+    [
+      {
+        "type": "image",
         "aspect": "961/559",
         "src": "assets/img/1gr8KieyIHtd4TqYEipNXX-961x559.webp",
         "zoom": "assets/img/1gr8KieyIHtd4TqYEipNXX-1200x699.webp",

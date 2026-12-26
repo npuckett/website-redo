@@ -6,9 +6,8 @@
   "year": "2020",
   "with": null,
   "thumb": {
-    "type": "image",
-    "src": "assets/img/fb8BXtRbINwfSFaEJ09RHv-640x320.webp",
-    "srcset": "assets/img/fb8BXtRbINwfSFaEJ09RHv-1280x640.webp 2x"
+    "type": "video",
+    "src": "assets/video/pulse-v2-thumb.mp4"
   },
   "credits": [
     {

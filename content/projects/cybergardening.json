@@ -63,6 +63,18 @@
     ],
     [
       {
+        "type": "image",
+        "aspect": "1824/1368",
+        "src": "assets/img/cybergarden-model-960x720.webp",
+        "srcset": "assets/img/cybergarden-model-960x720.webp 1x, assets/img/cybergarden-model-1824x1368.webp 2x",
+        "zoom": "assets/img/cybergarden-model-1824x1368.webp",
+        "w": "960",
+        "h": "720",
+        "alt": "White branching model rising from a table in a workshop, with two people looking up at it from the right"
+      }
+    ],
+    [
+      {
         "type": "vimeo",
         "aspect": "960/538",
         "id": "24623951",
@@ -107,6 +119,16 @@
         "w": "1200",
         "h": "700",
         "alt": "Six petri dishes of red gel in two rows, with a pale growth spreading further in each"
+      },
+      {
+        "type": "image",
+        "aspect": "1824/1368",
+        "src": "assets/img/cybergarden-petri-960x720.webp",
+        "srcset": "assets/img/cybergarden-petri-960x720.webp 1x, assets/img/cybergarden-petri-1824x1368.webp 2x",
+        "zoom": "assets/img/cybergarden-petri-1824x1368.webp",
+        "w": "960",
+        "h": "720",
+        "alt": "Close view of a petri dish of red gel with ridged grey-green growths"
       }
     ]
   ]

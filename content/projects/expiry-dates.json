@@ -102,6 +102,38 @@
         "h": "720",
         "alt": "Three flip-dot displays on grey plinths in a row, in a dark concrete room with a red wall"
       }
+    ],
+    [
+      {
+        "type": "image",
+        "aspect": "2880/2160",
+        "src": "assets/img/expiry-dates-displays-960x720.webp",
+        "srcset": "assets/img/expiry-dates-displays-960x720.webp 1x, assets/img/expiry-dates-displays-1920x1440.webp 2x",
+        "zoom": "assets/img/expiry-dates-displays-2880x2160.webp",
+        "w": "960",
+        "h": "720",
+        "alt": "Three flip-dot displays in clear cases on plinths, the first labelled Expiry Dates, That’s Not Very Many"
+      },
+      {
+        "type": "image",
+        "aspect": "2880/2160",
+        "src": "assets/img/expiry-dates-portrait-960x720.webp",
+        "srcset": "assets/img/expiry-dates-portrait-960x720.webp 1x, assets/img/expiry-dates-portrait-1920x1440.webp 2x",
+        "zoom": "assets/img/expiry-dates-portrait-2880x2160.webp",
+        "w": "960",
+        "h": "720",
+        "alt": "Screen in a dark room showing a portrait, half in false colour, with the words You have 10,041 days left"
+      },
+      {
+        "type": "image",
+        "aspect": "2880/2160",
+        "src": "assets/img/expiry-dates-boards-960x720.webp",
+        "srcset": "assets/img/expiry-dates-boards-960x720.webp 1x, assets/img/expiry-dates-boards-1920x1440.webp 2x",
+        "zoom": "assets/img/expiry-dates-boards-2880x2160.webp",
+        "w": "960",
+        "h": "720",
+        "alt": "Back of a flip-dot display in a clear case, showing green circuit boards and looping wires"
+      }
     ]
   ]
 }
