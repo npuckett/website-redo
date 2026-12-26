@@ -25,6 +25,54 @@
       "caption": "The virtual point light and its bounds. Each panel is sampled by its distance from the light."
     },
     {
+      "project": "drop-ceiling-v1",
+      "type": "image",
+      "aspect": "800/600",
+      "src": "assets/img/dc-diagram-gestures-800x600.webp",
+      "srcset": "assets/img/dc-diagram-gestures-800x600.webp 1x, assets/img/dc-diagram-gestures-1600x1200.webp 2x",
+      "zoom": "assets/img/dc-diagram-gestures-2400x1800.webp",
+      "w": "800",
+      "h": "600",
+      "caption": "Eight gestures the light makes when someone stops to look, with how far it moves in each.",
+      "alt": "Eight small motion diagrams: nod, lean, sway, orbit, settle, breathe, sweep and focus"
+    },
+    {
+      "project": "drop-ceiling-v1",
+      "type": "image",
+      "aspect": "800/600",
+      "src": "assets/img/dc-diagram-loneliest-800x600.webp",
+      "srcset": "assets/img/dc-diagram-loneliest-800x600.webp 1x, assets/img/dc-diagram-loneliest-1600x1200.webp 2x",
+      "zoom": "assets/img/dc-diagram-loneliest-2400x1800.webp",
+      "w": "800",
+      "h": "600",
+      "caption": "The light’s day. Its urge to attract attention peaks around 4 am, when the street is empty, and falls away once people return.",
+      "alt": "Line chart over 24 hours: the light’s urge to attract attention peaks at 4 am, while the number of people passing peaks in the late afternoon"
+    },
+    {
+      "project": "drop-ceiling-v1",
+      "type": "image",
+      "aspect": "800/600",
+      "src": "assets/img/dc-diagram-tide-800x600.webp",
+      "srcset": "assets/img/dc-diagram-tide-800x600.webp 1x, assets/img/dc-diagram-tide-1600x1200.webp 2x",
+      "zoom": "assets/img/dc-diagram-tide-2400x1800.webp",
+      "w": "800",
+      "h": "600",
+      "caption": "The street’s daily tide: movements recorded past the window in each direction, by hour, across all measured days.",
+      "alt": "Bar chart by hour: 388,000 movements into the district at 8 am and 713,000 homeward at 4 pm are the peaks"
+    },
+    {
+      "project": "drop-ceiling-v1",
+      "type": "image",
+      "aspect": "800/600",
+      "src": "assets/img/dc-diagram-desire-800x600.webp",
+      "srcset": "assets/img/dc-diagram-desire-800x600.webp 1x, assets/img/dc-diagram-desire-1600x1200.webp 2x",
+      "zoom": "assets/img/dc-diagram-desire-2400x1800.webp",
+      "w": "800",
+      "h": "600",
+      "caption": "Where people walked. Over three days in March, about 70% of recorded positions were 3 to 5 m from the panels, so engaging the light meant stepping out of the flow.",
+      "alt": "Bar chart of distance from the panels: a few people in the active zone, and most between 3 and 5 metres away"
+    },
+    {
       "project": "dropceiling-lighting-control",
       "type": "image",
       "aspect": "800/777",
